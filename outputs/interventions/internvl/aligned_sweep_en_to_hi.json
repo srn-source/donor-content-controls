@@ -1,0 +1,7229 @@
+{
+ "model": "OpenGVLab/InternVL3_5-8B-HF",
+ "model_family": "internvl",
+ "num_layers": 36,
+ "donor_lang": "en",
+ "target_lang": "hi",
+ "n_items": 400,
+ "layers": [
+  35
+ ],
+ "no_pairing": false,
+ "max_new_tokens": 24,
+ "steer_vectors_from": null,
+ "source_run": "original patching sweep (Table 2, P rows)",
+ "results": {
+  "P0": {
+   "n_samples": 400,
+   "mean_anls": 0.1283814945374543,
+   "per_sample": [
+    {
+     "sample_id": "56beb4343aeaaa14008c925b",
+     "condition": "P0",
+     "layer": null,
+     "answer": "308",
+     "prediction": "308",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb4343aeaaa14008c925c",
+     "condition": "P0",
+     "layer": null,
+     "answer": "136",
+     "prediction": "88",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb4343aeaaa14008c925d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "118",
+     "prediction": "111",
+     "anls": 0.6666666666666667,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb4343aeaaa14008c925e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "चार",
+     "prediction": "50",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb4343aeaaa14008c925f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कावन शॉर्ट",
+     "prediction": "रॉब टुकर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92ab",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पिट्सबर्ग स्टीलर्स",
+     "prediction": "राजस्थान रेड बुल्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92ac",
+     "condition": "P0",
+     "layer": null,
+     "answer": "11",
+     "prediction": "2-3",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92ad",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यू इंग्लैंड पैट्रिओट्स",
+     "prediction": "पेनसिलवेनिया क्यूबीटी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92ae",
+     "condition": "P0",
+     "layer": null,
+     "answer": "20–18",
+     "prediction": "2-3",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92af",
+     "condition": "P0",
+     "layer": null,
+     "answer": "17 सेकंड",
+     "prediction": "2-3 मिनट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92bd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "39",
+     "prediction": "39 वर्ष",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92be",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जॉन एलवे",
+     "prediction": "टॉम ब्रैडी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92bf",
+     "condition": "P0",
+     "layer": null,
+     "answer": "38",
+     "prediction": "38",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92c0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "फुटबॉल संचालन के कार्यकारी उपाध्यक्ष और महाप्रबंधक",
+     "prediction": "प्रबंधनाधिकारी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92c1",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ब्रोंकोस",
+     "prediction": "एफसी सीनियर्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c93fd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "छह",
+     "prediction": "लेडी गागा ने 10 ग्रैमी ज",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c93fe",
+     "condition": "P0",
+     "layer": null,
+     "answer": "राष्ट्रगान",
+     "prediction": "\"बैंक ऑफ एमेरिका\"",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c93ff",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अकादमी पुरस्कार",
+     "prediction": "अमेरिकन साउंड लेवल पुरस्का�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c9400",
+     "condition": "P0",
+     "layer": null,
+     "answer": "राष्ट्रगान",
+     "prediction": "एसएल एंड्रुज़नोव की कहानी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c9401",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अमेरिकी सांकेतिक भाषा",
+     "prediction": "अंग्रेजी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c946d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "24",
+     "prediction": "24",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c946e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यूटन",
+     "prediction": "क्वार्टरबैक ने बॉल फ़",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c946f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जोश नॉर्मन",
+     "prediction": "क्लेटन डेनिस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c9470",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एंडरसन",
+     "prediction": "राजेन्द्र सिंह ने 2 से गेंद",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c9471",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बेनी फ़ाउलर",
+     "prediction": "राजस्थान के विकास और मानव स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9561",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ब्रोंकोस",
+     "prediction": "स्टीलर्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9562",
+     "condition": "P0",
+     "layer": null,
+     "answer": "23–16",
+     "prediction": "23-16",
+     "anls": 0.8,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9563",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यू इंग्लैंड पैट्रिओट्स",
+     "prediction": "पेनसिलवेनिया क्यूबीटी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9564",
+     "condition": "P0",
+     "layer": null,
+     "answer": "17",
+     "prediction": "2-3",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9565",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मैनिंग",
+     "prediction": "केविन डर्नस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9591",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ब्रोंकोस",
+     "prediction": "इंडियाना प्याट्रियट्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9592",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जॉन एलवे",
+     "prediction": "रामनाथ कोविंद",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9593",
+     "condition": "P0",
+     "layer": null,
+     "answer": "38",
+     "prediction": "38",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9594",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पैटन मैनिंग",
+     "prediction": "रॉबर्ट लुईस स्टील",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9595",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दो",
+     "prediction": "39",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d20650e7d4791d00902614",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लेडी गागा",
+     "prediction": "सर जयन्ती राम मेनन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d20650e7d4791d00902615",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मार्ली मैटलिन",
+     "prediction": "सुश्री श्यामा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198290",
+     "condition": "P0",
+     "layer": null,
+     "answer": "24",
+     "prediction": "50",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198291",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कावन शॉर्ट",
+     "prediction": "टॉम ब्रैडी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198292",
+     "condition": "P0",
+     "layer": null,
+     "answer": "चार",
+     "prediction": "5",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198293",
+     "condition": "P0",
+     "layer": null,
+     "answer": "चार",
+     "prediction": "2",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198294",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कर्ट कोलमैन",
+     "prediction": "रॉबर्ट लुइसन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d7018a0d65d214001982c2",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पिट्सबर्ग स्टीलर्स",
+     "prediction": "रेवल्यून्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d7018a0d65d214001982c3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "11",
+     "prediction": "2-3",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d7018a0d65d214001982c5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यू इंग्लैंड पैट्रिओट्स",
+     "prediction": "एएफसी चैम्पियनशिप खेल मे�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d704430d65d214001982de",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दो",
+     "prediction": "39",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d704430d65d214001982e0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पैटन मैनिंग",
+     "prediction": "पेट्रो टिनेटी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d704430d65d214001982e1",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जॉन एलवे",
+     "prediction": "ट्रेविस हार्टली",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d704430d65d214001982e2",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सुपर बाउल XXXIII",
+     "prediction": "एलवीएसी ने 38 साल की उम्र मे�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d7253b0d65d214001983d4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लेडी गागा",
+     "prediction": "अमेरिकी राष्ट्रगान की संगीत",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d7253b0d65d214001983d5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मार्ली मैटलिन",
+     "prediction": "एसएल एंड्रुज़",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983ea",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मिलर",
+     "prediction": "केविन फिनिस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983eb",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वार्ड",
+     "prediction": "रविंद्र गुल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983ec",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यूटन",
+     "prediction": "केविन डर्न",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983ed",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जोश नॉर्मन",
+     "prediction": "रॉबर्ट फ्रीकीन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983ee",
+     "condition": "P0",
+     "layer": null,
+     "answer": "3:08",
+     "prediction": "3:08",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9992fdc89441400fdb59c",
+     "condition": "P0",
+     "layer": null,
+     "answer": "24",
+     "prediction": "22",
+     "anls": 0.5,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9992fdc89441400fdb59e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कोनी एलियल",
+     "prediction": "क्लैरी थॉमस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9992fdc89441400fdb59f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ल्यूक क्युचली।",
+     "prediction": "क्लेटन डेनिस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9992fdc89441400fdb5a0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दो की रिकवरी  की।",
+     "prediction": "24",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d99f99dc89441400fdb628",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पिट्सबर्ग स्टीलर्स",
+     "prediction": "एमएस थॉर्नटन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d99f99dc89441400fdb629",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यू इंग्लैंड पैट्रिओट्स",
+     "prediction": "एएफसी चैंपियन बनने के लि�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d99f99dc89441400fdb62c",
+     "condition": "P0",
+     "layer": null,
+     "answer": "17",
+     "prediction": "10 सेकंड",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9a0eadc89441400fdb63e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पैटन मैनिंग",
+     "prediction": "पेट्रो टिनेटी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9a0eadc89441400fdb63f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "39",
+     "prediction": "39 वर्ष",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9a0eadc89441400fdb640",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जॉन एलवे",
+     "prediction": "पैट मोर्सी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9c455dc89441400fdb7c4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लेडी गागा",
+     "prediction": "एलीना जोन्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9c455dc89441400fdb7c5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "छह",
+     "prediction": "3",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9c455dc89441400fdb7c6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मार्ली मैटलिन",
+     "prediction": "अमेरिकी अंग्रेजी अक्षरों (",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb832",
+     "condition": "P0",
+     "layer": null,
+     "answer": "4:51",
+     "prediction": "3:08",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb833",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मिलर",
+     "prediction": "केविन डर्न",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb834",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वार्ड",
+     "prediction": "केविन ड्यूरैंट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb835",
+     "condition": "P0",
+     "layer": null,
+     "answer": "तीन",
+     "prediction": "4",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb836",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एंडरसन",
+     "prediction": "क्लेटन डेल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dde1d966d3e219004dad8d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "रोल्लो",
+     "prediction": "फ्रेंच",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56de0daecffd8e1900b4b595",
+     "condition": "P0",
+     "layer": null,
+     "answer": "Drogo",
+     "prediction": "ड्रोगो",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56de0daecffd8e1900b4b596",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विलियम आयरन आर्म",
+     "prediction": "ड्रोगो",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56de0f6a4396321400ee257f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सेल्जुक तुर्क",
+     "prediction": "रूस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56de10b44396321400ee2593",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अफ्रानजी",
+     "prediction": "राणा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56de10b44396321400ee2594",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ओरसेल",
+     "prediction": "कार्ल मार्क्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56de10b44396321400ee2595",
+     "condition": "P0",
+     "layer": null,
+     "answer": "तुर्की सेना",
+     "prediction": "अनटोलिया में नॉर्मन्स रो",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56de49564396321400ee277a",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अफ्रीका",
+     "prediction": "एफ्रिका",
+     "anls": 0.7142857142857143,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfa0d84a1a83140091ebb7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1943",
+     "prediction": "१९९०",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfa0d84a1a83140091ebb8",
+     "condition": "P0",
+     "layer": null,
+     "answer": "SI इकाई को उनके सम्मान में tesla का",
+     "prediction": "टेस्ला",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfa0d84a1a83140091ebb9",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यूयॉर्क के होटलों",
+     "prediction": "अमेरिका",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfa0d84a1a83140091ebba",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पागल वैज्ञानिक",
+     "prediction": "लोकप्रिय संस्कृति में टेस्�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e021",
+     "condition": "P0",
+     "layer": null,
+     "answer": "रॉबर्ट लेन और बेंजामिन वेल",
+     "prediction": "बॉरिस स्ट्रॉमलिन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e022",
+     "condition": "P0",
+     "layer": null,
+     "answer": "टेस्ला इलेक्ट्रिक लाइट एंड मैन्युफैक्चरिंग",
+     "prediction": "रेलवे",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e023",
+     "condition": "P0",
+     "layer": null,
+     "answer": "टेस्ला द्वारा डिज़ाइन किए गए इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली इनस्टॉल किए",
+     "prediction": "इलेक्ट्रिक लाइट एंड मैन्य",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e024",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पेटेंट",
+     "prediction": "पेट्रोलियम",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e025",
+     "condition": "P0",
+     "layer": null,
+     "answer": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली",
+     "prediction": "इलेक्ट्रिक कार",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6cb",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अपने पेटेंट",
+     "prediction": "विदेशी निवेश द्वारा।",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6cc",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1943",
+     "prediction": "१९९०",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6cd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "SI इकाई को उनके सम्मान में tesla का",
+     "prediction": "रॉबर्ट टेस्ला",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6ce",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1990 के दशक",
+     "prediction": "1990",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6cf",
+     "condition": "P0",
+     "layer": null,
+     "answer": "शोमैनशिप",
+     "prediction": "इलेक्ट्रिक गाड़ियों के लि�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac420",
+     "condition": "P0",
+     "layer": null,
+     "answer": "रॉबर्ट लेन और बेंजामिन वेल",
+     "prediction": "एम. एन. एल. एफ्टन और जे.",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac421",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1886",
+     "prediction": "१८८६",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac422",
+     "condition": "P0",
+     "layer": null,
+     "answer": "टेस्ला इलेक्ट्रिक लाइट एंड मैन्युफैक्चरिंग",
+     "prediction": "इंडियन पेट्रोलियम कंपनी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac423",
+     "condition": "P0",
+     "layer": null,
+     "answer": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली इनस्टॉल किए",
+     "prediction": "इलेक्ट्रिक लाइट एंड मैन्य",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac424",
+     "condition": "P0",
+     "layer": null,
+     "answer": "टेस्ला",
+     "prediction": "टेस्ला",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e877",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1900",
+     "prediction": "१९०१",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e878",
+     "condition": "P0",
+     "layer": null,
+     "answer": "गुलिएमो मार्कोनी",
+     "prediction": "गैब्रियल ले क्यूलेट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e879",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1901",
+     "prediction": "१९०१",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e87a",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1943",
+     "prediction": "१९०१",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e87b",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सुप्रीम कोर्ट के",
+     "prediction": "अमेरिकी न्यूजरोल्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e10aa5cd28a01900c674b3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "38",
+     "prediction": "38",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e10aa5cd28a01900c674b4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एडिसन",
+     "prediction": "विल्सन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e10aa5cd28a01900c674b5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1937",
+     "prediction": "१९१५",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1254ae3433e1400422c66",
+     "condition": "P0",
+     "layer": null,
+     "answer": "\"ए मशीन टू एंड वार\"",
+     "prediction": "प्रकाशिका",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1254ae3433e1400422c67",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अनिश्चित",
+     "prediction": "अनिश्चित",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1254ae3433e1400422c68",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वार",
+     "prediction": "महान अमेरिकी विस्फोट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e16182e3433e1400422e28",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कम्प्यूटेशनल जटिलता सिद्धांत",
+     "prediction": "कंप्यूटेशनल कैडरेंसी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e16182e3433e1400422e29",
+     "condition": "P0",
+     "layer": null,
+     "answer": "निहित कठिनाई",
+     "prediction": "कम्प्यूटेशनल समस्याओं को �",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e16182e3433e1400422e2a",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कम्प्यूटेशनल समस्याओं",
+     "prediction": "स्वचालित",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "समस्या की अवस्था",
+     "prediction": "एक अक्षर के रूप में एक स्ट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa1",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बाइनरी",
+     "prediction": "अक्षर '0'",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa2",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बिटस्ट्रिंग्स",
+     "prediction": "समस्या",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बाइनरी नोटेशन",
+     "prediction": "0 या 1 के रूप में।",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "नज़दीक के मैट्रिक्स",
+     "prediction": "कोडिंग ग्राफ़",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1a0dccd28a01900c67a2e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "निर्णय की समस्याओं",
+     "prediction": "फ़ंक्शन समस्याओं को फ़िर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1a0dccd28a01900c67a2f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ट्रिपल के सेट",
+     "prediction": "अनुप्रयोगी व्यंजक सेट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1b62ecd28a01900c67aa3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "स्टेट ट्रांज़िशन",
+     "prediction": "O(1)",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1b62ecd28a01900c67aa4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कठिनाई",
+     "prediction": "समस्याओं को उनकी जटिलता के",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1b62ecd28a01900c67aa5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "DTIME(f(n))",
+     "prediction": "DTIME(f(n))",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1b62ecd28a01900c67aa6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "समय",
+     "prediction": "समय।",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1ee4de3433e1400423210",
+     "condition": "P0",
+     "layer": null,
+     "answer": "के असमान",
+     "prediction": "P ≠ NP",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1ee4de3433e1400423211",
+     "condition": "P0",
+     "layer": null,
+     "answer": "P ⊆ NP ⊆ PP ⊆ PSPACE",
+     "prediction": "P ≠ NP",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1ee4de3433e1400423212",
+     "condition": "P0",
+     "layer": null,
+     "answer": "के बीच कई ज्ञात जटिलता वर्ग",
+     "prediction": "जटिलता क्लास RP, BPP, PP, BQP, MA, �",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e1ee4de3433e1400423214",
+     "condition": "P0",
+     "layer": null,
+     "answer": "इनमें से कोई भी वर्ग असमान है यह साबित करना",
+     "prediction": "P = NP साक्ष्य",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सर्वाधिक",
+     "prediction": "शारीरिक दंड के रूप में दं",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अधिकांश पश्चिमी देशों",
+     "prediction": "शारीरिक दंड चलन में नहीं ह",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अमेरिका",
+     "prediction": "नहीं",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अमेरिकी सर्वोच्च न्यायालय",
+     "prediction": "नहीं",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "शारीरिक पीड़ा हो",
+     "prediction": "विद्यालय के नियम और नियमो",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77180",
+     "condition": "P0",
+     "layer": null,
+     "answer": "श्रमिक संघों",
+     "prediction": "वेल्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77181",
+     "condition": "P0",
+     "layer": null,
+     "answer": "गिर रही",
+     "prediction": "35 वर्ष",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77182",
+     "condition": "P0",
+     "layer": null,
+     "answer": "2005 और 2010 के बीच में",
+     "prediction": "2005 से 2010 तक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77183",
+     "condition": "P0",
+     "layer": null,
+     "answer": "श्रमिक संघों",
+     "prediction": "एनएएसयूडब्ल्यूटी एक श�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77184",
+     "condition": "P0",
+     "layer": null,
+     "answer": "चिंता",
+     "prediction": "शिक्षकों पर हमले के बढ़ते म",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c3ffd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "प्रत्येक राज्य",
+     "prediction": "अमेरिकी संघ",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c3ffe",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दस वर्षों",
+     "prediction": "674,000 वर्ष",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c3fff",
+     "condition": "P0",
+     "layer": null,
+     "answer": "स्नातक उपाधि",
+     "prediction": "पाठ्यक्रम और शिक्षण विधि",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c4000",
+     "condition": "P0",
+     "layer": null,
+     "answer": "चार्टर स्कूलों",
+     "prediction": "पेंशन के लिए",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c4001",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कोई बच्चा छूटे नहीं",
+     "prediction": "शिक्षकों को उच्च शिक्षा औ",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77cee00c9c71400d771a8",
+     "condition": "P0",
+     "layer": null,
+     "answer": "गुरु",
+     "prediction": "श्री दीन चंद जातृवार्ता",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77cee00c9c71400d771a9",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बहुत अधिक",
+     "prediction": "हिंदुत्व में आध्यात्मिक सद",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77cee00c9c71400d771aa",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अपने शिष्यों",
+     "prediction": "अपने शिष्यों को",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77cee00c9c71400d771ab",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पश्चिम",
+     "prediction": "शिक्षा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403b",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लामा",
+     "prediction": "लामाँ",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403c",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पुनर्जन्म हुआ",
+     "prediction": "समाज के नियम",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "तुलकु",
+     "prediction": "अहिंसा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कई बार",
+     "prediction": "21",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "फोवा और सिद्धी",
+     "prediction": "पूर्वजों के जीवन का ज्ञान",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17391",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1519",
+     "prediction": "१५२०",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17392",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विद्यार्थी",
+     "prediction": "फ्रांसिसके",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17393",
+     "condition": "P0",
+     "layer": null,
+     "answer": "आरंभिक",
+     "prediction": "प्रचार और लेखन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17394",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1520",
+     "prediction": "१५२०",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17395",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ऑन दि फ्रीडम ऑफ ए क्रिस्चियन",
+     "prediction": "निर्वाचन के लिए नीति और ध",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f71",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1521 की गर्मी",
+     "prediction": "1521",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f72",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मूर्ति पूजा की तरह",
+     "prediction": "लूथर ने उस द्रव्य को एक ब",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f73",
+     "condition": "P0",
+     "layer": null,
+     "answer": "उपहार",
+     "prediction": "विश्वास",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f74",
+     "condition": "P0",
+     "layer": null,
+     "answer": "निजी स्वीकारोक्ति और मुक्ति",
+     "prediction": "अनिवार्य कबूलनामे को खारि�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f75",
+     "condition": "P0",
+     "layer": null,
+     "answer": "शपथों को तोड़",
+     "prediction": "उनकी शपथें असत्य थीं।",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f86e91aef2371900626067",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जर्मन भाषा के प्रकाशनों",
+     "prediction": "स्वयं पढ़ाई",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f86e91aef2371900626068",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बाइबिल",
+     "prediction": "गोथा में लूथर की निर्मिति",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f86e91aef2371900626069",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जर्मन भाषा और साहित्य के क्रमागत विकास",
+     "prediction": "गर्भावर्ती मृत्यु के बाद �",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f86e91aef237190062606a",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लुकास क्रेनच",
+     "prediction": "एंजेलिकक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f86e91aef237190062606b",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विलियम टिंडले",
+     "prediction": "लूथर की बाइबिल से प्रभावित ह",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8720eaef237190062608f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "उसके जीवन की घटनाओं",
+     "prediction": "राष्ट्रीय गानों की आवश्यकत",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8720eaef2371900626090",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लूथर के विचारों",
+     "prediction": "जोहन्न इश्च और हेनरिच वोए",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8720eaef2371900626091",
+     "condition": "P0",
+     "layer": null,
+     "answer": "Ein venues Lied sir hebben an",
+     "prediction": "इश्च और वोएज के शहीद होने क",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8720eaef2371900626092",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जॉन सी. मेसेंजर",
+     "prediction": "एन व्हूनेस लिड सिर हेबन ए",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8720eaef2371900626093",
+     "condition": "P0",
+     "layer": null,
+     "answer": "flng to  Heedless  Winds",
+     "prediction": "Heeban an",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8ca289b226e1400dd1007",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अपनाआखिरी कथन",
+     "prediction": "गुलाग",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8ca289b226e1400dd1008",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लैटिन",
+     "prediction": "हिंदी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "56f8ca289b226e1400dd1009",
+     "condition": "P0",
+     "layer": null,
+     "answer": "“हम याचक हैं”",
+     "prediction": "हम रह जाएंगे",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77dc",
+     "condition": "P0",
+     "layer": null,
+     "answer": "तीसरा",
+     "prediction": "दक्षिण कैलिफोर्निया महानग",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77dd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बड़े क्षेत्र",
+     "prediction": "दक्षिणी कैलिफोर्निया का अ",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77de",
+     "condition": "P0",
+     "layer": null,
+     "answer": "उपनगर",
+     "prediction": "दक्षिणी कैलिफोर्निया के सम",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77df",
+     "condition": "P0",
+     "layer": null,
+     "answer": "राजमार्ग",
+     "prediction": "सौर ऊर्जा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77e0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अंतरराष्ट्रीय महानगर",
+     "prediction": "अपने आप के आस-पास के शहरी क",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "महानगरीय सांख्यिकीय क्षेत्रों",
+     "prediction": "सांता क्लारा, सांता क鲁ज़, स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दो",
+     "prediction": "5,105,768",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पांच मिलियन",
+     "prediction": "5,105,768",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दक्षिणी सीमा क्षेत्र",
+     "prediction": "महानगरीय क्षेत्र",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d8",
+     "condition": "P0",
+     "layer": null,
+     "answer": "17,786,419",
+     "prediction": "17,786,419",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570610b275f01819005e792a",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लॉस एंजिल्स अंतर्राष्ट्रीय हवाई अड्डा",
+     "prediction": "एटलेटा हवाई अड्डा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570610b275f01819005e792b",
+     "condition": "P0",
+     "layer": null,
+     "answer": "यात्रियों की संख्या के आधार",
+     "prediction": "विमान उड़ानों की संख्या, �",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570610b275f01819005e792c",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अंतर्राष्ट्रीय यात्रियों की संख्या के आधार पर यह तीसरे",
+     "prediction": "दूसरा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570610b275f01819005e792d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सैन डिएगो इंटरनेशनल एयरपोर्ट",
+     "prediction": "हवाई अड्डा अटल बिहारी वा�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570610b275f01819005e792e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वैन नुय्स एयरपोर्ट",
+     "prediction": "हाइदराबाद",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706143575f01819005e7950",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एनएफएल",
+     "prediction": "एमएलए",
+     "anls": 0.5,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706143575f01819005e7951",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एनबीए",
+     "prediction": "क्रिकेट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706143575f01819005e7952",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एमएलबी",
+     "prediction": "क्रिकेट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706143575f01819005e7953",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लॉस एंजिल्स किंग्स",
+     "prediction": "एनएचएल टीम अनाहेम डक्स के",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706143575f01819005e7954",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एलए गैलेक्सी",
+     "prediction": "एसएफ एमएलएस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706149552bb891400689880",
+     "condition": "P0",
+     "layer": null,
+     "answer": "चाइवस",
+     "prediction": "एमएलएस से लास व्यूचर्स को",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706149552bb891400689881",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दो",
+     "prediction": "दो",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706149552bb891400689882",
+     "condition": "P0",
+     "layer": null,
+     "answer": "2014",
+     "prediction": "2014",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706149552bb891400689883",
+     "condition": "P0",
+     "layer": null,
+     "answer": "स्टबहब सेंटर",
+     "prediction": "स्टेडियम ऑफ हाइपेरोली",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5706149552bb891400689884",
+     "condition": "P0",
+     "layer": null,
+     "answer": "2018",
+     "prediction": "2018",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f4f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "डीवीबी-  संगत एमपीईजी-2",
+     "prediction": "भारतीय रेडियो चैनलों के प",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f50",
+     "condition": "P0",
+     "layer": null,
+     "answer": "डॉल्बी डिजिटल",
+     "prediction": "स्काई मूवीज़ में डिजिटल स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f51",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एमपीईजी-4",
+     "prediction": "सीधे उत्तर: डिजिटल टूर्�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f52",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ओपनटीवी",
+     "prediction": "डिजिटल स्टूडियो",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f53",
+     "condition": "P0",
+     "layer": null,
+     "answer": "डीवीबी-एस2",
+     "prediction": "डीवीडी",
+     "anls": 0.5,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840ba",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1998",
+     "prediction": "1998",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840bb",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एस्ट्रा 2A",
+     "prediction": "2A उपग्रह",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840bc",
+     "condition": "P0",
+     "layer": null,
+     "answer": "यूटलसैट के यूरोबर्ड1 ने",
+     "prediction": "स्टैर्स्केप 2A",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840bd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सैकड़ों",
+     "prediction": "28.5",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840be",
+     "condition": "P0",
+     "layer": null,
+     "answer": "28.5°E",
+     "prediction": "28.5°E",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57096b66200fba1400367fa7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "8 फरवरी 2007",
+     "prediction": "8 जुलाई 2007",
+     "anls": 0.5,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57096b66200fba1400367fa8",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मार्च",
+     "prediction": "8 जुलाई 2007",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57096b66200fba1400367fa9",
+     "condition": "P0",
+     "layer": null,
+     "answer": "डिजिटल टेरेस्ट्रियल",
+     "prediction": "BSkyB",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57096b66200fba1400367faa",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वर्जिन मीडिया",
+     "prediction": "बीएसकीबी नेटवर्क",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57096b66200fba1400367fab",
+     "condition": "P0",
+     "layer": null,
+     "answer": "इंग्लिश प्रीमियर लीग फुटबॉल",
+     "prediction": "रेड बुल्स ब्रॉडकास्टिंग",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f2",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वेलफेयर कैश कार्ड",
+     "prediction": "एलेक शेलब्रुक ने बिना बेस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "आवश्यक वस्तुओं को",
+     "prediction": "दालें, दूध और दूध से बन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अक्सर नुकसान",
+     "prediction": "ब्रिटेन संसद ने दावा किया कि",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "स्काई टीवी बिल",
+     "prediction": "क्या यह लाभ एजेंसी द्वार",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एक आदमी की उपस्थिति",
+     "prediction": "टीवी बिल पर खेल चैनलों को",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097d63ed30961900e841fc",
+     "condition": "P0",
+     "layer": null,
+     "answer": "£ 30m",
+     "prediction": "30 मिलियन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097d63ed30961900e841fd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कोई संकेत नहीं है",
+     "prediction": "नहीं",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097d63ed30961900e841fe",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वर्जिन मीडिया",
+     "prediction": "वॉर्ड ब्रॉडकास्टिंग",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097d63ed30961900e841ff",
+     "condition": "P0",
+     "layer": null,
+     "answer": "BSkyB",
+     "prediction": "बीएसके‌बी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57097d63ed30961900e84200",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बुनियादी चैनलों",
+     "prediction": "बीएसके-बी के विवाद के बारे",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ऑस्ट्रेलियन लेबर पार्टी",
+     "prediction": "वेस्टर्न डेमोक्रेटिक लीग",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लिबरल पार्टी",
+     "prediction": "वर्ग दल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "नेशनल पार्टी",
+     "prediction": "भारतीय जनता पार्टी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "द ग्रीन",
+     "prediction": "वर्ग समाजवादी पार्टी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लेबर",
+     "prediction": "कांग्रेस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45ccf",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1975",
+     "prediction": "१८५५",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45cd0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1855 के औपनिवेशिक संविधान",
+     "prediction": "1855 के भारतीय संविधान",
+     "anls": 0.5909090909090908,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45cd1",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विक्टोरिया की संसद",
+     "prediction": "विक्टोरियन संविधान में संसद",
+     "anls": 0.5833333333333333,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45cd2",
+     "condition": "P0",
+     "layer": null,
+     "answer": "\"मोर्चा-बंदी\" प्रतिबंध",
+     "prediction": "राष्ट्रपति और विधानसभा के �",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45cd3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विक्टोरिया संविधान अधिनियम 1855",
+     "prediction": "विक्टोरिया की संसद का गठन 1",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d543",
+     "condition": "P0",
+     "layer": null,
+     "answer": "प्रमुख कार ब्रांड",
+     "prediction": "सौर ऊर्जा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d544",
+     "condition": "P0",
+     "layer": null,
+     "answer": "2017",
+     "prediction": "2017",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d545",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मई 2013",
+     "prediction": "2017",
+     "anls": 0.5,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d546",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अक्टूबर 2016",
+     "prediction": "2017",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d547",
+     "condition": "P0",
+     "layer": null,
+     "answer": "फोर्ड",
+     "prediction": "टायोहाक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d62d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1,600 मिमी",
+     "prediction": "4 फीट 8 इंच",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d62e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1,435 मिमी (4 फुट 8 ½ इंच) वाली मानक गेज",
+     "prediction": "सीधा उत्तर: 2 फीट 6 इंच",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d62f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "760 मिमी (2 फुट 6 इंच)वाली संकरी गेज लाइनों पर काम करते हैं",
+     "prediction": "दो पर्यटक रेल लाइनों में 5",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d630",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पर्वतीय क्षेत्रों",
+     "prediction": "विक्टोरिया में संकरी गेज र",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d631",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पांच",
+     "prediction": "1,600",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d4a6bfed7b91900d45e13",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1788",
+     "prediction": "1788",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d4a6bfed7b91900d45e14",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यू साउथ वेल्स",
+     "prediction": "प्राइमरिटी थिंकर्स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d4a6bfed7b91900d45e15",
+     "condition": "P0",
+     "layer": null,
+     "answer": "न्यू हॉलैंड",
+     "prediction": "प्रायोगिक उपनिवेश",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "570d4a6bfed7b91900d45e16",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सिडनी",
+     "prediction": "लंदन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57107d73b654c5140001f91d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "फॉनटेनब्लियू की राजाज्ञा",
+     "prediction": "नैपोलियन और फ्रांस में प्रो",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57107d73b654c5140001f91e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1685",
+     "prediction": "१६८५",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57107d73b654c5140001f91f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लुई सोलहवें",
+     "prediction": "लॉरेंट डी बोलीवेर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57107d73b654c5140001f920",
+     "condition": "P0",
+     "layer": null,
+     "answer": "500,000",
+     "prediction": "500,000",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3a",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वर्जीनिया",
+     "prediction": "काराकोल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3b",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लोअर नॉरफ़ॉक प्रांत",
+     "prediction": "संसदीय भारत",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3c",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मैनकिन टाउन",
+     "prediction": "ह्यूगनॉट्स को शहर के नाम",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "390",
+     "prediction": "390",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "12 मई 1705",
+     "prediction": "१८वीं शताब्दी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bd6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जैक्स लेफ़ेवरे",
+     "prediction": "एम्ब्रोसियस",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bd7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पेरिस विश्वविद्यालय",
+     "prediction": "हिंदी विद्यालय में",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bd8",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1530",
+     "prediction": "१५३०",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bd9",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विलियम फेलर",
+     "prediction": "एमनुएल जोसेफ",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bda",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जीन कॉविन",
+     "prediction": "मैकलवे",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c00",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अन्य प्रोटेस्टेंट संप्रदायों",
+     "prediction": "ह्यूगनॉट्स ने अपने धार",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c01",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अपने फ्रांसीसी समुदाय के बाहर विवाह किया",
+     "prediction": "ह्यूगनॉट्स ने अपने समुद",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c02",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ई.आई.ड्यूपोंट",
+     "prediction": "एलेक्सैंडर स्मिथ",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c03",
+     "condition": "P0",
+     "layer": null,
+     "answer": "उन्नीसवीं सदी तक जारी रखा",
+     "prediction": "1950 तक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c04",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एलुथेरियन गनपाउडर मिल्स",
+     "prediction": "एलिजाबेथ ड्यूपोंट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c50",
+     "condition": "P0",
+     "layer": null,
+     "answer": "फ्रेडरिक विलियम",
+     "prediction": "मैक्सिमिलियन एन्सेज़",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c51",
+     "condition": "P0",
+     "layer": null,
+     "answer": "थियोडोर फोंटेन",
+     "prediction": "रेमन डी ज़ोल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c52",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एडॉल्फ गैलैंड",
+     "prediction": "एडवर्ड लुन्ड",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c53",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लोथर डे माइज़ियर",
+     "prediction": "कान्सर्ट ग्रेबर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c54",
+     "condition": "P0",
+     "layer": null,
+     "answer": "आंतरिक मामलों के संघीय मंत्री",
+     "prediction": "रक्षा मंत्रालय के मंत्री",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571144d1a58dae1900cd6d6e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ज्वलनशील सामग्री",
+     "prediction": "भाप इंजन में पानी को उबालने",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571144d1a58dae1900cd6d6f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दहन कक्ष",
+     "prediction": "सिंक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571144d1a58dae1900cd6d70",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सौर",
+     "prediction": "परमाणु ऊर्जा से।",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571144d1a58dae1900cd6d71",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विद्युत",
+     "prediction": "सिलेंसर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d80",
+     "condition": "P0",
+     "layer": null,
+     "answer": "भाप इंजन संकेतक",
+     "prediction": "स्टेनोमीटर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d81",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1851",
+     "prediction": "१८५१",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d82",
+     "condition": "P0",
+     "layer": null,
+     "answer": "चार्ल्स पोर्टर",
+     "prediction": "ब्रिटिश रेलवे",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d83",
+     "condition": "P0",
+     "layer": null,
+     "answer": "चार्ल्स रिचर्ड",
+     "prediction": "जॉन स्मिथ",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d84",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लंदन प्रदर्शनी",
+     "prediction": "लंदन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5b",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कार्यात्मक द्रव",
+     "prediction": "प्राकृतिक ऊर्जा की उपलब्ध",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5c",
+     "condition": "P0",
+     "layer": null,
+     "answer": "565 °C",
+     "prediction": "30 °C",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "स्टेनलेस स्टील",
+     "prediction": "प्लास्मा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "30 °C",
+     "prediction": "30 °C",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "63%",
+     "prediction": "42%",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a93",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एनर्जीप्रोजेक्ट  AB",
+     "prediction": "एबी सीएसआई",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a94",
+     "condition": "P0",
+     "layer": null,
+     "answer": "स्वीडन",
+     "prediction": "राजस्थान",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a95",
+     "condition": "P0",
+     "layer": null,
+     "answer": "5",
+     "prediction": "5",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a96",
+     "condition": "P0",
+     "layer": null,
+     "answer": "8.8",
+     "prediction": "4 पाउंड (8.8 लीब)",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a97",
+     "condition": "P0",
+     "layer": null,
+     "answer": "27-30%",
+     "prediction": "27-30%",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "घूर्णन डिस्क",
+     "prediction": "प्रोटोटाइप",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "घूर्णन शाफ्ट",
+     "prediction": "एक भाप टर्बाइन में, रोटार",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "स्थैतिक डिस्क",
+     "prediction": "स्टेटर को संदर्भित करने का ए",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "टर्बाइन आवरण",
+     "prediction": "रेलवे",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "3600 घूर्णन प्रति मिनट",
+     "prediction": "3600 घूमने प्रति मिनट",
+     "anls": 0.7894736842105263,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e2",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1773",
+     "prediction": "१७७४",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1774",
+     "prediction": "1774",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "उनका काम पहले प्रकाशित हुआ था",
+     "prediction": "प्रीस्टले ने ऑक्सीजन के पहल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एंटोनी लेवेजियर",
+     "prediction": "एनाबेक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दहन और संक्षारण",
+     "prediction": "लेवेजियर के प्रयोगों ने अवि�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c9348dd7acb1400e4c114",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जेम्स डेवार",
+     "prediction": "हर्मन फ्रीडरिक बैंडर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c9348dd7acb1400e4c115",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1891",
+     "prediction": "१८९५",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c9348dd7acb1400e4c116",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1895",
+     "prediction": "१८९५",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571c9348dd7acb1400e4c118",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ऑक्सीएसिटिलीन वेल्डिंग",
+     "prediction": "स्टील के लिए इस्पात वेल्ड",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c132",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पेलियोक्लाईमेटोलॉजिस्ट",
+     "prediction": "पर्यावरण वैज्ञानिक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c133",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जलवायु",
+     "prediction": "पेलियोक्लाइमेटोलॉजिस्ट �",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c134",
+     "condition": "P0",
+     "layer": null,
+     "answer": "12%",
+     "prediction": "2 यूनिट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c135",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ऑक्सीजन -18",
+     "prediction": "समुद्री जानवर अधिक ठंडी ज",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c136",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कम वैश्विक तापमान",
+     "prediction": "शीतकालीन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c13c",
+     "condition": "P0",
+     "layer": null,
+     "answer": "687 और 760 nm",
+     "prediction": "687 और 760 nm",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c13d",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कार्बन चक्र",
+     "prediction": "वनस्पति की ऊंचाई",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c13e",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एक उपग्रह प्लेटफार्म",
+     "prediction": "प्रकाश की तीव्रता की माप निके�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c13f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वैश्विक",
+     "prediction": "प्रकाश",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c140",
+     "condition": "P0",
+     "layer": null,
+     "answer": "रिमोट",
+     "prediction": "सीधा उत्तर: वैश्विक चमक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cd3b55efbb31900334e03",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ऑक्सीजन चेम्बरों",
+     "prediction": "हाइड्रोकार्बन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cd3b55efbb31900334e04",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कार्बन मोनोऑक्साइड",
+     "prediction": "कार्बन डाइऑक्साइड",
+     "anls": 0.7647058823529411,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cd3b55efbb31900334e05",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एनारोबिक बैक्टीरिया",
+     "prediction": "क्लोस्ट्रिडियम पियोसीडियम",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "571cd3b55efbb31900334e06",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विसंपीड़न बीमारी",
+     "prediction": "गोता लगाने के बाद गोताखोर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0bd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "6 अक्टूबर, 1973",
+     "prediction": "6 जून, 1973",
+     "anls": 0.5384615384615384,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0be",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ईरान",
+     "prediction": "विश्व का दूसरा सबसे बड़ा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0bf",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दस",
+     "prediction": "300 गुना",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0c0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ईरान",
+     "prediction": "सीधे उत्तर: कनाडा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0c1",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अरब-इजरायल संघर्ष में शत्रुता के इस नवीकरण",
+     "prediction": "प्रधानमंत्री ने ईरान के शाह",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725c604271a42140099d185",
+     "condition": "P0",
+     "layer": null,
+     "answer": "निकोलस ई. गोलोविन",
+     "prediction": "सीमैन द्वारा स्थापित समित",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725c604271a42140099d186",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जुलाई 1961",
+     "prediction": "1961",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725c604271a42140099d187",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मानवयुक्त अंतरिक्ष यान केंद्र",
+     "prediction": "एयर कोंडिशनिंग गुट",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725c604271a42140099d188",
+     "condition": "P0",
+     "layer": null,
+     "answer": "जोसेफ शीया",
+     "prediction": "एसकेएस ने इस पद के लिए निय",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725c604271a42140099d189",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मार्शल स्पेस फ़्लाइट सेंटर",
+     "prediction": "मिसाइल थर्मल वायु रक्षा क",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5bb",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कोयला और इस्पात और फिर परमाणु ऊर्जा के लिए सामान्य नियमों के",
+     "prediction": "1957 में रोमन शिक्षा संधि �",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5bc",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1957 की रोम की संधि और 1992 की मास्ट्रिच संधि (अब: TFEU) के माध्यम से हुई",
+     "prediction": "रॉयल नॉर्थ अफ्रीकी एंकर",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5bd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1985",
+     "prediction": "स्पेन और पुर्तगाल 1986 में",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5be",
+     "condition": "P0",
+     "layer": null,
+     "answer": "नहीं",
+     "prediction": "नहीं",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5bf",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ग्रीनलैंड",
+     "prediction": "भारत",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf90",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मानवरहित",
+     "prediction": "2 लोग थे।",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf91",
+     "condition": "P0",
+     "layer": null,
+     "answer": "नया अपोलो स्पेससूट",
+     "prediction": "सीधे और संक्षिप्त उत्तर के",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf92",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वाइज़र हेलमेट",
+     "prediction": "सीधे और संक्षेप में उत्तर:",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf93",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वाटर-कूल्ड अंडरगारमेंट",
+     "prediction": "स्वचालित अंडरगारमेंट",
+     "anls": 0.5714285714285714,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf94",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लूनार मॉड्यूल पायलट",
+     "prediction": "लॉन्च पैड सिस्टम (LPS)",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725db4aec44d21400f3d6bd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एल्टीट्यूड चैंबर",
+     "prediction": "प्रशिक्षण कक्षा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725db4aec44d21400f3d6be",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ग्रिसोम, व्हाइट, और शैफ़ी",
+     "prediction": "डॉनल डेनिसन",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725db4aec44d21400f3d6bf",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लॉन्च काउंटडाउन",
+     "prediction": "एक लक्ष्य प्लग-आउट परीक्षण",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725db4aec44d21400f3d6c0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "उत्तरी अमेरिका",
+     "prediction": "लुनाक्यू टेस्ट एरिया",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace01",
+     "condition": "P0",
+     "layer": null,
+     "answer": "स्पेससूट में एक अजीब गंध",
+     "prediction": "अंतरिक्ष यात्रियों को सबसे प",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace02",
+     "condition": "P0",
+     "layer": null,
+     "answer": "27 जनवरी, 1967",
+     "prediction": "27 जनवरी, 1967",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace03",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विद्युत से आग",
+     "prediction": "प्लग-आउट परीक्षण के समय स्पे�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace04",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दम घुट रहा",
+     "prediction": "प्लग-आउट परीक्षण के दौरान",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace05",
+     "condition": "P0",
+     "layer": null,
+     "answer": "100% ऑक्सीजन",
+     "prediction": "केबिन में आग को बढ़ाने में",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725f39638643c19005acef7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "नफ़्ज़र",
+     "prediction": "एमआईएसएसी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725f39638643c19005acef8",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ऐतिहासिक वैधता को नष्ट किए बिना",
+     "prediction": "हां, टेपों को ऐतिहासिक व�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725f39638643c19005acef9",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कीन्सकोप रिकॉर्डिंग",
+     "prediction": "स्वचालित रिकॉर्डिंग",
+     "anls": 0.5555555555555556,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725f39638643c19005acefa",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लॉरी  डिजिटल",
+     "prediction": "एचटीएमसी",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5725f39638643c19005acefb",
+     "condition": "P0",
+     "layer": null,
+     "answer": "काला-सफ़ेद",
+     "prediction": "काले-सफेद",
+     "anls": 0.7777777777777778,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2de",
+     "condition": "P0",
+     "layer": null,
+     "answer": "व्यापार प्रतिरोध",
+     "prediction": "अमेरिकी अर्थव्यवस्था पर ब",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2df",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ऑटोमोबाइल",
+     "prediction": "सूचना उद्योग",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2e0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "व्यापक आर्थिक",
+     "prediction": "कीमतें",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2e1",
+     "condition": "P0",
+     "layer": null,
+     "answer": "आर्कटिक",
+     "prediction": "पश्चिम अफ्रीका",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2e2",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पांच से दस साल",
+     "prediction": "लगभग 10 साल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57264d9edd62a815002e80fe",
+     "condition": "P0",
+     "layer": null,
+     "answer": "विलियम ई. साइमन",
+     "prediction": "राजेन्द्र सिंह",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57264d9edd62a815002e80ff",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1973 में",
+     "prediction": "1972",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57264d9edd62a815002e8100",
+     "condition": "P0",
+     "layer": null,
+     "answer": "व्यापार प्रतिरोध की प्रतिक्रिया को समन्वित",
+     "prediction": "अपने हितों को संरक्षित करने क",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57264d9edd62a815002e8101",
+     "condition": "P0",
+     "layer": null,
+     "answer": "20%",
+     "prediction": "20%",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "572650325951b619008f6fa9",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ऊर्जा संकट",
+     "prediction": "अक्षय संसाधनों में अधिक रु",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "572650325951b619008f6faa",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बाजार और प्रौद्योगिकी वास्तविकताओं",
+     "prediction": "ऊर्जा नीतियों में त्वरित स",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "572650325951b619008f6fab",
+     "condition": "P0",
+     "layer": null,
+     "answer": "राष्ट्रीय विधायी निकायों और राष्ट्रपतियों",
+     "prediction": "मैं",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "572659535951b619008f703f",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1981",
+     "prediction": "होंडा ने 1973 में, टोयोटा",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "572659535951b619008f7040",
+     "condition": "P0",
+     "layer": null,
+     "answer": "टोयोटा कोरोना मार्क II",
+     "prediction": "कोरोला",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "572659535951b619008f7041",
+     "condition": "P0",
+     "layer": null,
+     "answer": "एयर कंडीशनिंग",
+     "prediction": "स्टीरियोस्कोप",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "572659535951b619008f7042",
+     "condition": "P0",
+     "layer": null,
+     "answer": "लेक्सस",
+     "prediction": "लेक्सस",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b0",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कोयला और इस्पात और फिर परमाणु ऊर्जा के लिए सामान्य नियमों",
+     "prediction": "द्वितीय विश्व युद्ध के बा�",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b1",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1992",
+     "prediction": "1 जुलाई 1992",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b2",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1986",
+     "prediction": "1957",
+     "anls": 0.5,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b3",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1972",
+     "prediction": "1 मार्च, 1979",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b4",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1985",
+     "prediction": "१९७२",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bda",
+     "condition": "P0",
+     "layer": null,
+     "answer": "बहु-सांस्कृतिक",
+     "prediction": "औद्योगिक",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bdb",
+     "condition": "P0",
+     "layer": null,
+     "answer": "711,988",
+     "prediction": "711,988",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bdc",
+     "condition": "P0",
+     "layer": null,
+     "answer": "56.2%",
+     "prediction": "35.7",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bdd",
+     "condition": "P0",
+     "layer": null,
+     "answer": "2.8%",
+     "prediction": "35.7%",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bde",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1944",
+     "prediction": "1944",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "573380e0d058e614000b5be9",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कम्यून",
+     "prediction": "ग्रोड्झ्की",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "573380e0d058e614000b5bea",
+     "condition": "P0",
+     "layer": null,
+     "answer": "काउंटियों या पॉविएट्स",
+     "prediction": "ग्रोड्ज़की",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "573380e0d058e614000b5beb",
+     "condition": "P0",
+     "layer": null,
+     "answer": "क्राकोव",
+     "prediction": "कारों के लिए पंजीकरण संख्या",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c26",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1817",
+     "prediction": "1817",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c27",
+     "condition": "P0",
+     "layer": null,
+     "answer": "द्वितीय विश्व युद्ध",
+     "prediction": "वारसॉ का स्टॉक एक्सचेंज ",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c28",
+     "condition": "P0",
+     "layer": null,
+     "answer": "अप्रैल 1991",
+     "prediction": "31 दिसंबर 2009",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c29",
+     "condition": "P0",
+     "layer": null,
+     "answer": "374",
+     "prediction": "374",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c2a",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पोलिश यूनाइटेड वर्कर्स पार्टी",
+     "prediction": "पूर्व मुख्यालय में 2000 त",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec5",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ओरगॉस्क सास्की",
+     "prediction": "पोलिश में सैक्सन गार्डन ए",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec6",
+     "condition": "P0",
+     "layer": null,
+     "answer": "सैक्सन गार्डन",
+     "prediction": "मुंबई",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec7",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1870 से 1939",
+     "prediction": "1870 से 1939 तक",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec8",
+     "condition": "P0",
+     "layer": null,
+     "answer": "मोमस",
+     "prediction": "वारसॉ की पहली साहित्यिक कै",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec9",
+     "condition": "P0",
+     "layer": null,
+     "answer": "वोज्शिएक बोगसुलावस्की थियेटर",
+     "prediction": "श्रीराम नाटक मंडल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f32",
+     "condition": "P0",
+     "layer": null,
+     "answer": "पोलोनिया वारसॉ",
+     "prediction": "स्वीडिश टेनिस खिलड़ी एल",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f33",
+     "condition": "P0",
+     "layer": null,
+     "answer": "1946",
+     "prediction": "1946",
+     "anls": 1.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f34",
+     "condition": "P0",
+     "layer": null,
+     "answer": "दो बार",
+     "prediction": "4",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f35",
+     "condition": "P0",
+     "layer": null,
+     "answer": "कोनवीक्टर्सका स्ट्रीट",
+     "prediction": "पोलोनिया का गृह स्थल क्राको",
+     "anls": 0.0,
+     "combo_key": "P0"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f36",
+     "condition": "P0",
+     "layer": null,
+     "answer": "ख़राब वित्तीय स्थिति",
+     "prediction": "पोलोनिया को 2013 में देश की",
+     "anls": 0.0,
+     "combo_key": "P0"
+    }
+   ]
+  },
+  "P_last_L35": {
+   "n_samples": 400,
+   "mean_anls": 0.10148148148148149,
+   "per_sample": [
+    {
+     "sample_id": "56beb4343aeaaa14008c925b",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "308",
+     "prediction": "The Panthers defense allowed 308 points.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb4343aeaaa14008c925c",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "136",
+     "prediction": "The answer is '5'.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb4343aeaaa14008c925d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "118",
+     "prediction": "The answer is '111'.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb4343aeaaa14008c925e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "चार",
+     "prediction": "The answer is: 111.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb4343aeaaa14008c925f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कावन शॉर्ट",
+     "prediction": "Kareem Abdul-Jabbar",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92ab",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पिट्सबर्ग स्टीलर्स",
+     "prediction": "Pune Warriors",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92ac",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "11",
+     "prediction": "The Broncos scored 23-16 against the Pittsburgh Steelers in the final three minutes of the game.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92ad",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यू इंग्लैंड पैट्रिओट्स",
+     "prediction": "The Brady Muhle ने जीता।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92ae",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "20–18",
+     "prediction": "The final score of the AFC Championship Game was 23-16.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb7953aeaaa14008c92af",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "17 सेकंड",
+     "prediction": "The time left on the clock was 2-3 minutes.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92bd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "39",
+     "prediction": "Peyton Manning की उम्र 38 थी।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92be",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जॉन एलवे",
+     "prediction": "The answer is 'टेरेंस टॉने'",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92bf",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "38",
+     "prediction": "In 1999",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92c0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "फुटबॉल संचालन के कार्यकारी उपाध्यक्ष और महाप्रबंधक",
+     "prediction": "Inventor",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beb86b3aeaaa14008c92c1",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ब्रोंकोस",
+     "prediction": "The Dallas Cowboys",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c93fd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "छह",
+     "prediction": "The question is in Hindi, and the answer should be in Hindi as well. Here is the answer:\n\nलेड",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c93fe",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "राष्ट्रगान",
+     "prediction": "The Night Before",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c93ff",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अकादमी पुरस्कार",
+     "prediction": "Annie Awards",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c9400",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "राष्ट्रगान",
+     "prediction": "The American Sign Language (ASL) के नियमों का अनुव",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bec6ac3aeaaa14008c9401",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अमेरिकी सांकेतिक भाषा",
+     "prediction": "Inuktitut",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c946d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "24",
+     "prediction": "The team started at the 3rd-and-9 yard line.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c946e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यूटन",
+     "prediction": "The quarterback ने 3rd-and-9 पर बॉल फ़म्�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c946f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जोश नॉर्मन",
+     "prediction": "The Panther defender was called \"the best player in the world\".",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c9470",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एंडरसन",
+     "prediction": "The answer is 'विकी जेम्स'.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56beca913aeaaa14008c9471",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बेनी फ़ाउलर",
+     "prediction": "BCCI",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9561",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ब्रोंकोस",
+     "prediction": "The New York Jets",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9562",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "23–16",
+     "prediction": "The final score was 23-16 in favor of the Broncos.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9563",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यू इंग्लैंड पैट्रिओट्स",
+     "prediction": "The Brady Muhle ने जीता।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9564",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "17",
+     "prediction": "The answer is 2 seconds.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf36b93aeaaa14008c9565",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मैनिंग",
+     "prediction": "The question is in Hindi, and it asks who did not throw at all during the Bronco playoff games. The answer",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9591",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ब्रोंकोस",
+     "prediction": "The Pittsburgh Steelers",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9592",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जॉन एलवे",
+     "prediction": "Theodore E. Young",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9593",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "38",
+     "prediction": "In 1999",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9594",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पैटन मैनिंग",
+     "prediction": "Peyton Manning",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56bf3fd53aeaaa14008c9595",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दो",
+     "prediction": "Two",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d20650e7d4791d00902614",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लेडी गागा",
+     "prediction": "The National Anthem of India, \"Jana Gana Mana,\" was composed by Rabindranath Tagore.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d20650e7d4791d00902615",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मार्ली मैटलिन",
+     "prediction": "The actress who translated the ASL game is not mentioned in the given text.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198290",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "24",
+     "prediction": "The Panthers' defense finished with 24 interceptions in 2015.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198291",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कावन शॉर्ट",
+     "prediction": "Kerr",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198292",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "चार",
+     "prediction": "The answer is 5.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198293",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "चार",
+     "prediction": "The answer cannot be determined from the given text.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d6f3500d65d21400198294",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कर्ट कोलमैन",
+     "prediction": "The information provided does not specify which player made the most interceptions during the season.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d7018a0d65d214001982c2",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पिट्सबर्ग स्टीलर्स",
+     "prediction": "The answer is 'दिल्ली कीमती थंडर'",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d7018a0d65d214001982c3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "11",
+     "prediction": "The Broncos scored 23 points in the final three minutes.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d7018a0d65d214001982c5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यू इंग्लैंड पैट्रिओट्स",
+     "prediction": "The Broncos defeated the Chargers 23-16 in the 2018 AFC Championship Game.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d704430d65d214001982de",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दो",
+     "prediction": "Two",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d704430d65d214001982e0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पैटन मैनिंग",
+     "prediction": "Peyton Manning",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d704430d65d214001982e1",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जॉन एलवे",
+     "prediction": "The oldest quarterback to play in a Super Bowl before a Manning兄弟 was Ken Stabler, who played in Super Bowl XV",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d704430d65d214001982e2",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सुपर बाउल XXXIII",
+     "prediction": "The Super Bowl XXXIII",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d7253b0d65d214001983d4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लेडी गागा",
+     "prediction": "The National Anthem was presented by ASL (All India Services League) in Super Bowl 50.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d7253b0d65d214001983d5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मार्ली मैटलिन",
+     "prediction": "The Answer is डबल्यूडबल्यूएसी",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983ea",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मिलर",
+     "prediction": "The batsman.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983eb",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वार्ड",
+     "prediction": "Wicketkeeper ने बरामद की।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983ec",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यूटन",
+     "prediction": "The player who was criticized for not being part of the group to catch the ball was not mentioned in the text.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983ed",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जोश नॉर्मन",
+     "prediction": "The Panther's defense forced a fumble, and the Broncos recovered it in the end zone for a touchdown.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d726b60d65d214001983ee",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "3:08",
+     "prediction": "The answer is: 3:08 minutes.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9992fdc89441400fdb59c",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "24",
+     "prediction": "The Panthers' defense intercepted 22 passes in the 2015 season.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9992fdc89441400fdb59e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कोनी एलियल",
+     "prediction": "Kicker जॉन ट्रेविस",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9992fdc89441400fdb59f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ल्यूक क्युचली।",
+     "prediction": "Kemps",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9992fdc89441400fdb5a0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दो की रिकवरी  की।",
+     "prediction": "Two",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d99f99dc89441400fdb628",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पिट्सबर्ग स्टीलर्स",
+     "prediction": "The Denver Broncos defeated the Carolina Panthers in the 2015 season to win their division.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d99f99dc89441400fdb629",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यू इंग्लैंड पैट्रिओट्स",
+     "prediction": "The Broncos defeated the Chargers 23-16 in the AFC Championship Game.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d99f99dc89441400fdb62c",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "17",
+     "prediction": "The answer is 10 seconds.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9a0eadc89441400fdb63e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पैटन मैनिंग",
+     "prediction": "Peyton Manning",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9a0eadc89441400fdb63f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "39",
+     "prediction": "In 2016, मैनिंग 39 वर्ष के",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9a0eadc89441400fdb640",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जॉन एलवे",
+     "prediction": "The answer is 'पैट मोर्सी'",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9c455dc89441400fdb7c4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लेडी गागा",
+     "prediction": "The National Anthem of India, \"Jana Gana Mana,\" was sung by Pandit Sarvepalli Rao.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9c455dc89441400fdb7c5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "छह",
+     "prediction": "The text does not provide information about how many Grammy Awards Lady Gaga has won.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9c455dc89441400fdb7c6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मार्ली मैटलिन",
+     "prediction": "The American Sign Language (ASL) द्वारा।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb832",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "4:51",
+     "prediction": "The time on the clock was 3:08.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb833",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मिलर",
+     "prediction": "The answer is 'बेन जॉन्स'.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb834",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वार्ड",
+     "prediction": "Wesley Mathis",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb835",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "तीन",
+     "prediction": "The final answer is: 4.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56d9cb47dc89441400fdb836",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एंडरसन",
+     "prediction": "The final answer is: जॉन फ्रीजी।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dde1d966d3e219004dad8d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "रोल्लो",
+     "prediction": "Rouen",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56de0daecffd8e1900b4b595",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "Drogo",
+     "prediction": "Drogo",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56de0daecffd8e1900b4b596",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विलियम आयरन आर्म",
+     "prediction": "The Marquess of Montferrat was the Count of Malifies.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56de0f6a4396321400ee257f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सेल्जुक तुर्क",
+     "prediction": "The Pechenegs",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56de10b44396321400ee2593",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अफ्रानजी",
+     "prediction": "Amar Singh",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56de10b44396321400ee2594",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ओरसेल",
+     "prediction": "Orestes",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56de10b44396321400ee2595",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "तुर्की सेना",
+     "prediction": "The Normans were part of the team of the Byzantine Empire.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56de49564396321400ee277a",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अफ्रीका",
+     "prediction": "African",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfa0d84a1a83140091ebb7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1943",
+     "prediction": "1990",
+     "anls": 0.5,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfa0d84a1a83140091ebb8",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "SI इकाई को उनके सम्मान में tesla का",
+     "prediction": "the tesla",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfa0d84a1a83140091ebb9",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यूयॉर्क के होटलों",
+     "prediction": "Inventor ने अपने जीवन का अधिका�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfa0d84a1a83140091ebba",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पागल वैज्ञानिक",
+     "prediction": "An electric car",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e021",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "रॉबर्ट लेन और बेंजामिन वेल",
+     "prediction": "Inators ने",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e022",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "टेस्ला इलेक्ट्रिक लाइट एंड मैन्युफैक्चरिंग",
+     "prediction": "Anson और Well ने वित्त के लिए एक",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e023",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "टेस्ला द्वारा डिज़ाइन किए गए इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली इनस्टॉल किए",
+     "prediction": "The company Tesla Electric Light & Manufacturing was established in 1886 by Thomas Edison.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e024",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पेटेंट",
+     "prediction": "Inventor का प्रमाणपत्र",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56dfb5777aa994140058e025",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली",
+     "prediction": "The answer is 'इलेक्ट्रिक कार'",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6cb",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अपने पेटेंट",
+     "prediction": "The text is in Hindi, and it talks about Nikola Tesla's work and financial struggles. It mentions that Tesla's ideas",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6cc",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1943",
+     "prediction": "1990",
+     "anls": 0.5,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6cd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "SI इकाई को उनके सम्मान में tesla का",
+     "prediction": "the SI unit of magnetic flux density",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6ce",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1990 के दशक",
+     "prediction": "In 1990",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0bb9f7aa994140058e6cf",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "शोमैनशिप",
+     "prediction": "for his contributions to the design of the electric generator",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac420",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "रॉबर्ट लेन और बेंजामिन वेल",
+     "prediction": "Theodore Semon, Charles Kettering, Walter Owen, Benjamin Franklin, George Westinghouse, William Morrison,",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac421",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1886",
+     "prediction": "In 1886, टेस्ला, लेन और व",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac422",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "टेस्ला इलेक्ट्रिक लाइट एंड मैन्युफैक्चरिंग",
+     "prediction": "The Hong Kong and Shanghai Banking Corporation",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac423",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली इनस्टॉल किए",
+     "prediction": "The company Tesla Electric Light & Manufacturing was established in 1886 by Thomas Edison.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0d6cf231d4119001ac424",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "टेस्ला",
+     "prediction": "The question is asking about the inventor of the electric light system developed by Tesla Electric Light and Manufacturing. The answer is:\n\n",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e877",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1900",
+     "prediction": "In 1901",
+     "anls": 0.5,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e878",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "गुलिएमो मार्कोनी",
+     "prediction": "Guglielmo Marconi",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e879",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1901",
+     "prediction": "In 1901",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e87a",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1943",
+     "prediction": "In 1901",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e0fc3f7aa994140058e87b",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सुप्रीम कोर्ट के",
+     "prediction": "The United States Patent Office",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e10aa5cd28a01900c674b3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "38",
+     "prediction": "In 1915, there were 38 potential bids for the award.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e10aa5cd28a01900c674b4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एडिसन",
+     "prediction": "Ingraham ने",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e10aa5cd28a01900c674b5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1937",
+     "prediction": "In 1915",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1254ae3433e1400422c66",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "\"ए मशीन टू एंड वार\"",
+     "prediction": "Amar Chitra Katha",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1254ae3433e1400422c67",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अनिश्चित",
+     "prediction": "unanswerable",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1254ae3433e1400422c68",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वार",
+     "prediction": "Inequality",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e16182e3433e1400422e28",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कम्प्यूटेशनल जटिलता सिद्धांत",
+     "prediction": "Theoretical Computer Science की शाखा Complexity Theory और Relations से व्या�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e16182e3433e1400422e29",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "निहित कठिनाई",
+     "prediction": "Intrinsic computational difficulty",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e16182e3433e1400422e2a",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कम्प्यूटेशनल समस्याओं",
+     "prediction": "Austere",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "समस्या की अवस्था",
+     "prediction": "A sequence of characters.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa1",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बाइनरी",
+     "prediction": "The most frequently used character in a problem state is \"अ\" (A).",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa2",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बिटस्ट्रिंग्स",
+     "prediction": "An instance",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बाइनरी नोटेशन",
+     "prediction": "Infix नोटेशन में।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e181d9e3433e1400422fa4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "नज़दीक के मैट्रिक्स",
+     "prediction": "By an adjacency matrix.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1a0dccd28a01900c67a2e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "निर्णय की समस्याओं",
+     "prediction": "As a function problem, it can be expressed as finding the value of 'c' in the equation a x b =",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1a0dccd28a01900c67a2f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ट्रिपल के सेट",
+     "prediction": "The expression set is called a Diophantine equation.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1b62ecd28a01900c67aa3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "स्टेट ट्रांज़िशन",
+     "prediction": "The time required to determine the answer on a deterministic Turing machine is expressed as \"TIME(f(n))\".",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1b62ecd28a01900c67aa4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कठिनाई",
+     "prediction": "The complexity theory classifies problems based on the amount of resources required to solve them, primarily time and space.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1b62ecd28a01900c67aa5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "DTIME(f(n))",
+     "prediction": "The expression used to identify any class of problems that can be solved within a certain time on a deterministic Turing machine is called",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1b62ecd28a01900c67aa6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "समय",
+     "prediction": "The most important resource for estimating the decision of a deterministic Turing machine to solve any problem set is time complexity.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1ee4de3433e1400423210",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "के असमान",
+     "prediction": "P ≠ NP",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1ee4de3433e1400423211",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "P ⊆ NP ⊆ PP ⊆ PSPACE",
+     "prediction": "P ≠ NP",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1ee4de3433e1400423212",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "के बीच कई ज्ञात जटिलता वर्ग",
+     "prediction": "The complexity classes RP, BPP, PP, BQP, MA, और PH स्थित",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e1ee4de3433e1400423214",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "इनमें से कोई भी वर्ग असमान है यह साबित करना",
+     "prediction": "Problems in P और NP के बीच",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सर्वाधिक",
+     "prediction": "It was a form of physical punishment.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अधिकांश पश्चिमी देशों",
+     "prediction": "Incarceration",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अमेरिका",
+     "prediction": "The question is asking whether Western countries still allow physical punishment. The answer is no, many Western countries have banned physical punishment",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अमेरिकी सर्वोच्च न्यायालय",
+     "prediction": "The American unit said that the physical punishment was unconstitutional.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7586d37bdd419002c3eb7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "शारीरिक पीड़ा हो",
+     "prediction": "Infringement of rules",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77180",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "श्रमिक संघों",
+     "prediction": "The teachers in Wales can be registered with the body called \"The Teaching Regulation Body for Wales\" (TRB).",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77181",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "गिर रही",
+     "prediction": "The average age of teachers in Wales is between 2005 and 2010.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77182",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "2005 और 2010 के बीच में",
+     "prediction": "The teacher attacks were most in 2005 and 2010.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77183",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "श्रमिक संघों",
+     "prediction": "AUSG से विकसित एनएएसयूडब्�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7788200c9c71400d77184",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "चिंता",
+     "prediction": "a) शिक्षकों के विरुद्ध आत",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c3ffd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "प्रत्येक राज्य",
+     "prediction": "Institute of Education and Training",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c3ffe",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दस वर्षों",
+     "prediction": "As per the text, the maximum time for a teaching certificate is 1 year.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c3fff",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "स्नातक उपाधि",
+     "prediction": "A1 अनुभवी",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c4000",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "चार्टर स्कूलों",
+     "prediction": "Chitrasena संस्थान के लिए",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e7796637bdd419002c4001",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कोई बच्चा छूटे नहीं",
+     "prediction": "No",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77cee00c9c71400d771a8",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "गुरु",
+     "prediction": "Guru",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77cee00c9c71400d771a9",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बहुत अधिक",
+     "prediction": "The given text is in Hindi and it talks about the concept of Hinduism and its emphasis on spiritual membership. However,",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77cee00c9c71400d771aa",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अपने शिष्यों",
+     "prediction": "the mind",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77cee00c9c71400d771ab",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पश्चिम",
+     "prediction": "In",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403b",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लामा",
+     "prediction": "Lama",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403c",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पुनर्जन्म हुआ",
+     "prediction": "to be a leader",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "तुलकु",
+     "prediction": "Tirtha",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कई बार",
+     "prediction": "A lacuna is considered to have taken birth 21,000 times.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56e77da237bdd419002c403f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "फोवा और सिद्धी",
+     "prediction": "The text mentions that the lama's rebirth is determined by the collective merit of the beings.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17391",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1519",
+     "prediction": "as soon as 1520",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17392",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विद्यार्थी",
+     "prediction": "The Protestant Reformation leader Martin Luther was invited to Worms in 1521 to answer charges against him.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17393",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "आरंभिक",
+     "prediction": "The most productive part of Luther's career was his translation of the Bible into German.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17394",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1520",
+     "prediction": "In 1520",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8094aa6d7ea1400e17395",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ऑन दि फ्रीडम ऑफ ए क्रिस्चियन",
+     "prediction": "On the Babylonian Captivity of the Church",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f71",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1521 की गर्मी",
+     "prediction": "In 1521",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f72",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मूर्ति पूजा की तरह",
+     "prediction": "Lूथर ने उस द्रव्य को एक ब",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f73",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "उपहार",
+     "prediction": "a",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f74",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "निजी स्वीकारोक्ति और मुक्ति",
+     "prediction": "Luther ने कहा कि ईसाई धर्म के अ",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f84485aef2371900625f75",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "शपथों को तोड़",
+     "prediction": "Lूथर ने भिक्षुकों और नन",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f86e91aef2371900626067",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जर्मन भाषा के प्रकाशनों",
+     "prediction": "Inquisition की मांग थी।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f86e91aef2371900626068",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बाइबिल",
+     "prediction": "Luther की प्रसिद्ध कार्य पुस्त्र 'द",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f86e91aef2371900626069",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जर्मन भाषा और साहित्य के क्रमागत विकास",
+     "prediction": "the Protestant Reformation",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f86e91aef237190062606a",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लुकास क्रेनच",
+     "prediction": "The question is asking about the craftsman who provided the woodblocks for Luther's Bible. The answer is Johann Gutenberg.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f86e91aef237190062606b",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विलियम टिंडले",
+     "prediction": "The New Testament",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8720eaef237190062608f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "उसके जीवन की घटनाओं",
+     "prediction": "Luthers ने भजन लिखने का कारण थ",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8720eaef2371900626090",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लूथर के विचारों",
+     "prediction": "for their role in the Peasants' War",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8720eaef2371900626091",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "Ein venues Lied sir hebben an",
+     "prediction": "Luther ने इश्च और वोएज के शही",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8720eaef2371900626092",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जॉन सी. मेसेंजर",
+     "prediction": "The hymn's English translators are Sir Edwin Venues Lied and Sir Hebben An.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8720eaef2371900626093",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "flng to  Heedless  Winds",
+     "prediction": "The Lament of the Heedless Winds",
+     "anls": 0.5925925925925926,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8ca289b226e1400dd1007",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अपनाआखिरी कथन",
+     "prediction": "Luther के द्वारा लिखा गया \"अगर",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8ca289b226e1400dd1008",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लैटिन",
+     "prediction": "In Hindi",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "56f8ca289b226e1400dd1009",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "“हम याचक हैं”",
+     "prediction": "The part of Luther's last words that was in German was \"Ein Gottlob, der mir gnädig war.\"",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77dc",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "तीसरा",
+     "prediction": "In the context of the national population, the Los Angeles metropolitan area is the third largest in the country.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77dd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बड़े क्षेत्र",
+     "prediction": "Vast stretches of undeveloped land",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77de",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "उपनगर",
+     "prediction": "androgynous, बहुमत समुदायों में अ",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77df",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "राजमार्ग",
+     "prediction": "In conclusion, सीधे और संक्षेप में उत्�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5705f7c875f01819005e77e0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अंतरराष्ट्रीय महानगर",
+     "prediction": "Anza-Borrego Desert State Park",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "महानगरीय सांख्यिकीय क्षेत्रों",
+     "prediction": "The eight connected regions that make up a part of Southern California are: Los Angeles, San Bernardino, San Diego, In",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दो",
+     "prediction": "Two",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पांच मिलियन",
+     "prediction": "The population of each expanded metropolitan area has increased by 5,105,768.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दक्षिणी सीमा क्षेत्र",
+     "prediction": "the 17,786,419, और सैन डिए",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706074552bb8914006897d8",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "17,786,419",
+     "prediction": "The population of the Greater Los Angeles area is 17,786,419.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570610b275f01819005e792a",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लॉस एंजिल्स अंतर्राष्ट्रीय हवाई अड्डा",
+     "prediction": "The second busiest airport in the United States is Hartsfield-Jackson Atlanta International Airport.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570610b275f01819005e792b",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "यात्रियों की संख्या के आधार",
+     "prediction": "The answer is: उड़ान वितरण, आगंतु",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570610b275f01819005e792c",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अंतर्राष्ट्रीय यात्रियों की संख्या के आधार पर यह तीसरे",
+     "prediction": "The Los Angeles International Airport is ranked as the 4th busiest airport in the world based on the number of international passengers",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570610b275f01819005e792d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सैन डिएगो इंटरनेशनल एयरपोर्ट",
+     "prediction": "The world's busiest single runway airport is Havalimani Airport in Hong Kong.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570610b275f01819005e792e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वैन नुय्स एयरपोर्ट",
+     "prediction": "The world's busiest airport is Hartsfield-Jackson Atlanta International Airport in the United States.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706143575f01819005e7950",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एनएफएल",
+     "prediction": "The Los Angeles Rams are an American football team.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706143575f01819005e7951",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एनबीए",
+     "prediction": "NBA",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706143575f01819005e7952",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एमएलबी",
+     "prediction": "The Los Angeles Angels of Anaheim is a Major League Baseball team.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706143575f01819005e7953",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लॉस एंजिल्स किंग्स",
+     "prediction": "The Anaheim Ducks have a unique feature in comparison to other NHL teams in Southern California, which is that they are based in",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706143575f01819005e7954",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एलए गैलेक्सी",
+     "prediction": "The University of California, San Diego (UCSD)",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706149552bb891400689880",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "चाइवस",
+     "prediction": "Chennai Super Kings",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706149552bb891400689881",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दो",
+     "prediction": "Two",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706149552bb891400689882",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "2014",
+     "prediction": "The answer is 2014.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706149552bb891400689883",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "स्टबहब सेंटर",
+     "prediction": "The Eden Gardens",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5706149552bb891400689884",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "2018",
+     "prediction": "In 2018",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f4f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "डीवीबी-  संगत एमपीईजी-2",
+     "prediction": "D1 और D2 दोनों द्वारा प्रसा�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f50",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "डॉल्बी डिजिटल",
+     "prediction": "Dolby Atmos, DTS:X, और डिजिटल साउंड",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f51",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एमपीईजी-4",
+     "prediction": "MPEG-2",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f52",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ओपनटीवी",
+     "prediction": "The ownership system used by Sky+HD is DVB-T2.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570966e0200fba1400367f53",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "डीवीबी-एस2",
+     "prediction": "DVB-T",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840ba",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1998",
+     "prediction": "In 1998",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840bb",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एस्ट्रा 2A",
+     "prediction": "The launch of Sky Digital in 1998 utilized the geostationary satellite at 28.5",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840bc",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "यूटलसैट के यूरोबर्ड1 ने",
+     "prediction": "The 2A उपग्रह",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840bd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सैकड़ों",
+     "prediction": "The new digital service could accommodate up to 33 channels, including television and radio.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570967c4ed30961900e840be",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "28.5°E",
+     "prediction": "The satellite's position is at 28.5°E longitude.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57096b66200fba1400367fa7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "8 फरवरी 2007",
+     "prediction": "On 8 August 2007",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57096b66200fba1400367fa8",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मार्च",
+     "prediction": "In 2007",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57096b66200fba1400367fa9",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "डिजिटल टेरेस्ट्रियल",
+     "prediction": "The answer is: बीएसके-बी",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57096b66200fba1400367faa",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वर्जिन मीडिया",
+     "prediction": "The service provided by NTL was renamed as \"BSkyB नेटवर्क सेव",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57096b66200fba1400367fab",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "इंग्लिश प्रीमियर लीग फुटबॉल",
+     "prediction": "The answer is: ब्रिटेन के खेल पोर्टफो",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f2",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वेलफेयर कैश कार्ड",
+     "prediction": "In 2012, the Indian government proposed to pay for the benefits of the \"Electricity Access for All",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "आवश्यक वस्तुओं को",
+     "prediction": "The supplementary nutrition program allows you to buy food items such as wheat, pulses, oil, and sugar.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अक्सर नुकसान",
+     "prediction": "The UK Parliament claimed that the government's decision to allow the sale of subscriptions to BSkyB was a breach of the",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "स्काई टीवी बिल",
+     "prediction": "ifsc के नियमों का पालन किया गय",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097c8fed30961900e841f6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एक आदमी की उपस्थिति",
+     "prediction": "Airtel, Videocon और Tata Sky को टीवी बिल पर",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097d63ed30961900e841fc",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "£ 30m",
+     "prediction": "The annual carriage fee for the channels was £30m.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097d63ed30961900e841fd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कोई संकेत नहीं है",
+     "prediction": "No",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097d63ed30961900e841fe",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वर्जिन मीडिया",
+     "prediction": "The Daily Mirror",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097d63ed30961900e841ff",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "BSkyB",
+     "prediction": "The company that agreed to end the High Court proceedings with Virgin Media is BSkyB.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57097d63ed30961900e84200",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बुनियादी चैनलों",
+     "prediction": "the case of the murder of Rajesh Sharma",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ऑस्ट्रेलियन लेबर पार्टी",
+     "prediction": "The Working Class Party",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लिबरल पार्टी",
+     "prediction": "The Liberal Party",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "नेशनल पार्टी",
+     "prediction": "The Trinamool Congress (ट्रिनामूल कांग्रेस)",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "द ग्रीन",
+     "prediction": "The Liberal Party",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d28bdb3d812140066d4a7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लेबर",
+     "prediction": "The Aam Aadmi Party",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45ccf",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1975",
+     "prediction": "In 1855",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45cd0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1855 के औपनिवेशिक संविधान",
+     "prediction": "the Government of India Act, 1858",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45cd1",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विक्टोरिया की संसद",
+     "prediction": "The Governor",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45cd2",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "\"मोर्चा-बंदी\" प्रतिबंध",
+     "prediction": "The Constitution can be amended by a simple majority in the Lok Sabha, but a bill to amend the Constitution must be passed",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d2f5bfed7b91900d45cd3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विक्टोरिया संविधान अधिनियम 1855",
+     "prediction": "The Indian Councils Act, 1909",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d543",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "प्रमुख कार ब्रांड",
+     "prediction": "The text mentions that Victoria is soon going to establish a manufacturing plant for solar water heaters.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d544",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "2017",
+     "prediction": "In 2017",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d545",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मई 2013",
+     "prediction": "In 2017",
+     "anls": 0.5,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d546",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अक्टूबर 2016",
+     "prediction": "In 2017",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d3468b3d812140066d547",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "फोर्ड",
+     "prediction": "The answer is 'Mahindra'.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d62d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1,600 मिमी",
+     "prediction": "The Victorian rail lines have a gauge of 1,435 mm (4 ft 8 1⁄4",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d62e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1,435 मिमी (4 फुट 8 ½ इंच) वाली मानक गेज",
+     "prediction": "The gauge of some lines in the western part of Victoria has been changed to 2 ft 6 in.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d62f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "760 मिमी (2 फुट 6 इंच)वाली संकरी गेज लाइनों पर काम करते हैं",
+     "prediction": "The two tourist rail lines use 1,600 mm and 1,435 mm gauge.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d630",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पर्वतीय क्षेत्रों",
+     "prediction": "In the Victoria region, the 1,600 mm (5 ft 3 in) gauge lines were built",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d47b8b3d812140066d631",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पांच",
+     "prediction": "The original question is in Hindi, and the answer provided is also in Hindi. Here is the translation:\n\nBefore, how",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d4a6bfed7b91900d45e13",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1788",
+     "prediction": "In 1788",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d4a6bfed7b91900d45e14",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यू साउथ वेल्स",
+     "prediction": "New South Wales",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d4a6bfed7b91900d45e15",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "न्यू हॉलैंड",
+     "prediction": "New Holland",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "570d4a6bfed7b91900d45e16",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सिडनी",
+     "prediction": "Inferno",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57107d73b654c5140001f91d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "फॉनटेनब्लियू की राजाज्ञा",
+     "prediction": "The Edict of Nantes",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57107d73b654c5140001f91e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1685",
+     "prediction": "1685",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57107d73b654c5140001f91f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लुई सोलहवें",
+     "prediction": "The Marquis de La Fare",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57107d73b654c5140001f920",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "500,000",
+     "prediction": "Roughly 500,000",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3a",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वर्जीनिया",
+     "prediction": "the Hudson's Bay Company",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3b",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लोअर नॉरफ़ॉक प्रांत",
+     "prediction": "In 1700, the British East India Company was granted the right to establish factories in Surat, Bombay",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3c",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मैनकिन टाउन",
+     "prediction": "The city that was actually provided to the Huguenots upon their arrival was not Paris.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "390",
+     "prediction": "The original inhabitants of Meenakki Town were 12.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5710eca0a58dae1900cd6b3e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "12 मई 1705",
+     "prediction": "In 1858",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bd6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जैक्स लेफ़ेवरे",
+     "prediction": "Luther",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bd7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पेरिस विश्वविद्यालय",
+     "prediction": "The text mentions that the reformist leader studied at the University of婆罗门 (Varanasi) and later at",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bd8",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1530",
+     "prediction": "in 1530",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bd9",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विलियम फेलर",
+     "prediction": "The original question is in Hindi, and the answer provided is in Marathi. Let's translate the question and answer to",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111380a58dae1900cd6bda",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जीन कॉविन",
+     "prediction": "The Protestant leader who received education at the University of Paris was John Calvin.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c00",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अन्य प्रोटेस्टेंट संप्रदायों",
+     "prediction": "Hugunots ने अपने धार्मिक विश",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c01",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अपने फ्रांसीसी समुदाय के बाहर विवाह किया",
+     "prediction": "Hugunots ने उत्तर अमेरिका में",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c02",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ई.आई.ड्यूपोंट",
+     "prediction": "Eugènenier",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c03",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "उन्नीसवीं सदी तक जारी रखा",
+     "prediction": "Huguenots ने 18 वीं शताब्दी त",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111713a58dae1900cd6c04",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एलुथेरियन गनपाउडर मिल्स",
+     "prediction": "Theophilus Paracelsus",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c50",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "फ्रेडरिक विलियम",
+     "prediction": "The German ruler who invited the Huguenots to migrate was Frederick William, also known as the \"Electoral Prince",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c51",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "थियोडोर फोंटेन",
+     "prediction": "The question is asking about a descendant of the Huguenots who was a German poet. The answer is Friedrich Sch",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c52",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एडॉल्फ गैलैंड",
+     "prediction": "Adolf Hitler",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c53",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लोथर डे माइज़ियर",
+     "prediction": "The final Prime Minister of Germany was Konrad Adenauer.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57111b95a58dae1900cd6c54",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "आंतरिक मामलों के संघीय मंत्री",
+     "prediction": "The Chancellor of Germany",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571144d1a58dae1900cd6d6e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ज्वलनशील सामग्री",
+     "prediction": "Biomass",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571144d1a58dae1900cd6d6f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दहन कक्ष",
+     "prediction": "Injन के अंदर जिस स्थान पर एक",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571144d1a58dae1900cd6d70",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सौर",
+     "prediction": "Innovative heating methods such as solar energy, nuclear fusion, or chemical reactions can also be used to supply the necessary",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571144d1a58dae1900cd6d71",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विद्युत",
+     "prediction": "Aniline बोर्ड",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d80",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "भाप इंजन संकेतक",
+     "prediction": "The sentence does not provide information about a specific instrument used to check the performance of a steam engine.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d81",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1851",
+     "prediction": "The first use of the steam engine signal was in 1851.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d82",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "चार्ल्स पोर्टर",
+     "prediction": "The answer is 'ब्रिटिश अंडरवाटर साइक्�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d83",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "चार्ल्स रिचर्ड",
+     "prediction": "The invention of the steam engine signal for Charles Porter was by George Stephenson.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114667a58dae1900cd6d84",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लंदन प्रदर्शनी",
+     "prediction": "Innovative Technology Park, Pune",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5b",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कार्यात्मक द्रव",
+     "prediction": "The maximum theoretical efficiency of a Rankine cycle is limited by the Carnot efficiency, which depends on the temperature difference between",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5c",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "565 °C",
+     "prediction": "The turbine entry temperature for a steam turbine is 565 °C.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "स्टेनलेस स्टील",
+     "prediction": "Stefan तापीय सीमा",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "30 °C",
+     "prediction": "The condenser temperature is estimated to be 30 °C.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57114e8d50c2381900b54a5f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "63%",
+     "prediction": "The theoretical Carnot efficiency of the turbine is 42%.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a93",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एनर्जीप्रोजेक्ट  AB",
+     "prediction": "Eaton Corporation",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a94",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "स्वीडन",
+     "prediction": "Inuwa错别字，应为Inuwa错别字，应为Inuwa错别字",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a95",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "5",
+     "prediction": "The engine has 5 cylinders.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a96",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "8.8",
+     "prediction": "The engine uses 4 पाउंड (8.8 lb) of steam per kWh.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115bf350c2381900b54a97",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "27-30%",
+     "prediction": "The engine has achieved a 27-30% increase in the efficiency of high-pressure engines.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "घूर्णन डिस्क",
+     "prediction": "The Hindi text mentions that the term \"रोटार\" (rotor) can also be referred to as",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "घूर्णन शाफ्ट",
+     "prediction": "a) डिस्क पर",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "स्थैतिक डिस्क",
+     "prediction": "The term \"स्टेटर\" can also be referred to as \"स्टार्ट",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "टर्बाइन आवरण",
+     "prediction": "the state",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57115ff82419e314009555c7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "3600 घूर्णन प्रति मिनट",
+     "prediction": "In the United States, a typical turbine speed for a 60 Hz power system is 3600 revolutions",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e2",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1773",
+     "prediction": "In 1774",
+     "anls": 0.5,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1774",
+     "prediction": "In 1774",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "उनका काम पहले प्रकाशित हुआ था",
+     "prediction": "Pierre-Simon Laplace के नाम पर ऑक्सीजन की",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एंटोनी लेवेजियर",
+     "prediction": "In 1774, Priestley discovered oxygen and called it \"dephlogisticated air\".",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c8539dd7acb1400e4c0e6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दहन और संक्षारण",
+     "prediction": "The concept of phlogiston",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c9348dd7acb1400e4c114",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जेम्स डेवार",
+     "prediction": "Inodore Joliot-Curie",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c9348dd7acb1400e4c115",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1891",
+     "prediction": "In 1895",
+     "anls": 0.5,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c9348dd7acb1400e4c116",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1895",
+     "prediction": "In 1895",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571c9348dd7acb1400e4c118",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ऑक्सीएसिटिलीन वेल्डिंग",
+     "prediction": "O 2 ऑक्सीजन इंजेक्शन वेल",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c132",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पेलियोक्लाईमेटोलॉजिस्ट",
+     "prediction": "The group of scientists who measure the oxygen content in marine animals is called the \"प्राणी वि�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c133",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जलवायु",
+     "prediction": "the rate of change of temperature",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c134",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "12%",
+     "prediction": "18-16=2",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c135",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ऑक्सीजन -18",
+     "prediction": "Inhaling air और वातावरणीय ऑक्सीज",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cb27fdd7acb1400e4c136",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कम वैश्विक तापमान",
+     "prediction": "C",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c13c",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "687 और 760 nm",
+     "prediction": "The spectroscopic bands are at the wavelengths of 687 and 760 nm.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c13d",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कार्बन चक्र",
+     "prediction": "the light emitted by the plant",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c13e",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एक उपग्रह प्लेटफार्म",
+     "prediction": "a) प्रकाश की तीव्रता की तुलना",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c13f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वैश्विक",
+     "prediction": "a. सेकंड",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cbe35dd7acb1400e4c140",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "रिमोट",
+     "prediction": "Spectrophotometry",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cd3b55efbb31900334e03",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ऑक्सीजन चेम्बरों",
+     "prediction": "Ankaevsky ऑक्सीजनेटर",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cd3b55efbb31900334e04",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कार्बन मोनोऑक्साइड",
+     "prediction": "Inert gases",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cd3b55efbb31900334e05",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एनारोबिक बैक्टीरिया",
+     "prediction": "The bacteria that cause gas gangrene are Clostridium perfringens.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "571cd3b55efbb31900334e06",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विसंपीड़न बीमारी",
+     "prediction": "Inavatek",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0bd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "6 अक्टूबर, 1973",
+     "prediction": "On June 6, 1973.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0be",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ईरान",
+     "prediction": "The text does not provide information about the second largest oil producer in the world.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0bf",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दस",
+     "prediction": "The answer is '300 गुना' (300 times).",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0c0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ईरान",
+     "prediction": "The text does not provide information about the closest partner of the United States in oil production.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725bad5271a42140099d0c1",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अरब-इजरायल संघर्ष में शत्रुता के इस नवीकरण",
+     "prediction": "The Shah of Iran gave an interview to express his views on the situation in India and to clarify his position on the political",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725c604271a42140099d185",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "निकोलस ई. गोलोविन",
+     "prediction": "The answer is: लोर्ड लॉरेंस",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725c604271a42140099d186",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जुलाई 1961",
+     "prediction": "In 1961",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725c604271a42140099d187",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मानवयुक्त अंतरिक्ष यान केंद्र",
+     "prediction": "The Mercury-Atlas 9 नाविगेशन गुड",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725c604271a42140099d188",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "जोसेफ शीया",
+     "prediction": "Inorbit लाइविंग",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725c604271a42140099d189",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मार्शल स्पेस फ़्लाइट सेंटर",
+     "prediction": "The Launch Operations Directorate (LOR)",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5bb",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कोयला और इस्पात और फिर परमाणु ऊर्जा के लिए सामान्य नियमों के",
+     "prediction": "The Treaty of Paris was signed in 1951, which led to the creation of the European Coal and Steel",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5bc",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1957 की रोम की संधि और 1992 की मास्ट्रिच संधि (अब: TFEU) के माध्यम से हुई",
+     "prediction": "The European Economic Community (EEC) और यूरोपीय साम�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5bd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1985",
+     "prediction": "In 1986, Spain and Portugal joined the European Union.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5be",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "नहीं",
+     "prediction": "No",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725cc38ec44d21400f3d5bf",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ग्रीनलैंड",
+     "prediction": "In conclusion, the country that signed the agreement in 1985 to give it special status is India.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf90",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मानवरहित",
+     "prediction": "The text does not specify the number of people involved in the AS-206 test flight.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf91",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "नया अपोलो स्पेससूट",
+     "prediction": "The second mission AS-278 was conducted by the Indian Space Research Organisation (ISRO) in collaboration with the",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf92",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वाइज़र हेलमेट",
+     "prediction": "The text does not provide information about what was in the spacesuit before the best \"Fishbowl\" helmet.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf93",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वाटर-कूल्ड अंडरगारमेंट",
+     "prediction": "The Apollo spacesuit included a \"स्टिक-वार्नर\" (stick-warner",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725d79e89a1e219009abf94",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लूनार मॉड्यूल पायलट",
+     "prediction": "The full name of LMP for Block II launch positions was \"अंतरिक्ष सै",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725db4aec44d21400f3d6bd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एल्टीट्यूड चैंबर",
+     "prediction": "In Mission Control Centre",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725db4aec44d21400f3d6be",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ग्रिसोम, व्हाइट, और शैफ़ी",
+     "prediction": "The main crew of Apollo 1 was named by them.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725db4aec44d21400f3d6bf",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लॉन्च काउंटडाउन",
+     "prediction": "The LC-34 पर सिमुलेशन के लिए प्ल",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725db4aec44d21400f3d6c0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "उत्तरी अमेरिका",
+     "prediction": "The answer is 'LC-34 से'",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace01",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "स्पेससूट में एक अजीब गंध",
+     "prediction": "Ariane 5 लॉन्च वाहन की असफल",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace02",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "27 जनवरी, 1967",
+     "prediction": "The first plug-out test was conducted on 27 January 1967.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace03",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विद्युत से आग",
+     "prediction": "The delay was caused by the smell of the spacesuit.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace04",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दम घुट रहा",
+     "prediction": "The crew was killed.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725dc1638643c19005ace05",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "100% ऑक्सीजन",
+     "prediction": "The dry and windy conditions helped the fire spread throughout the cabin.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725f39638643c19005acef7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "नफ़्ज़र",
+     "prediction": "Nional Archives and Records Administration",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725f39638643c19005acef8",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ऐतिहासिक वैधता को नष्ट किए बिना",
+     "prediction": "The tapes could be restored and processed without destroying the historical validity, but some aspects of the tapes had lost their validity.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725f39638643c19005acef9",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कीन्सकोप रिकॉर्डिंग",
+     "prediction": "The original tape was restored using a recording of the speech made at the Johnson Space Center.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725f39638643c19005acefa",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लॉरी  डिजिटल",
+     "prediction": "The text does not mention any specific company being asked to repair the original tapes.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5725f39638643c19005acefb",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "काला-सफ़ेद",
+     "prediction": "The original text mentions that the restored tapes have been colorized, meaning that the images have been enhanced with color. Therefore",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2de",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "व्यापार प्रतिरोध",
+     "prediction": "The negative impact was on the American economy.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2df",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ऑटोमोबाइल",
+     "prediction": "The competitive position of the textile industry was affected.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2e0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "व्यापक आर्थिक",
+     "prediction": "The problem is with the Indian economy.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2e1",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "आर्कटिक",
+     "prediction": "the global oil market",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5726241189a1e219009ac2e2",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पांच से दस साल",
+     "prediction": "The development of new areas for oil production takes a long time.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57264d9edd62a815002e80fe",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "विलियम ई. साइमन",
+     "prediction": "The first administrator of the Federal Energy Office was not mentioned in the text.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57264d9edd62a815002e80ff",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1973 में",
+     "prediction": "In 1972",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57264d9edd62a815002e8100",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "व्यापार प्रतिरोध की प्रतिक्रिया को समन्वित",
+     "prediction": "to increase the production of wheat and rice",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57264d9edd62a815002e8101",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "20%",
+     "prediction": "In 1974, the percentage of gas stations without gasoline was 20% according to AAA.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "572650325951b619008f6fa9",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ऊर्जा संकट",
+     "prediction": "The question is asking about the catalyst that generated more interest in non-renewable resources. The answer is \"अक",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "572650325951b619008f6faa",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बाजार और प्रौद्योगिकी वास्तविकताओं",
+     "prediction": "The question is in Hindi, and the answer provided is also in Hindi. Here is the translation:\n\n\"Renewable",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "572650325951b619008f6fab",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "राष्ट्रीय विधायी निकायों और राष्ट्रपतियों",
+     "prediction": "In fact, the policies are supported by the people who are not aware of the real potential.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "572659535951b619008f703f",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1981",
+     "prediction": "A. 1973",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "572659535951b619008f7040",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "टोयोटा कोरोना मार्क II",
+     "prediction": "The answer is 'कोरोला'.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "572659535951b619008f7041",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "एयर कंडीशनिंग",
+     "prediction": "The answer is: एक अतिरिक्त सुविधा के",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "572659535951b619008f7042",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "लेक्सस",
+     "prediction": "Lexus",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b0",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कोयला और इस्पात और फिर परमाणु ऊर्जा के लिए सामान्य नियमों",
+     "prediction": "The need for a customs union was felt to ensure the free movement of goods within the EEC and to create a common",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b1",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1992",
+     "prediction": "The Treaty of Maastricht was signed on February 7, 1992.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b2",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1986",
+     "prediction": "1957",
+     "anls": 0.5,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b3",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1972",
+     "prediction": "In 1973",
+     "anls": 0.5,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57268e2bf1498d1400e8e3b4",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1985",
+     "prediction": "In 1972",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bda",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "बहु-सांस्कृतिक",
+     "prediction": "a cultural center",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bdb",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "711,988",
+     "prediction": "In 1901, Warsaw had a population of 711,988.",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bdc",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "56.2%",
+     "prediction": "In 1901, 35.7% of Warsaw's residents were Catholic.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bdd",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "2.8%",
+     "prediction": "In 1901, 35.7% of Warsaw's population were Protestants.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57338007d058e614000b5bde",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1944",
+     "prediction": "In 1944",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "573380e0d058e614000b5be9",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कम्यून",
+     "prediction": "The voivodeship",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "573380e0d058e614000b5bea",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "काउंटियों या पॉविएट्स",
+     "prediction": "The second level of territorial division in Poland is the county (województwo).",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "573380e0d058e614000b5beb",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "क्राकोव",
+     "prediction": "Inglis, Hyderabad, Nellore, Anantapur, Kurnool, Prakasam, N",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c26",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1817",
+     "prediction": "In 1817",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c27",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "द्वितीय विश्व युद्ध",
+     "prediction": "The Warsaw Stock Exchange was closed on 1817 due to the Russian invasion of Poland.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c28",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "अप्रैल 1991",
+     "prediction": "In 2009",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c29",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "374",
+     "prediction": "The answer is: 374",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733834ed058e614000b5c2a",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पोलिश यूनाइटेड वर्कर्स पार्टी",
+     "prediction": "The Hague",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec5",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ओरगॉस्क सास्की",
+     "prediction": "Ogrod Saxonicki",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec6",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "सैक्सन गार्डन",
+     "prediction": "Ottakar स्टेज",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec7",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1870 से 1939",
+     "prediction": "Theater थियेटर १८७० से १�",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec8",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "मोमस",
+     "prediction": "The first literary cabaret in Warsaw was held in 1870.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "57339c16d058e614000b5ec9",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "वोज्शिएक बोगसुलावस्की थियेटर",
+     "prediction": "Theatre ने बनाया था।",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f32",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "पोलोनिया वारसॉ",
+     "prediction": "PZPN",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f33",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "1946",
+     "prediction": "In 1946",
+     "anls": 1.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f34",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "दो बार",
+     "prediction": "The text does not provide information about how many times Poland has won the cup.",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f35",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "कोनवीक्टर्सका स्ट्रीट",
+     "prediction": "Atarashirvo",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    },
+    {
+     "sample_id": "5733a32bd058e614000b5f36",
+     "condition": "P_last",
+     "layer": 35,
+     "answer": "ख़राब वित्तीय स्थिति",
+     "prediction": "In 2013, Poland was removed from the list of top countries due to its failure to meet the standards",
+     "anls": 0.0,
+     "combo_key": "P_last_L35"
+    }
+   ]
+  }
+ }
+}

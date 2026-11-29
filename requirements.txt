@@ -1,0 +1,10 @@
+# Tested with Python 3.10, CUDA 12.8, one NVIDIA H100 80GB.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.6
+accelerate==1.15.0
+qwen-vl-utils==0.0.14
+pillow>=11.0        # needs libraqm for Thai/Devanagari shaping (see README)
+numpy>=1.26
+datasets>=3.0       # only for scripts/prepare_data.py thaiocrbench
+Levenshtein>=0.25   # optional, faster ANLS

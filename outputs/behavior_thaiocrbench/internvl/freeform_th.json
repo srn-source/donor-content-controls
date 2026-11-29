@@ -1,0 +1,3813 @@
+{
+ "model": "OpenGVLab/InternVL3_5-8B-HF",
+ "condition": "freeform",
+ "language": "th",
+ "n_samples": 634,
+ "mean_anls": 0.23945528045756057,
+ "per_sample": [
+  {
+   "sample_id": "66E19E74",
+   "answer": "8",
+   "prediction": "2",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2AE51EC1",
+   "answer": "สมาธิสั้น",
+   "prediction": "เพื่อแก้เครียด",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9027931C",
+   "answer": "สถานีเด่นชัย",
+   "prediction": "สถานีรถไฟกรุงเทพ สถานีรถไฟหัวลำโพง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E23942F5",
+   "answer": "2014",
+   "prediction": "2015",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "C1B048D0",
+   "answer": "9",
+   "prediction": "9 มาตรการ",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "BDBDE514",
+   "answer": "ตารางค่าโดยสารรถโดยสารประจำทางในเขตกรุงเทพมหานครและจังหวัดที่มีเส้นทางต่อเนื่อง หมวดที่ 1 สายที่ 1-38 ชื่อเส้นทางสวนสยาม-สถานีรถไฟฟ้าสนามไชย",
+   "prediction": "时刻表",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2D2244D1",
+   "answer": "สถานีเชียงของ",
+   "prediction": "สถานีรถไฟกัลพาสี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B3465425",
+   "answer": "14, 15, 74, 77, 504, 505, 514 และ A3",
+   "prediction": "12, 14, 15, 74, 77, 504, 505, 514, A3",
+   "anls": 0.7931034482758621
+  },
+  {
+   "sample_id": "861E3231",
+   "answer": "หลังอนุสาวรีย์ประชาธิปไตย (After Democracy Monument)",
+   "prediction": "After Democracy Monument",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F1170700",
+   "answer": "ภูเก็ต",
+   "prediction": "จังหวัดปุกต์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "41413C36",
+   "answer": "โรงเรียนภูเก็ตไทยหัวอาเซียนวิทยา (PHUKET THAIHUA ASIAN SCHOOL)",
+   "prediction": "โรงพยาบาลจุฬาลงกรณ์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5794E4AB",
+   "answer": "โรงเรียนกรุงเทพคริสเตียน (Bangkok Christian College)",
+   "prediction": "สถานีรถไฟตากสิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "580DD77F",
+   "answer": "สนามกีฬาแห่งชาติ",
+   "prediction": "สถานีรถไฟฟ้าชั่วemp",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1CCAB8D2",
+   "answer": "ถนนรามอินทรา",
+   "prediction": "ถนนบุรีรัมย์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "00D86CFC",
+   "answer": "503",
+   "prediction": "191",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1538ABE9",
+   "answer": "รับประทานอาหาร",
+   "prediction": "รับเงิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C983EFD2",
+   "answer": "70, 157, 503 และ 509",
+   "prediction": "1, 70, 157, 503, 509",
+   "anls": 0.6875
+  },
+  {
+   "sample_id": "83C8566E",
+   "answer": "เส้นทางรถไฟฟ้าแอร์พอร์ต เรล ลิงค์ (เอ็กซ์เพรส ไลน์)",
+   "prediction": "Airport Rail Link (Express Line)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BC2AB4C0",
+   "answer": "15",
+   "prediction": "134",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "01D4FEF9",
+   "answer": "ห้าแยกลาดพร้าว หมอชิต อโศก ศาลาแดง และบางหว้า",
+   "prediction": "เตาปูน, ท่าพระ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "CFFC96B4",
+   "answer": "อ.ฟากท่า",
+   "prediction": "เมืองบ้านเชียง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "852A8525",
+   "answer": "ทางไปถ้ำวิมานจักรี และถ้ำชาลวัน",
+   "prediction": "ป่าดงพญาเย็น",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A6AD448B",
+   "answer": "3x + 2y = 5",
+   "prediction": "3x + 2y = 5",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "B0E1D2D9",
+   "answer": "สถานีรามอินทรา 31 และสถานีมัยลาภ",
+   "prediction": "สถานีก่อนคุ้ม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6891147C",
+   "answer": "Lotus's บางแค",
+   "prediction": "ศูนย์การเรียนสีเขียว",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "61706785",
+   "answer": "BL28",
+   "prediction": "28",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "D19E2675",
+   "answer": "เมื่อสามเหลี่ยมทั้งสองที่กำหนดให้ต่างเป็นสามเหลี่ยมมุมฉาก",
+   "prediction": "มีมุมที่เท่ากันทุกมุมและด้าน�ที่เท่ากันทุกด้าน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5424B539",
+   "answer": "ตรงข้ามสวนจตุจักร",
+   "prediction": "ป้ายที่ 3",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F7B6D87E",
+   "answer": "การบริหารจัดการงานวัสดุอุปกรณ์ไม่มีประสิทธิภาพ",
+   "prediction": "การบริหารจัดการงานวิจัยและพัฒนา",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E3687AF2",
+   "answer": "31 มีนาคม 2568",
+   "prediction": "31 สิงหาคม 2568",
+   "anls": 0.6923076923076923
+  },
+  {
+   "sample_id": "0172E827",
+   "answer": "ขยายเครือข่าย",
+   "prediction": "บันทึกข้อมูล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E377872F",
+   "answer": "ตัวแทนเกษตรกรทุกอำเภอในพื้นที่ลุ่มน้ำ, ตัวแทนองค์กรส่วนท้องถิ่น, ผู้ทรงคุณวุฒิระดับจังหวัด และตัวแทนภาคราชการ",
+   "prediction": "คณะทำงานลุ่มน้ำระดับจังหวัดประกอบไปด้วยปลัดสำนักนายกรัฐมนตรี ปลัดกระทรวงเกษตรและสัตว์น้ำ ผู้ช่วย秘书长สำนักนายกรัฐมนตรี 副秘书长สำน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7642BC23",
+   "answer": "นายแก้วขวัญ วัชโรทัย",
+   "prediction": "“ประธานคณะกรรมการ อพ.สธ.” คือ ปลัดสำนักนายกรัฐมนตรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0B57999C",
+   "answer": "5,000 บาท",
+   "prediction": "5,000 บาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "9DBD3B7E",
+   "answer": "ผัดไทยห่อไข่",
+   "prediction": "Pad Thai Fold-Over Omelette Style",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "8A68504D",
+   "answer": "- ห้ามสูบบุหรี่ (No Smoking)\n- ห้ามรับประทานอาหารหรือเครื่องดื่ม (No Eating or Drinking)\n- ห้ามนำสัมภาระขนาดใหญ่เข้าสถานี (No Large Belongings)\n- ห้ามนำลูกโป่งเข้าสถานี (No Balloons)\n- ห้ามนำสัตว์เลี้ยงเข้าสถานี (No Animals, except service animals)\n- ห้ามทิ้งขยะ (No Littering)\n- ห้ามนำวัตถุไวไฟเข้าสถานี (No Flammable Goods)\n- ห้ามนำทุเรียนหรืออาหารที่มีกลิ่นแรงเข้าสถานี (No Durian or Strong Smelling Food)\n- ห้ามนั่งภายในสถานี (No Sitting)\n- ห้ามถ่ายภาพในสถานี (No Photo & Video)",
+   "prediction": "-smoking\n-drinking\n-eating\n-พานimal\n-ของหนัก\n-ลูกโป่ง\n-สัตว์\n-ทิ้งขยะ\n-ของที่ติดไฟ eas\n-น้ำมัน\n-ถ่ายรูป\n-ว",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EC2E776C",
+   "answer": "รถบรรทุกลากจูง และรถ 3 ล้อเครื่อง",
+   "prediction": "รถบรรทุก รถพิการ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "77BB80D0",
+   "answer": "ชำระด้วยเงินสด (Pay by cash) และชำระด้วย QR (Pay by QR payment)",
+   "prediction": " cash, Rabbit LINE Pay, Thai QR Payment, T-MOBILE iPAY, บัตร ATM",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E8A74D85",
+   "answer": "ดึงสลักออกจากคันบีบ (PULL OUT SAFETY PIN)",
+   "prediction": "ดึงสิ่งป้องกันออก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DB18C907",
+   "answer": "การให้บริการของพนักงานสถานี",
+   "prediction": "ความคิดเห็นของคุณ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FF0883B1",
+   "answer": "1. เลือกสถานีปลายทาง\n2. หยอดเหรียญ  \n3. รับบัตรโดยสาร/รับเงินทอน",
+   "prediction": "1. เลือกสถานีที่ต้องการและจำนวนบัตร\n2. ใส่เหรียญ\n3. รับบัตร/รับเงิน找零",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B0529FE8",
+   "answer": "ราชปรารภ",
+   "prediction": "สถานีป่าสักช่องสุน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0499AB78",
+   "answer": "SWAMI VIVEKANANDA\nCULTURAL CENTRE\nEMBASSY OF INDIA, BANGKOK\nศูนย์วัฒนธรรม สวามี วิเวกานันท์ สถานทูตอินเดีย",
+   "prediction": "ศูนย์วัฒนธรรมทวีนANDA",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7212AEC2",
+   "answer": "เว้นแต่ได้รับอนุญาต",
+   "prediction": "ได้รับการอนุญาต",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "052D43E6",
+   "answer": "เลือกรูปที่ไม่ซ้ำกับคำในภาษาไทยมาตรฐานและไม่สบสนกับคำอื่น",
+   "prediction": "เลือกใช้รูปแบบที่มีความแม่นยำสูงสุด",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EB8C07A6",
+   "answer": "ถ้ำพระนอน (Tham Pranon)",
+   "prediction": "ถ้ำพระธาตุ (Tham Pranon)",
+   "anls": 0.8181818181818181
+  },
+  {
+   "sample_id": "10B4BD44",
+   "answer": "20",
+   "prediction": "200 บาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "557889ED",
+   "answer": "ลาภ ยศเจริญรุ่งเรืองในหน้าที่การงาน",
+   "prediction": "姻缘",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1AD90F02",
+   "answer": "ออริจินัล",
+   "prediction": "รสต้น gốc",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5335EB88",
+   "answer": "Rong Len โรงเล่น",
+   "prediction": "Rong Len",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "55CCE089",
+   "answer": "ต254",
+   "prediction": "254",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "0330842F",
+   "answer": "0816596493",
+   "prediction": "081-659-6493",
+   "anls": 0.8333333333333334
+  },
+  {
+   "sample_id": "1E432CBB",
+   "answer": "ณ ระนอง",
+   "prediction": "Na Ranong",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "670A22E8",
+   "answer": "ก๋วยเตี๋ยวเจ๊โหย",
+   "prediction": "ก๋วยเตี๋ยว ต้มยำ",
+   "anls": 0.625
+  },
+  {
+   "sample_id": "38A75E89",
+   "answer": "พระรามที่ ๓",
+   "prediction": "ถนนรama iii",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7FB50A38",
+   "answer": "เอี่ยมโภชนา เป็ดย่าง ข้าวหน้าเป็ด หมูสะเต๊ะ",
+   "prediction": "ร้านสุกี้บาร์ เอฟ.พี.",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4E48573D",
+   "answer": "#คุชชั่นซอฟท์โกลว์ ของไอดีบีโอ",
+   "prediction": "#airbrush",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B38E53C0",
+   "answer": "- ท่าพระ (Tha Phra)\n- ตลาดพลู (Talat Phlu)\n- วุฒากาศ (Wutthakat)",
+   "prediction": "ท่าพระ, ท่าพระ, วัดคู้grab",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1D7BC8BE",
+   "answer": "1584",
+   "prediction": "0848996740",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E8D33C54",
+   "answer": "วันจันทร์",
+   "prediction": "วันเสาร์",
+   "anls": 0.5555555555555556
+  },
+  {
+   "sample_id": "CD3DA96B",
+   "answer": "เอส เอส พี ทาวเวอร์ 2 SSP TOWER 2",
+   "prediction": "เซฟทาวเวอร์ 2",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "923E33B9",
+   "answer": "พระราม ๙ และรามอินทรา",
+   "prediction": "พระนครศรีอยุธยา, พระนคร, พระนัม, กงตัน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7AFAE5DB",
+   "answer": "โพรไบโอติก",
+   "prediction": "น้ำต้มสุก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "459540B3",
+   "answer": "โครงการจัดระเบียบการจราจร เส้นทางตัวอย่างถนนเจริญนคร เพื่อประชาชน",
+   "prediction": "沿街摆摊者须知：禁止摆摊 一经发现立即取缔",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E2EE2699",
+   "answer": "ร้านลูกชิ้นเนื้อวัวแชมป์ และ ร้านลูกชิ้นหมู นายฮั้งเพ้ง",
+   "prediction": "ก๋วยเตี๋ยว IBUJU",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DFBF54BA",
+   "answer": "ของบ้านต้นไม้",
+   "prediction": "ร้านรับซื้อ-ขายรถ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5B604381",
+   "answer": "พื้นที่ส่วนบุคคล ห้ามจอดรถโดยไม่ได้รับอนุญาต ฝ่าฝืนจะถูกล็อคล้อรถและปรับ 2,000 บาท",
+   "prediction": "ไม่得起訴คดีความเสียหายเกินกว่า 2,000 บาท",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "376F5C63",
+   "answer": "3185",
+   "prediction": "3185",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "7807254F",
+   "answer": "สน.ปากคลองสาน",
+   "prediction": "สสส",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9897D49D",
+   "answer": "บริษัท เอวี. ลิสซิ่ง จำกัด",
+   "prediction": "บริษัท รีว์วิชัย จำกัด",
+   "anls": 0.5652173913043479
+  },
+  {
+   "sample_id": "CFF0BF40",
+   "answer": "เรื่องสำคัญ",
+   "prediction": "การเงิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9B052122",
+   "answer": "สถานีตำรวจนครบาลบางยี่เรือ (BANG YEEREAU POLICE STATION)",
+   "prediction": " Bang Yereau Police Station",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DE9F5B29",
+   "answer": "เนื้อตุ๋น-แพะตุ๋น",
+   "prediction": "ท่าしまิ้น-น้ำมัน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B47E9C25",
+   "answer": "READYPLANET.COM",
+   "prediction": "READYPLANET.COM",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "D1393F3B",
+   "answer": "หมวดทางหลวงรามอินทรา",
+   "prediction": "RAM INPAI INDUSTRIAL SUB-DISTRICT",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3AADF958",
+   "answer": "มัสยิด อัลคอยรียะห์ (นวลน้อย)",
+   "prediction": "駛出駛入",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "251B7BB4",
+   "answer": "ข้างหน้ามีงานก่อสร้าง",
+   "prediction": "ศูนย์บริการ고객และผู้ใช้บริการ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2C8F77B4",
+   "answer": "อุปกรณ์เซฟตี้และอุปกรณ์จราจร",
+   "prediction": "อุปกรณ์และ부품สำหรับเครื่องจักร",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "83F85871",
+   "answer": "P.P.N. SERVICE",
+   "prediction": "P.P.N. SERVICE",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "D35FB4CD",
+   "answer": "รถประจำทาง",
+   "prediction": "รถบัส",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EF336F0B",
+   "answer": "คงคายนตร์",
+   "prediction": "三菱",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "10F1EB8A",
+   "answer": "วัดพระประทานพร",
+   "prediction": "วัดพญาสัตว์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4E824188",
+   "answer": "ถ. เอกมัย",
+   "prediction": "หน้าทางเข้า anytime",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A3EF9026",
+   "answer": "อาหารตามสั่ง เจ๊กวาง",
+   "prediction": "ก๋วยเตี๋ยว",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E051E015",
+   "answer": "ของเก่า",
+   "prediction": "ร้านในภาพค้าท่อ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5D1C0231",
+   "answer": "ทะเลอันดามัน",
+   "prediction": "ทะเลอันด龙",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "7FDA972C",
+   "answer": "คำดารา",
+   "prediction": "The Riverside (จุดชมวิว)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F84A6DF8",
+   "answer": "การจัดการเรียนรู้, การพัฒนาผู้เรียน, การบริหารจัดการชั้นเรียน และการวิเคราะห์ สังเคราะห์",
+   "prediction": "การสื่อสาร, การจัดการเรียนการสอน, การประเมินผลการเรียนการสอน, การพัฒนาทักษะวิชาการ, การพัฒนาทักษะด้านวิชาการ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "99984D07",
+   "answer": "9,490 บาท",
+   "prediction": "9,490",
+   "anls": 0.625
+  },
+  {
+   "sample_id": "ABBC496E",
+   "answer": "75 นาที",
+   "prediction": "30 นาที",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "BEEC9801",
+   "answer": "เด็กที่อายุต่ำกว่า 5 ปี",
+   "prediction": "เด็ก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "8263197A",
+   "answer": "- 20 บาท 15 นาที\n- 50 บาท 37 นาที\n- 100 บาท 75 นาที",
+   "prediction": "20 บาท 15 นาที, 50 บาท 37 นาที, 100 บาท 75 นาที",
+   "anls": 0.9189189189189189
+  },
+  {
+   "sample_id": "FFA16F8B",
+   "answer": "- โปรดยืนในเส้นเหลือง (PLEASE REMAIN IN YELLOW LINE.)\n- ระวังทรัพย์สิน สิ่งของตกหล่น (BE CAREFUL FALLING YOUR BELONGINGS.)\n- จับราวบันได (HOLD THE HANDRAIL.)\n- โปรดดูแลเด็ก (PLEASE TAKE CARE OF YOUR CHILDREN.)\n- ห้ามนำรถเข็นและกระเป๋าเดินทางขึ้นบันไดเลื่อน (BABY STROLLERS AND LUGGAGE ARE PROHIBITED ON ESCALATOR.)\n- ไม่เอาเท้ารูดด้านข้าง (DON'T SWIPE YOUR FEET TO THE SIDE.)\n- โปรดระมัดระวังเสื้อผ้าติด (BE CAREFUL FOR LOOSE CLOTHING.)\n- ระวังเชือกรองเท้าติด (BE CAREFUL FOR LOOSE SHOELACES.)\n- ระวังเมื่อก้าวเท้าออก (BE CAREFUL YOUR STEP OUT.)\n- ไม่เล่นมือถือ (NO MOBILE PHONE.)",
+   "prediction": "1. อย่าข้าม yellow line\n2. ระวังของvalu ตัวของคุณ\n3. จับท่อนลูกสูบ\n4. ดูแลเด็กๆ ของคุณ\n5. รถเข็นและสัม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6C21553C",
+   "answer": "Out of Shape",
+   "prediction": "\"Out of Shape\"",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "CBD1A4E4",
+   "answer": "หลอกขายของ",
+   "prediction": "เรียกตัวตัวเองว่าเป็นเจ้าหน้าที่",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "ED4189C0",
+   "answer": "9",
+   "prediction": "9",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "F8341341",
+   "answer": "14",
+   "prediction": "1",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "20914FE3",
+   "answer": "แกงเลียง ยำหัวปลี หรือกินแกล้มเป็นผักสดคู่กับผัดไทย",
+   "prediction": "ผักบุ้ง楷杷, ข้าวต้มสับปะ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "608122CB",
+   "answer": "ประมาณ 3-4 วัน",
+   "prediction": "3-4 ชั่วโมง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "8B0F1546",
+   "answer": "- ใช้หน้ากากป้องกันฝุ่นทุกครั้ง เช่น หน้ากาก N95  \n- เช็กค่าฝุ่นจากแอพพลิเคชัน Air4Thai หรือ Life Dee ก่อนออกจากบ้าน  \n- เลี่ยงกิจกรรมกลางแจ้งและเฝ้าระวังสุขภาพโดยเฉพาะกลุ่มเสี่ยง (เด็ก ผู้สูงอายุ หญิงตั้งครรภ์ ผู้มีโรคประจำตัว)  \n- ปิดประตู หน้าต่างให้มิดชิด หมั่นทำความสะอาดบ้านหรืออยู่ในห้องปลอดฝุ่น  \n- ลดกิจกรรมที่อาจทำให้มีฝุ่น เช่น การจุดธูป การเผา การสูบบุหรี่ การใช้รถยนต์ส่วนตัว รวมถึงเช็กสภาพรถเป็นประจำ",
+   "prediction": "(1) ใส่หน้ากากกรองฝุ่นที่มี filtration level สูงเช่น N95 (2) หลีกเลี่ยงการเดินทางด้วยรถบัส Air4Thai KSD Life Dee เพื่อให้ได",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B00E9F5C",
+   "answer": "ประกาศรายชื่อผู้มีสิทธิ์ฯบนเว็บไซต์กรมสรรพกร และตรวจสอบอีเมลแจ้งสิทธิใช้งาน",
+   "prediction": "ส่งอีเมล至อีเมลที่ได้รับจาก E-TAX พร้อมกับข้อมูลที่ได้รับการอนุมัติ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AABF023C",
+   "answer": "การปลูกถ่ายไต, การฟอกเลือดด้วยเครื่องไตเทียม และการล้างไตที่บ้าน (การล้างไตช่องท้อง)",
+   "prediction": "การฟอกเลือด 透析ที่บ้าน การใช้ท่อช่วยให้ไตทำงาน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "10415747",
+   "answer": "ด่านหลงปัง และด่านสุยโข่ว",
+   "prediction": "ด่านปingshuijiao ด่านปingshan ด่านปิงdingshan",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "783A4E02",
+   "answer": "ล้านเหรียญสหรัฐฯ",
+   "prediction": "ล้านบาท",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BD3DBF37",
+   "answer": "+1 202 999 7690",
+   "prediction": "+1 202 999 7690",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "59E4E1F9",
+   "answer": "- กรอบ+เลนส์ เริ่มต้น 290.- \n- เลนส์มัลติโค้ตลดแสงเงา ราคา 450.-\n- เลนส์ 2 ชั้น มองไกล-ใกล้ ราคา 350.-\n- เลนส์ไร้รอยต่อมองทุกระยะ ราคา 1,950.-",
+   "prediction": "น้ำต้มสุก 290.- , น้ำต้มสุกไม่ใส่ผัก 450.- , น้ำต้มสุก 2 ถ้วย ใส่ผัก-ta 350.- , น้ำต",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "8B3901C9",
+   "answer": "69",
+   "prediction": "69",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "927B6A6B",
+   "answer": "นมสด/Fresh Milk",
+   "prediction": "นมเปรี้ยว",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "241F3E85",
+   "answer": "บทหนักสุด",
+   "prediction": "ลงโทษบทที่หนักที่สุด",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A87205CE",
+   "answer": "สภาผู้แทนราษฎร และวุฒิสภา",
+   "prediction": "คณะรัฐมนตรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A81575E6",
+   "answer": "โทษทางแพ่ง และโทษทางอาญา",
+   "prediction": "จำคุกไม่เกิน 3 ปี หรือปรับไม่เกิน 60,000 บาท",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4D8E090A",
+   "answer": "รองอธิบดี (ฝ่ายปฏิบัติการ)",
+   "prediction": "ส่วนบังคับการกรมการขนส่งทางบก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0D656B79",
+   "answer": "26.95 ล้านตัน",
+   "prediction": "26.95 ล้านตัน",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "B9BAD370",
+   "answer": "5 ปี",
+   "prediction": "5 ปี",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "0C844179",
+   "answer": "บ้านอิวิโจ 75 ครัวเรือน",
+   "prediction": "บ้านเรือน 75 หลัง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "64FDC82A",
+   "answer": "10",
+   "prediction": "15",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "E44EE924",
+   "answer": "10330",
+   "prediction": "10330",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "903F869E",
+   "answer": "- ยากลุ่มต้านการอักเสบที่ไม่ใช่สเตียรอยด์ (NSAIDs)\n- ยากลุ่มเออร์โกตามีน\n- ยาทรามาดอล",
+   "prediction": "ยาแก้ปวดที่不应该ซื้อใช้เอง ได้แก่ ยาแก้ปวดตาม處方 (NSAIDs) , ยารักษาอาการอื่นๆ , ยารักษาโรค",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BA84D41B",
+   "answer": "เพื่อเห็นใจเพื่อนร่วมทาง",
+   "prediction": "เพื่อให้ห่างจากพื้นที่ประตู",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EC3CB22F",
+   "answer": "ทั่วกรุงเทพและนนทบุรี",
+   "prediction": "กรุงเทพมหานคร",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2E25916A",
+   "answer": "ไม่เกิน 300 หน่วย/เดือน",
+   "prediction": "300 บาท/เดือน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4D94094F",
+   "answer": "บันทึกไฟล์เป็นนามสกุล .jpg หรือ .jpeg (ขนาดไฟล์ไม่เกิน 2 MB)",
+   "prediction": "อัพโหลดรูปภาพ(.jpg หรือ.jpeg ขนาด 2 MB)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FBE04E9A",
+   "answer": "ประมวลกฎหมายอาญา มาตรา 189",
+   "prediction": "ประมวลรัษฎาธิการพ.ศ. 189",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D3F3CEFA",
+   "answer": "สถานีสุวรรณภูมิ",
+   "prediction": "สถานี BTS あみゅ わんしん",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F55884A5",
+   "answer": "ช่องว่างระหว่างขบวนรถกับขอบชานชาลา",
+   "prediction": "ช่องว่างระหว่างรถไฟและplatform",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "527B3307",
+   "answer": "เวลา 20.30-21.30 น.",
+   "prediction": "เวลา 20.30-21.30 น.",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "236EBE66",
+   "answer": "23 กิโลกรัม",
+   "prediction": "23 น้ำหนัก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6781845B",
+   "answer": "Asia Era One One Drop for Life 2568 กิจกรรมบริจาคเลือด แบ่งปันให้โอกาสชีวิต",
+   "prediction": "Asia Era One One Drop for Life 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "72808312",
+   "answer": "16-18 พ.ค. 68",
+   "prediction": "16 - 18 w.n. 68",
+   "anls": 0.8181818181818181
+  },
+  {
+   "sample_id": "B0E23790",
+   "answer": "12.00 น.",
+   "prediction": "12.00 น.",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "0E6FAFAC",
+   "answer": "พ.ศ. 2513",
+   "prediction": "2513 - ถึงทุกวันนี้",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9A7CD014",
+   "answer": "- สส. พรรคฝ่ายรัฐบาล 318 เสียง\n- สส. พรรคภูมิใจไทย 69 เสียง\n- สส. พรรคฝ่ายค้าน 166 เสียง\n- สส. ที่ยังไม่ชัดเจน 9 เสียง",
+   "prediction": "สส.พีรพัฒน์ 318 เสียง  \nสส.ภูมิใจไทย 69 เสียง  \nสส.บุกบงค์ 166 เสียง  \nสส.ภูมิใจนิย",
+   "anls": 0.5252525252525253
+  },
+  {
+   "sample_id": "AED3623B",
+   "answer": "20 มีนาคม 2568",
+   "prediction": "20 มิถุนายน 2568",
+   "anls": 0.6428571428571428
+  },
+  {
+   "sample_id": "9B985B26",
+   "answer": "ตลอด 24 ชั่วโมง",
+   "prediction": "24 ถึง 24 น",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2ADF3BF2",
+   "answer": "1",
+   "prediction": "1 ครั้ง",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "34FC4C77",
+   "answer": "วิศวกรไฟฟ้า",
+   "prediction": " Tehniciyan 3",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FFDD78FA",
+   "answer": "34 และ 3344",
+   "prediction": "3344, 34",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AF0D0327",
+   "answer": "หมายเลข 8",
+   "prediction": "เส้นทางเดินรถหมายเลข 8, 48, 530, และ 73",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "59D6DBC5",
+   "answer": "วงเงินสูงสุดในการโอนเงินผ่านแอปพลิเคชัน UOB TMRW และ UOB Personal Internet Banking สำหรับการโอนไปยังบัญชียูโอบีอื่น บัญชีต่างธนาคารและพร้อมเพย์ จะถูกปรับให้สูงขึ้นเพื่อให้สอดคล้องในการทำธุรกรรมสำหรับลูกค้า แต่ละประเภทรายละเอียดดังนี้ โดยมีผลแล้ววันนี้",
+   "prediction": "สิทธิและค่าส่วนลดที่เป็นไปได้สำหรับลูกค้าที่สมัครเป็นสมาชิกบัญชี savings",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9185CD22",
+   "answer": "22:00 น.",
+   "prediction": "22:00 น.",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "CBDB8D2F",
+   "answer": "สำโรง",
+   "prediction": "PK25",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AC71BFC3",
+   "answer": "บัตรเครดิต",
+   "prediction": "บัตร VISA, MasterCard, UOB, บัตร Knong hai",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "06B50326",
+   "answer": "ยืนยันการเลือกที่นั่ง",
+   "prediction": "ส่งอีเมล / SMS",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5C623600",
+   "answer": "กดปุ่ม \"ตั๋วของฉัน\"",
+   "prediction": "เลือกช่องทางการเดินทาง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "145BA872",
+   "answer": "กาแฟกับมัทฉะ",
+   "prediction": "ชาเขียว vs กาแฟ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D9057BB6",
+   "answer": "สถานีศูนย์ราชการนนทบุรี",
+   "prediction": "Nonthaburi Civic Center Station (Pink Line)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "65FF7FFE",
+   "answer": "ค้นหาปลายทาง",
+   "prediction": "ที่จุดหมาย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9DC7C675",
+   "answer": "อิสรภาพ (Itsaraphap)",
+   "prediction": "Itsaraphap",
+   "anls": 0.5263157894736843
+  },
+  {
+   "sample_id": "3BB50C0E",
+   "answer": "เพชรบุรี (Phetchaburi)",
+   "prediction": "Phetchaburi",
+   "anls": 0.5238095238095238
+  },
+  {
+   "sample_id": "1A321E0A",
+   "answer": "รถไฟฟ้ามหานคร สายสีชมพู MRT Pink Line",
+   "prediction": "MRT Pink Line",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5A46B746",
+   "answer": "14,900 บาท/ปี",
+   "prediction": "14,900 บาท",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "007591C0",
+   "answer": "3",
+   "prediction": "3",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "C95AB237",
+   "answer": "40",
+   "prediction": "40",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "915077CF",
+   "answer": "โกฉ่ำ ข้าวมันไก่ตอน",
+   "prediction": "ร้านสุกี้บุญชัย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "51512849",
+   "answer": "ภาวะหัวใจล้มเหลว, โรคไขมันพอกตับ, โรคข้อเข่าเสื่อม, โรคหัวใจและหลอดเลือด, โรคความดันโลหิตสูง, โรคเบาหวานชนิดที่ 2, โรคถุงน้ำรังไข่, ภาวะหยุดหายใจขณะหลับ และภาวะมีบุตรยาก",
+   "prediction": "โรคหัวใจ โรคหลอดเลือด coronary artery disease โรคหลอดเลือดสมอง โรคกระตุ้นตับอ่อน โรคต่อมรักษาพันธุ์ตัวเองต่ำ โรคต่อมรักษาพันธ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4D0933A9",
+   "answer": "1. เสียบแถบตรวจเข้าเครื่อง\n2. แตะหยดเลือดบนแถบทดสอบ\n3. อ่านผล",
+   "prediction": "1. ใส่ที่วัดน้ำตาลในน้ำลาย 2. นั่งข้างเตียงหรือพื้นที่ﬂ ﬂ ﬂ ﬂ ﬂ ﬂ ﬂ ﬂ ﬂ �",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "63281ED3",
+   "answer": "อินเทอร์ลาเกนโฮสต์",
+   "prediction": "วีนген",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9EBCAC9F",
+   "answer": "2550",
+   "prediction": "2550",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "D7CEF244",
+   "answer": "30 - 35 ที่นั่ง",
+   "prediction": "107 ที่นั่ง",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "6FE3E2E5",
+   "answer": "197,000 บาท",
+   "prediction": "197,000 บาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "F42BDA3D",
+   "answer": "วันที่ 20 กุมภาพันธ์ 2568",
+   "prediction": "20 มิถุนายน 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "53D8B574",
+   "answer": "70%",
+   "prediction": "70%",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "B65B7DDD",
+   "answer": "20 ที่นั่ง",
+   "prediction": "20 นิ้ว",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3EA68700",
+   "answer": "Hong Kong Disneyland",
+   "prediction": "Hong Kong Disneyland",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "8F00FF80",
+   "answer": "หัวปลี, ขิง, ฟักทอง และใบกะเพรา",
+   "prediction": "ผักบุ้ง ข้าวatica แตงกวา ผักบุ้ง觊",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FF75D677",
+   "answer": "บุฟเฟ่ต์อาหารเช้าสไตล์อาณาจักรเอเรนเดลล์ตามจำนวนคน",
+   "prediction": "บัตรDisney Premier Access",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FD962FBC",
+   "answer": "ลิ้มเหล่าโหงว (LIM LAO NGOW)",
+   "prediction": "ลิมลาอ做得งว์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "55E6893D",
+   "answer": "1 ก.พ. 68 - 30 มิ.ย. 68",
+   "prediction": "13 น.68 - 30 ด.68",
+   "anls": 0.5882352941176471
+  },
+  {
+   "sample_id": "B215472E",
+   "answer": "รับ JR Pass Exchange Order ในงานได้เลย!",
+   "prediction": "ซู JR Pass Exchange Order ที่นี่",
+   "anls": 0.5882352941176471
+  },
+  {
+   "sample_id": "3562C078",
+   "answer": "250 บาท",
+   "prediction": "250 บาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "255AD1F6",
+   "answer": "อิสลาม",
+   "prediction": "ชาวอุยกูร์นับถือศาสนาอิสลาม",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "81E9BE47",
+   "answer": "26-30 มีนาคม 2568",
+   "prediction": "26-30 พฤศจิกายน 2568",
+   "anls": 0.5555555555555556
+  },
+  {
+   "sample_id": "478187B7",
+   "answer": "คาดการณ์สถานการณ์ฝุ่นละอองในพื้นที่ กทม. 7 วันข้างหน้า",
+   "prediction": "การใช้งานแอปพลิเคชันเพื่อส่งเสริมความร่วมมือในชุมชน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F629FC31",
+   "answer": "59.1 ไมโครกรัม/ลูกบาศก์เมตร",
+   "prediction": "41.4 µg/m³",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9B89D132",
+   "answer": "เท่ากับการดูดซับก๊าซคาร์บอนไดออกไซด์ของต้นไม้ 5,860 ต้นใน 1 ปี",
+   "prediction": "485 ล้านกิโลกรัม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "15337142",
+   "answer": "แก้ปัญหา",
+   "prediction": "ส่งเสริม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A6381D17",
+   "answer": "1 ตุลาคม 2565 - 24 มีนาคม 2568",
+   "prediction": "เดือน 1 ปี 2565 - 24 เดือน 1 ปี 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4ECCD7A9",
+   "answer": "จำคุกไม่เกิน 3 เดือน หรือ ปรับไม่เกิน 25,000 บาท หรือทั้งจำทั้งปรับ",
+   "prediction": "มีโทษต่อสิ่งแวดล้อมและสุขภาพ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9D8F01AE",
+   "answer": "1 พฤศจิกายน 2567 ถึงวันที่ 28 กุมภาพันธ์ 2568",
+   "prediction": "1 มกราคม 2567 ถึง 28 มิถุนายน 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9AC68395",
+   "answer": "D",
+   "prediction": "D. ตรวจสอบรายชื่อผู้ขายบนหน้าเว็บไซต์ www.rd.go.th",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "7FD797FE",
+   "answer": "วันที่ 29 มี.ค. 256",
+   "prediction": "29 มิถุนายน 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FA49AD74",
+   "answer": "CHECK ความพร้อมการยื่นแบบฯ ภ.ง.ด.90/91 ปี 2567",
+   "prediction": "ckeck คุณสมบัติของผู้สมัครรับเงินอุดหนุน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3CA20BDD",
+   "answer": "ยื่นแบบ ภ.พ. 30 (ภาษีขาย-ภาษีซื้อ) ภายในวันที่ 15 ของเดือนถัดไป",
+   "prediction": "ส่งเงินเข้ากองทุนการเงินของรัฐ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F0846152",
+   "answer": "10",
+   "prediction": "10",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "9A53050B",
+   "answer": "1,000,000 คน",
+   "prediction": "1,000,000 คน",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "3C6A7221",
+   "answer": "ประมาณการของ Bloomberg",
+   "prediction": "ดัชนี Bloomberg",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1E9FF7BE",
+   "answer": "ไม่เป็นธรรมกับผู้ที่ค่าจ้างลดลง โดยเฉพาะผู้ประกันตนม. 39 (จากที่ควรได้ 4,500 อาจเหลือ 1,600 บาท)",
+   "prediction": "ได้รับเงินอุดหนุน 60,000 บาท (5 เดือน)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "18EB67C6",
+   "answer": "9.2",
+   "prediction": "9.2",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "3DA9C76D",
+   "answer": "บังคับโทษของภาษีไม่ยื่นแบบ ภ.ง.ด. 90/91 และชำระภาษี",
+   "prediction": "การจัดเก็บค่าปรับตามมาตรา 90/91 แห่งประมวลรัษฎากร",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "16147B8C",
+   "answer": "เฟอร์นิเจอร์เก่า เครื่องใช้ไฟฟ้าใหญ่ๆ วัสดุก่อสร้าง อุปกรณ์กีฬา",
+   "prediction": "ตุ๊กตาไม้เลื่อย ตุ๊กตาไม้เลื่อย ตุ๊กตาไม้เลื่อย ตุ๊กตาไม้เลื่อย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7DA1F953",
+   "answer": "ขวดพลาสติก, กระป๋อง, กระดาษ",
+   "prediction": "ขยะรีไซเคิล เช่น ขยะพลาสติก, ขยะ glass, ขยะ metals",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "8F6868B7",
+   "answer": "25 มี.ค. 2568",
+   "prediction": "25 มิถุนายน 2568",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "AFDD881F",
+   "answer": "เครื่องมือแพทย์ไทยในระบบหลักประกันฯ",
+   "prediction": "การสร้าง韧性ของผู้ประกอบการ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DC4B821D",
+   "answer": "BH",
+   "prediction": "BCH",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "761EDDF5",
+   "answer": "42.94",
+   "prediction": "30.79",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D7596267",
+   "answer": "แพลงก์ตอนพืช",
+   "prediction": "พืช",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9A4E49C4",
+   "answer": "ตามหา ธนาคารที่ยังไม่ลดดอกเบี้ย หลัง กนง. ประกาศลดดอกเบี้ย",
+   "prediction": "สิทธิและอัตราดอกเบี้ยเงินกู้",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E3F157D3",
+   "answer": "ดอกสีแดง",
+   "prediction": "มีลักษณะทางพันธุกรรมที่ทำให้เกิดการสร้างโปรตีนแบบปกติ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B131DF8A",
+   "answer": "เทศกาลเที่ยวเมืองไทย ครั้งที่ 43 ประจำปี 2568 (THAILAND TOURISM FESTIVAL 2025)",
+   "prediction": "งาน Thailand Tourism Festival 2025",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6FCAE69A",
+   "answer": "สีม่วง",
+   "prediction": "สีขาว",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "67AB0591",
+   "answer": "46,650 บาท",
+   "prediction": "46,650 บาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "B3DC5242",
+   "answer": "ช่วยโฟกัส 'ทักษะสำคัญ' ให้ผลงานดีขึ้น",
+   "prediction": "ช่วยให้คุณตัดสินใจ在这方面",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A1A67AD7",
+   "answer": "สำนักงานตำรวจแห่งชาติ (Royal Thai Police)",
+   "prediction": "royal thai police",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "92B0F6FF",
+   "answer": "เพื่อนบ้านเสียงดัง แก้ยังไงให้ปรองดอง",
+   "prediction": "วิธีป้องกันอุบัติเหตุการณ์ที่บ้าน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D9A6842E",
+   "answer": "599",
+   "prediction": "599",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "E7B1E640",
+   "answer": "ออกเอกสารบันทึกสลักหลัง เพื่อแจ้งรายละเอียดการเปลี่ยนแปลงเงื่อนไข",
+   "prediction": "บริษัทจะจ่ายส่วนที่เหลือหลังหัก co-payment",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7DBA19D8",
+   "answer": "100,000",
+   "prediction": "50,000",
+   "anls": 0.7142857142857143
+  },
+  {
+   "sample_id": "E6ACF014",
+   "answer": "กองทุนการออมแห่งชาติ (กอช.)",
+   "prediction": "旗標識",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9FC59EEA",
+   "answer": "รวมเบอร์ฉุกเฉินช่วยเหลือแผ่นดินไหว",
+   "prediction": "ฉุกเฉินที่เกิดขึ้นกับคุณ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "08FD4EF3",
+   "answer": "เงินที่ต้องใช้ในวัยเกษียณ",
+   "prediction": "สุขภาพดี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1C14D39B",
+   "answer": "10.00 - 19.00 น.",
+   "prediction": "10.00 - 19.00 น.",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "88C33595",
+   "answer": "สถานีพระประแดง",
+   "prediction": "สถานีกบินทร์บุรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "29F805C2",
+   "answer": "ตาแห้ง ตาแดง เยื่อบุตาอักเสบ",
+   "prediction": "เป็นโรค emphesma และ COPD",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3BC4660C",
+   "answer": "105 บาท",
+   "prediction": "200 บาท",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "BC49DD92",
+   "answer": "มาตรการแบ่งเบาภาระลูกค้าปัจจุบัน และมาตรการสินเชื่อฉุกเฉินลูกค้าบุคคลทั่วไป",
+   "prediction": "1. 无이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자이자",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FCD9CBA9",
+   "answer": "ด่านบ้านแพ้ว 2",
+   "prediction": "ท่าอากาศยาน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FDA7A4B7",
+   "answer": "30-40 มิลลิลิตร",
+   "prediction": "2 ลิตร",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A4466F39",
+   "answer": "แลกได้ถึงวันที่ 30 มิ.ย. 68 หรือจนกว่าโค้ดจะหมด",
+   "prediction": "31 มีนาคม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C9433B81",
+   "answer": "8",
+   "prediction": "81",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "9C275EB1",
+   "answer": "- มะเร็งปากมดลูก ติดเชื้อ HPV\n- ซีสต์เต้านม เนื้องอกมดลูก\n- เยื่อบุโพรงมดลูกเจริญผิดที่ ช็อคโกแลตซีสต์",
+   "prediction": "HPV",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56652667",
+   "answer": "เอสเพรสโซ, อเมริกาโน, อัฟโฟกาโต, ลาเต้, คาปูชิโน และมัคคิอาโต",
+   "prediction": "Espresso, Americano, Affogato, Latte, Cappuccino, Macchiato",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EFD1119A",
+   "answer": "ถ.กำแพงเพชร 2 และถ.กำแพงเพชร 6",
+   "prediction": "ถนนบุรีรัมย์-นครราชสีมา, ถนนบุรีรัมย์-เชียงราย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "63276A58",
+   "answer": "ผู้ที่ตั้งภรรค์",
+   "prediction": "ผู้สูงอายุ 60 ปีขึ้น",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EBDEE9BE",
+   "answer": "เอสเพรสโซ, อเมริกาโน, ลาเต้, คาปูชิโน, มัคคิอาโต และมอคค่า",
+   "prediction": "กาแฟดำ, กาแฟ milk, กาแฟรัก, กาแฟชิล, กาแฟรัก, กาแฟชิลตี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B1282E9A",
+   "answer": "PunThai Coffee – ตาก1",
+   "prediction": "PunThai Coffee",
+   "anls": 0.7222222222222222
+  },
+  {
+   "sample_id": "1DA3FF1B",
+   "answer": "ผู้สูงอายุและผู้พิการ",
+   "prediction": "ผู้พิการ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E063BB2D",
+   "answer": "22,822 บาท",
+   "prediction": "22,282 บาท",
+   "anls": 0.7777777777777778
+  },
+  {
+   "sample_id": "DCDED4E4",
+   "answer": "- < 3.0: ประชาชนไม่รู้สึก ตรวจวัดได้เฉพาะเครื่องมือ\n- 3.0 - 3.9: คนอยู่ในบ้านอาจรู้สึก\n- 4.0 - 4.9: ประชาชนส่วนใหญ่รู้สึกได้\n- 5.0 - 5.9: ประชาชนทุกคนรู้สึก และอาคารเสียหาย\n- 6.0 - 6.9: ประชาชนถูกปลุก และอาคารเสียหายระดับปานกลาง\n- 7.0 - 7.9: อาคารเสียหายอย่างมาก\n- > 8.0: อาคารเสียหายเกือบทั้งหมด",
+   "prediction": "<3.0 ไม่มีความรุนแรง 3.0 - 3.9 รุนแรง程度軽 4.0 - 4.9 รุนแรง程度中等 5.0 - 5.9 รุนแรง程度ปาน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7B83ED8F",
+   "answer": "PM2.5",
+   "prediction": "PM2.5",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "224C6325",
+   "answer": "- หมอบใต้โต๊ะที่แข็งแรงป้องกันสิ่งของตกทับ\n- อยู่ให้ห่างประตู หน้าต่าง กระจก\n- ห้ามใช้ลิฟต์ หากไฟดับอาจติดภายในลิฟต์ได้\n- รอจนกว่าแผ่นดินไหวสงบและรีบออกจากอาคาร",
+   "prediction": "-drop\n-cover\n-hold on",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "84E80B05",
+   "answer": "9.8 ล้านคน",
+   "prediction": "9.5 ล้านคน",
+   "anls": 0.8888888888888888
+  },
+  {
+   "sample_id": "857B88E3",
+   "answer": "สวนส้มลุงสมจิตร",
+   "prediction": "วัดสุนทร",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "554367C4",
+   "answer": "3,076,034",
+   "prediction": "3,076,034",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5AC4196D",
+   "answer": "1,073,009.2 บาท",
+   "prediction": "1,433,668.1",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5176DD11",
+   "answer": "2,300 บาท",
+   "prediction": "29,700 บาท",
+   "anls": 0.7777777777777778
+  },
+  {
+   "sample_id": "8A66AFD7",
+   "answer": "- สัญลักษณ์ทางเลือกสุขภาพ\n- ฉลากโภชนาการแบบเต็ม\n- ฉลากหวานมันเค็ม (GDA)",
+   "prediction": "ส่วนประกอบของนมเปรี้ยว, ข้อมูลน้ำหนักที่ฉลาก, ข้อมูลเกี่ยวกับ GDA",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0CFD5DA2",
+   "answer": "KResearch",
+   "prediction": "KResearch",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "527D92EB",
+   "answer": "20 สิงหาคม 2566",
+   "prediction": "20 มิถุนายน 2566",
+   "anls": 0.5714285714285714
+  },
+  {
+   "sample_id": "B9F82FBD",
+   "answer": "Influencer",
+   "prediction": "อาชีพนักอิทธิพล (Influencer)",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "FC8E189F",
+   "answer": "76,500 ล้านบาท",
+   "prediction": "76,500 ล้านบาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "4E5504FD",
+   "answer": "27.34 ล้านเส้น",
+   "prediction": "1.55 ล้านชิ้น",
+   "anls": 0.5384615384615384
+  },
+  {
+   "sample_id": "BBA68D8B",
+   "answer": "- อ่านหนังสือและฝึกเขียน\n- เล่นเกมพัฒนาสมอง เช่น ซูโดกุ หมากรุก\n- ฝึกคำนวณและเรียนรู้ภาษาใหม่\n- วางแผนและทำ TO-DO LIST",
+   "prediction": "ออกกำลังกาย 定期ทำ运动 ทำสมาธิ นั่งสมาธิ ทำสมาธิ�",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E9AAF6EA",
+   "answer": "ศึกพีพีทีวี เกียรติเพชร SUPER FIGHT",
+   "prediction": "ซูเปอร์ฟิท",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "215E5AB7",
+   "answer": "- การท่องเที่ยวทยอยฟื้นตัว\n- สภาพอากาศที่ร้อน\n- การพัฒนาสินค้าใหม่สู่ตลาด",
+   "prediction": "การเพิ่มขึ้นของผู้บริโภค年轻 people, การเปลี่ยนแปลงของพฤติกรรมผู้บริโภค, การเพิ่มขึ้นของผู้บริโภคที่มีความรู้",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "83911C1A",
+   "answer": "แมสซาชูเซตส์",
+   "prediction": "รัฐนิว泽ร์แลนด์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0AA46DA1",
+   "answer": "48",
+   "prediction": "48",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "A01F369C",
+   "answer": "บริษัทที่จะเข้าจดทั้งเบียนทั้ง SET และ mai",
+   "prediction": "ปรับปรุงคุณสมบัติของบริษัทเพื่อเพิ่มความแข็งแกร่งด้านฐานะการเงินและผลการดำเนินงาน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "097BDD77",
+   "answer": "ฝนฟ้าคะนอง 10% ของพื้นที่",
+   "prediction": " Sunshine",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "CF761B36",
+   "answer": "10",
+   "prediction": "7.79",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B08ED354",
+   "answer": "สวิตเซอร์แลนด์, นอร์เวย์, ไอซ์แลนด์ และลิกเตนสไตน์",
+   "prediction": "สuisse, นอร์ธอิร์ land, นอร์威胁, ลันด์นอร์ threat",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "35BEC9F3",
+   "answer": "ผู้ลงทุน",
+   "prediction": "SET Member  institutional",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E7B8FE03",
+   "answer": "ทีมชาติโครเอเชีย U23",
+   "prediction": "ทีมชาติ슬อวัค U23",
+   "anls": 0.5789473684210527
+  },
+  {
+   "sample_id": "67EF46EC",
+   "answer": "ซูชิแซลมอน",
+   "prediction": "ซูชิทูตซิบิ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EE79D926",
+   "answer": "สัปดาห์",
+   "prediction": "ปีกุสีน้ำเงิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "13E8E809",
+   "answer": "ไคโตซาน",
+   "prediction": "+i+ฟรุต",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0550CE4A",
+   "answer": "29 มีนาคม 2568",
+   "prediction": "29 มิถุนายน 2568",
+   "anls": 0.6428571428571428
+  },
+  {
+   "sample_id": "D6686378",
+   "answer": "อนุระ กุมาระ ทิสานายเก",
+   "prediction": "Gotabaya Rajapaksa",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "04FF284C",
+   "answer": "ที่หน้าร้านเท่านั้น",
+   "prediction": "ที่ 58/57",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B3B1B421",
+   "answer": "ขนมเหมือนอากาศ เมื่อไหร่ที่ขาดจะบ้า!",
+   "prediction": "วิจิทซองสีฟ้าและสีแดง ซื้อ 1 ซอง รับ 1 ซอง!",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1417B594",
+   "answer": "กรุงไทย (Krungthai)",
+   "prediction": "ธนาคารกสิกรไทย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AB7905D1",
+   "answer": "64",
+   "prediction": "109",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DE98C5BF",
+   "answer": "การใส่เครื่องกระตุกไฟฟ้าหัวใจถาวร (AICD)",
+   "prediction": "หัตถการติดตั้งหัวใจ节律ผู้ถือ (AICD)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "53037A9C",
+   "answer": "- ไม่จดทะเบียนประกอบธุรกิจ\n- เน้นสร้างเครือข่าย\n- เก็บค่าสมัคร หักค่าหัวคิว\n- บังคับสมาชิกให้ซื้อสินค้า\n- สินค้าคุณภาพต่ำ",
+   "prediction": "1. ไม่เป็นผู้จัดการสินค้า<br>2. ไม่เป็นผู้จัดการบัญชี<br>3. ไม่เป็นผู้จัดการเงิน<br>4. ไม่เป็นผู้จัดการ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F9BDA257",
+   "answer": "กรณีไฟดับจากเหตุสุดวิสัยและภัยธรรมชาติ",
+   "prediction": "ไม่ครอบคลุมการใช้งบ electricity ที่เกินเกณฑ์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2EFD905F",
+   "answer": "หดตัวประมาณ 1.4%",
+   "prediction": "เพิ่มขึ้น 1.4%",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4A7A7BE5",
+   "answer": "งานสัมมนาวิชาการระดับชาติ เรื่องความปลอดภัยทางถนน ครั้งที่ 16 (16th Thailand Road Safety Seminar)",
+   "prediction": "16th Thailand Road Safety Seminar",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1B7D2C96",
+   "answer": "- เป็นพิษต่อประสาทตา ทำให้ตาแดง ตามัว ตาพร่า ปวดตา การมองเห็นผิดปกติ\n- คลื่นไส้ อาเจียน เนื่องจากกระคายเคืองทางเดินอาหาร\n- เหนื่อย หอบง่าย หายใจลำบาก จากอาการ หลอดลมอักเสบ\n- ปวดหัวหรือเวียนศีรษะ ซึม อ่อนเพลีย สับสน ชัก เกร็ง หรือหมดสติ\n- ผิวแห้ง แดง มีอาการผิดปกติ แม้เพียงสัมผัส\n- เกิดภาวะเลือดเป็นกรด และอวัยวะภายในล้มเหลว อาจทำให้เสียชีวิตได้",
+   "prediction": "หัวใจเต้นเร็ว หายใจไม่顺畅 顔潮红 คลื่นhausen ท้อง绞痛 ว appropriate ต่ำ ความคิด Slurred ล้มลุก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "838D5DEC",
+   "answer": "54",
+   "prediction": "41 ปี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0386987F",
+   "answer": "514,590 ใบ",
+   "prediction": "514,590 ตัว",
+   "anls": 0.7
+  },
+  {
+   "sample_id": "5DF341C4",
+   "answer": "34 สวน",
+   "prediction": "67 สวน",
+   "anls": 0.6
+  },
+  {
+   "sample_id": "552194DD",
+   "answer": "60 บาท",
+   "prediction": "4.7 บาท",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "C827AE87",
+   "answer": "6,900 ล้านบาท",
+   "prediction": "6,900 ล้านบาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "70AB572D",
+   "answer": "หนี้บ้าน, หนี้ประกอบธุรกิจ และหนี้ซื้อ/เช่ารถ",
+   "prediction": "หนี้บ้าน, หนี้ส่วน是个, หนี้รถ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B7B07B79",
+   "answer": "เสวนารับฟังปัญหาและเสนอทางออก \"ปัญหาแพทย์ และระบบการแพทย์ไทย\"",
+   "prediction": "การสั่งจ่ายแบบไม่ต้องสั่งจ่ายแบบไม่ต้องสั่งจ่าย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1813F0FE",
+   "answer": "29",
+   "prediction": "26",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "C41D2D26",
+   "answer": "2.2%",
+   "prediction": "2.2%",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "CB216E05",
+   "answer": "8",
+   "prediction": "8",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "08FD4EEC",
+   "answer": "999",
+   "prediction": "999",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "B5EB607A",
+   "answer": "กระท่อม",
+   "prediction": "กุหลาบ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C5911A68",
+   "answer": "31 มี.ค. 68",
+   "prediction": "31 มิถุนายน 68",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0C379737",
+   "answer": "18%",
+   "prediction": "56%",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7F828299",
+   "answer": "นอนพักโรงพยาบาล",
+   "prediction": "ติดต่อโรงพยาบาลหรือศูนย์ chăm sócสุขภาพ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FA61CA7A",
+   "answer": "ไม่เกิน 5 ล้านบาท",
+   "prediction": "50% ของวงเงินรวม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C6DFCD7F",
+   "answer": "2,000 คน",
+   "prediction": "97",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "12510A06",
+   "answer": "- ลดเงื่อนไขการขออนุญาตที่พัก คงมาตรฐานความปลอดภัยเท่าที่จำเป็น\n- ปลดล็อกท้องถิ่น มีอำนาจออกใบอนุญาตให้ที่พัก ค่าธรรมเนียมใบอนุญาตเป็นรายได้ของท้องถิ่น\n- ค่าปรับเป็นพินัย ปรับตามขนาดกิจการ\n- เพิ่มกลไก Auto Approve อนุญาตอัตโนมัติเมื่อครบกำหนดเวลา ไม่ต้องรอใบอนุญาตอย่างไร้ความหวัง",
+   "prediction": "การจัดการด้านการเงิน  \nการอนุญาตอัตโนมัติ (Auto Approve)  \nการจัดการด้านบัญชี  \nการจัดการด้านการเงิน  \nการอนุญาตอัตโนมัติ (",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E59A2A6B",
+   "answer": "ลิเวอร์พูล",
+   "prediction": "สเปอร์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C5E59FA0",
+   "answer": "ลดปริมาณการซื้อ/ลดกินอาหารนอกบ้าน",
+   "prediction": "ลดการใช้จ่าย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "615C62B3",
+   "answer": "เป๋าตัง",
+   "prediction": "DLGo",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A4925A26",
+   "answer": "1. รถไฟฟ้าความเร็วสูงสปป.ลาว-จีน แห่งที่ 1 สะพานมิตรภาพไทย-สปป.ลาว\n2. สะพานมิตรภาพไทย-สปป.ลาว แห่งที่ 2 มุกดาหาร-สะหวันนะเขต\n3. สะพานมิตรภาพไทย-สปป.ลาว แห่งที่ 3 นครพนม-คำม่วน\n4. สะพานมิตรภาพไทย-สปป.ลาว แห่งที่ 4 เชียงของ-บ่อแก้ว\n5. สะพานมิตรภาพไทย-สปป.ลาว แห่งที่ 5 บึงกาฬ-บอลิคำไซ",
+   "prediction": "1. ท่าอากาศยานหาดใหญ่\n2. ท่าอากาศยานหาดใหญ่ 2\n3. ท่าอากาศยานหาดใหญ่ 3\n4. ท่าอากาศยานหาดใหญ่ 4\n5. ท่าอากาศ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F3483D4F",
+   "answer": "มีสุขภาพแช็งแรง ณ วันที่บริจาค",
+   "prediction": "มีสุขภาพทั่วไปดี 无不 infectious 无不 无不 infectious 无不 infectious",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0221C8D1",
+   "answer": "- พลังงานไฟฟ้าคิดเป็นราว 4.0% ของต้นทุนธุรกิจ\n- อัตราค่าไฟฟ้าเพิ่มขึ้น จากราคาเชื้อเพลิงฟอสซิลโลกยืนสูง\n- ค่าไฟเฉลี่ยของภาคธุรกิจปี 65 มีแนวโน้มเร่งตัวขึ้น 10.5%\n- ตอบโจทย์ธุรกิจที่คำนึงถึงสิ่งแวดล้อมและสังคม (ESG)",
+   "prediction": "เพื่อการผลิตพลังงานไฟฟ้าจากแสงแดด 4.0% ของต้นทุนการผลิตไฟฟ้า",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B9647107",
+   "answer": "3.85 เมตร",
+   "prediction": "3.80 มิลลิเมตร",
+   "anls": 0.5384615384615384
+  },
+  {
+   "sample_id": "40432505",
+   "answer": "Agoda",
+   "prediction": "Agoda",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "FC58D96B",
+   "answer": "เพื่อให้ action ที่เข้มข้น เร็วขึ้น สะท้อนความเสี่ยงมากขึ้น",
+   "prediction": "เพื่อให้เห็นความแตกต่างระหว่างแต่ละส่วน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E4FDB0D3",
+   "answer": "คลองสาม",
+   "prediction": "สถานีกบินทร์บุรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "33DD98D8",
+   "answer": "PK14 หลักสี่",
+   "prediction": "สถานี Interm interchange Station RED",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "577F1074",
+   "answer": "- สแกน\n- รูด\n- เสียบ\n- ไม่แตะ",
+   "prediction": "สแกน, ส wid, 插卡, ไม่รับเงินสด",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1F3B41F7",
+   "answer": "โรคไม่ติดต่อเรื้อรัง",
+   "prediction": "โรคหัวใจ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "CA9E9100",
+   "answer": "จังหวัดพังงา",
+   "prediction": "จังหวัดสตุtps",
+   "anls": 0.5384615384615384
+  },
+  {
+   "sample_id": "856B6D97",
+   "answer": "- กองทุน ท.99 \n- ประกันสังคมแรงงานต่างด้าว\n- กองทุนประกันสุขภาพคนต่างด้าวและแรงงานต่างด้าว สธ.",
+   "prediction": "1. สิทธิได้รับการรักษาพิการ\n2. สิทธิได้รับการรักษาโรค\n3. สิทธิได้รับการรักษาพิการชดเชย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "98E4CF5C",
+   "answer": "10 จังหวัด",
+   "prediction": "1",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1BECFD1D",
+   "answer": "33",
+   "prediction": "35",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "B94381F9",
+   "answer": "หมอ กทม.",
+   "prediction": "หัวหน้าชุมชน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "03E0099F",
+   "answer": "บริเวณพื้นที่เสี่ยงภัยฝนตกหนัก (35.1 ถึง 90.0 มม.) และบริเวณพื้นที่เสี่ยงภัยฝนตกหนักมาก (90.1 มม. ขึ้นไป)",
+   "prediction": "พื้นที่เสี่ยงภัยฝนตกหนักถึงหนักมาก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B8539C27",
+   "answer": "๑๑ - ๒๒ ธันวาคม ๒๕๖๗",
+   "prediction": "30 - 31 สิงหาคม นี้",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3336C021",
+   "answer": "- เนื้อสัตว์ ไข่\n- น้ำมัน\n- เกลือ เครื่องปรุงที่ไม่มีคาร์โบไฮเดรตเป็นส่วนผสม",
+   "prediction": "น้ำตาล น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden น้ำ Madden",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "8D3C1DA6",
+   "answer": "18:30",
+   "prediction": "18:30",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "1E3A1D24",
+   "answer": "15",
+   "prediction": "6",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "031DB19D",
+   "answer": "25 ก.พ. 68",
+   "prediction": "25 พ.ค. 68",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "28F780B6",
+   "answer": "ด่านนครชัยศรี และด่านศีรษะทอง",
+   "prediction": "ด่านท่าพระ ด่านท่าพระสุนทร์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "53D6D5FC",
+   "answer": "6 นาที",
+   "prediction": "17 นาที",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "F3B94E89",
+   "answer": "สายสีเขียว",
+   "prediction": "สายสีน้ำเงิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "42C061C4",
+   "answer": "ภายในปี 2570",
+   "prediction": "2570",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0FEB9700",
+   "answer": "ปลวก",
+   "prediction": "SCG Active AIR Quality",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1921A295",
+   "answer": "94,429",
+   "prediction": "23,091,937,361",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "20A7E7ED",
+   "answer": "สถานียกระดับชานชาลา 2 ชั้น",
+   "prediction": "สถานีเตาปูนเป็นสถานีใต้ดิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6974D967",
+   "answer": "วงศ์สว่าง",
+   "prediction": "ย่านสุขุมวิท",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6A033BAE",
+   "answer": "สถานีวชิรพยาบาล และสถานีรัฐสภา",
+   "prediction": "สถานีสุcession",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EBD98062",
+   "answer": "ทางด่วนฉลองรัช",
+   "prediction": "เส้นทาง 81",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D276990E",
+   "answer": "รสใบเตย",
+   "prediction": " Pandan",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C210F22F",
+   "answer": "1. ยาก่อนอาหาร: ทานก่อนอาหาร 30 นาที - 1 ชั่วโมง\n2. ยาพร้อมอาหาร/ยาที่กินระหว่างมื้ออาหาร: ทานอาหารไปแล้วครึ่งหนึ่งแล้วทานยาตาม\n3. ยาหลังอาหารทันที: ทานยาทันทีหลังอาหาร\n4. ยาหลังอาหาร: ทานหลังอาหาร 15-30 นาที\n5. ยาก่อนนอน: ทานก่อนนอน 15-30 นาที และหลังมื้อเย็นภายใน 4 ชั่วโมง",
+   "prediction": "1. ยารักษาโรค偻偻病: 30 ถ้วยต่อ 1 วัน  \n2. ยารักษาโรคกระตุ้นการเจริญเติบโต/รักษาโรคกระตุ้นการเจริญ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3E1D790A",
+   "answer": "- น้ำหนักลด\n- เบื่ออาหาร\n- อ่อนเพลียง่าย\n- มีไข้ต่ำๆ ไข้เรื้อรัง\n- มักมีเหงื่อออกตอนกลางคืน\n- ไอแห้ง ไม่มีเสมหะ\n- ไอมีเสมหะ เรื้อรังเกิน 2 สัปดาห์\n- เจ็บหน้าอก\n- หายใจติดขัด",
+   "prediction": "기침 จุกอก น้ำมูก ไข้",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "23822C51",
+   "answer": "ประมาณ 2-3 นาที",
+   "prediction": "1-2 นาที",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3BA46BF4",
+   "answer": "ฮอกไกโด",
+   "prediction": " Hokkaido",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A853C3E4",
+   "answer": "วุฒิสภา พิจารณา",
+   "prediction": "สัมภาษณ์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "204A8FAD",
+   "answer": "พัสดุถูกจัดส่งสำเร็จแล้ว",
+   "prediction": "View Proof of Delivery",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FECB0037",
+   "answer": "13 Dec 17:01",
+   "prediction": "13 ธ.ค. 17:01",
+   "anls": 0.6363636363636364
+  },
+  {
+   "sample_id": "900230F8",
+   "answer": "จังหวัดน่าน",
+   "prediction": "จังหวัดเชียงใหม่",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B676FC55",
+   "answer": "ทางคู่ขนาน ถนนบางนา-ตราด",
+   "prediction": "ถนนบุรีรัมย์-นครราชสีมา",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A9CA5D32",
+   "answer": "สถานีบางนา-ตราด กม.6",
+   "prediction": "สถานีท่าพระ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "50F57D73",
+   "answer": "สถานีนวลจันทร์",
+   "prediction": "สถานีต่อไปคือสถานีท่าพระ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A1C6AB75",
+   "answer": "แพลตทินัม แฟชั่น มอลล์",
+   "prediction": "สถานีขนส่งผู้โดยสารกรุงเทพฯ (minsait)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F69316EB",
+   "answer": "ธนาคารทหารไทยธนชาต สำนักงานใหญ่",
+   "prediction": "ป้าย A1",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "8C2CBB68",
+   "answer": "PEPSI หรือ PEPSI ZERO SUGAR 325 ml.",
+   "prediction": "รับเครื่องดื่ม Pepsi 325 มล. 1 캔",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EE1B25AD",
+   "answer": "ถนนศรีนครินทร์",
+   "prediction": "สายทางหลัก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "65A7F94B",
+   "answer": "ท่าเรือปากเกร็ด",
+   "prediction": "ท่าเรือ Insulin",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2F434C4B",
+   "answer": "อนุสาวรีย์ชัยสมรภูมิ",
+   "prediction": "BTS Mo Chit - Mo Chit Bus Ter.",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B2A3C4F8",
+   "answer": "1 เมษายน 2568",
+   "prediction": "1 มกราคม 2568",
+   "anls": 0.5454545454545454
+  },
+  {
+   "sample_id": "0634A4A4",
+   "answer": "จังหวัดระนอง และจังหวัดชุมพร",
+   "prediction": "ชลบุรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1C858DD8",
+   "answer": "60",
+   "prediction": "60, 71",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "26EEEF5A",
+   "answer": "วงเวียน",
+   "prediction": "ศูนย์การเรียนรู้รีไซเคิล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A6538817",
+   "answer": "160",
+   "prediction": "160",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "C2993976",
+   "answer": "บางหว้า",
+   "prediction": "สถานีรถไฟหัวลำโพง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "30467D2D",
+   "answer": "สถานีขนส่งหมอชิต 2 (Mo Chit Bus Terminal)",
+   "prediction": "Mo Chit Bus Terminal",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2C41D28D",
+   "answer": "รัตนาธิเบศร์",
+   "prediction": "ถนนสุขสันต์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EA600761",
+   "answer": "สนามฟุตซอล",
+   "prediction": "สนามฟุตบอล",
+   "anls": 0.9
+  },
+  {
+   "sample_id": "F9EA812B",
+   "answer": "สถานีทองหล่อ",
+   "prediction": "สถานีสุcession",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "81705EA3",
+   "answer": "สถานีสะพานมิตรภาพ 3",
+   "prediction": "สถานีรถไฟกบินทร์บุรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DD70043C",
+   "answer": "2",
+   "prediction": "2",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "DE9A0F21",
+   "answer": "เชียงราย",
+   "prediction": "สุราษฎร์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AA81A52D",
+   "answer": "เซ็นทรัล เวสต์วิลล์",
+   "prediction": "สถานีรถไฟหัวลำโพง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9E212B0C",
+   "answer": "สถานีสามยอด (Sam Yot Station)",
+   "prediction": "สถานี Sam Yot",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1B07D615",
+   "answer": "สถานี หลักสอง",
+   "prediction": "สถานีรถไฟ BTS / MRT",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FFA82134",
+   "answer": "บางใหญ่ (เซ็นทรัลเวสต์เกต)",
+   "prediction": "ท่าพระ (ท่าพระสุนทร์)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "736562DB",
+   "answer": "รร.สวนกุหลาบ",
+   "prediction": "ท่าพระ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0D5808A2",
+   "answer": "วันเสาร์ที่ 15 มีนาคม 2568",
+   "prediction": "15 มิถุนายน 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "ADA1EC44",
+   "answer": "ลำลูกกา-คลอง 5",
+   "prediction": "สถานีกบินทร์บุรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AE7895EF",
+   "answer": "ถนนเพชรเกษม",
+   "prediction": "ถนนสุขสันต์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4914E430",
+   "answer": "แจ้งประเมินภาษี",
+   "prediction": "การยื่นแบบคำขอการซื้อที่ดิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4C18B283",
+   "answer": "หทัยราษฎร์",
+   "prediction": "หทัยราษฎร์",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "88623E2D",
+   "answer": "ถ.สรงประภา",
+   "prediction": "ถนนสุนทร์ภู่",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1EF8BADF",
+   "answer": "เม็กซิโก และแคนาดา",
+   "prediction": "เม็กซิโก้และ캐नาดา",
+   "anls": 0.7647058823529411
+  },
+  {
+   "sample_id": "70D5316A",
+   "answer": "รัฐมนตรีพ้นจากตำแหน่ง",
+   "prediction": "ต้องลาออก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "510F86F4",
+   "answer": "34,000",
+   "prediction": "500,000",
+   "anls": 0.5714285714285714
+  },
+  {
+   "sample_id": "705529DA",
+   "answer": "2508",
+   "prediction": "2508",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5BEFFCFC",
+   "answer": "BTS กรมทหารราบที่ 11",
+   "prediction": " BTS psruiiitsssui 11",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F3F67E4B",
+   "answer": "ภาษีท้องถิ่น 97% (9.70 บาท)",
+   "prediction": "กทม.",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A82353A8",
+   "answer": "ส.ส. เสนอชื่อบุคคลเป็นนายกรัฐมนตรี",
+   "prediction": "เลือกผู้มีคุณสมบัติและคุณสมบัติที่สมควรเป็นนายกรัฐมนตรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "78991C16",
+   "answer": "ท่ายอดพิมาน (Yodpiman Pier)",
+   "prediction": "Yodpiman Pier",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1419CBF0",
+   "answer": "นนทบุรี (Nonthaburi)",
+   "prediction": "สถานีกบินทร์บุรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D548B2BB",
+   "answer": "สำนักงานผู้บังคับบัญชา, กรมฝ่ายยุทธบริการ, กรมฝ่ายเสนาธิการ, กรมฝ่ายกิจการพิเศษ และสำนักงานและข้าราชการกองทัพบก",
+   "prediction": "ศูนย์การเรียนรู้ ศูนย์การสื่อสาร ศูนย์การบังคับบัญชี ศูนย์การบังคับบัญชีการบิน ศูนย์การบังค",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "13A1EB96",
+   "answer": "หน่วยงานรัฐเสนอร่างกฎหมาย",
+   "prediction": "การเริ่มต้นการรับฟังความคิดเห็นกรณีหน่วยงานรัฐเป็นผู้เสนอคือ การเริ่มต้นด้วยการส่งความคิดเห็นต่อสภากาชาดupper house",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FFF3A536",
+   "answer": "การเลือกตั้ง สว. ระดับอำเภอ",
+   "prediction": "การส่งแบบ application เข้าสู่ระบบ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BB96B1BE",
+   "answer": "ผู้มีงานทำ, ผู้ว่างงาน และผู้รอฤดูกาล",
+   "prediction": "ผู้หญิง 40.74 ล้านคน, ผู้ชาย 0.33 ล้านคน, ผู้สูงอายุ 0.04 ล้านคน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0C80C82C",
+   "answer": "วาระที่ 1 รับหลักการ",
+   "prediction": "นำเข้าสู่การพิจารณาของวุฒิสภา",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "86D74857",
+   "answer": "บางโพ",
+   "prediction": "ท่าเรือบ้านปอ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "99927021",
+   "answer": "สำนักงานเขตมีนบุรี และวัดศรีบุญเรือง",
+   "prediction": "ท่าสุราษฎร์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FB140E37",
+   "answer": "คล่องตัว",
+   "prediction": "มีเส้นทางจราจรหลายเส้นทางที่ซ้อนกัน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D686B58C",
+   "answer": "นนทบุรี",
+   "prediction": "ท่าเรือก่อนถึงพระนั่งเกล้าคือท่าเรือ Nonthaburi",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C7F194FF",
+   "answer": "เรือประจำทาง (ด่วนธรรมดาไม่มีธง)",
+   "prediction": "เรือที่มีลักษณะเป็นเรือทั่วไป",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "54418855",
+   "answer": "เรือด่วนเจ้าพระยาธงฟ้า",
+   "prediction": "เรือด่วนเจ้าพระยาสาย 8",
+   "anls": 0.7727272727272727
+  },
+  {
+   "sample_id": "9F61D21E",
+   "answer": "ปากคลองตลาด",
+   "prediction": "ท่าสุวัฒน์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E6B707E7",
+   "answer": "เขตบางขุนเทียน",
+   "prediction": "เขตsouth",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "74FFB7BE",
+   "answer": "อู่กำแพงเพชร",
+   "prediction": "สถานีขนส่งผู้โดยสารกรุงเทพฯ (วงเวียนชัยภูมิ) - สถานีขนส่งผู้โดยสารกรุงเทพฯ (菩提寺)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3A033878",
+   "answer": "หนังสือรับรองการตาย",
+   "prediction": "แจ้งความผิดต่อเจ้าหน้าที่ที่เกี่ยวข้อง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B58EBCB2",
+   "answer": "ออกมรณบัตร",
+   "prediction": "แจ้งการตาย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5151BB87",
+   "answer": "การกำหนดกลยุทธ์",
+   "prediction": "การวิเคราะห์内外นิยมขององค์กร",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "22DFB876",
+   "answer": "ขออนุมัติโครงการ ทบทวน และจัดทำแผนปฏิบัติการ ระยะ 5 ปี",
+   "prediction": "การทบทวนและจัดทำแผนปฏิบัติการ ระยะ 5 ปี ระยะต่อไป",
+   "anls": 0.5510204081632653
+  },
+  {
+   "sample_id": "D9E0FD3D",
+   "answer": "26",
+   "prediction": "26",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "3BDBE456",
+   "answer": "คลองบางไผ่",
+   "prediction": "สถานีท่าพระ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1A4FBA3C",
+   "answer": "ด่านหินกอง",
+   "prediction": "ด่านกงพะเยา",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B4617532",
+   "answer": "สนามหลวง",
+   "prediction": "สถานีรถไฟ - หงส์สุวรรณ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "870BC254",
+   "answer": "สถานีขนส่งหมอชิต 2",
+   "prediction": "สถานีขนส่งผู้โดยสารกรุงเทพฯ (2)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E41D7993",
+   "answer": "ไทรม้า (Sai Ma)",
+   "prediction": "Saï Ma",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0BBF97E8",
+   "answer": "A8",
+   "prediction": "A8",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "A3F807D6",
+   "answer": "BL30",
+   "prediction": "E30",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "7C4BBD2E",
+   "answer": "สถานีสะพานตากสิน",
+   "prediction": "สถานี S4",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "340BE809",
+   "answer": "บริเวณพื้นที่เสี่ยงภัยพายุฝนฟ้าคะนองและลมกระโชกแรงปานกลาง",
+   "prediction": "เสี่ยงภัยไฟไหม้",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F76DE161",
+   "answer": "30 สถานี",
+   "prediction": "30 สถานี",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "8A01079C",
+   "answer": "บริเวณพื้นที่เสี่ยงภัยพายุฝนฟ้าคะนองและลมกระโชกแรงสูง",
+   "prediction": "เสี่ยงภัยดินถล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AB9CAEB4",
+   "answer": "จีน",
+   "prediction": "中国大陆",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B07D9B1E",
+   "answer": "รถไฟฟ้าสายสีส้ม",
+   "prediction": "สถานีสุดท้ายของรายไฟฟ้าสายสีชมพูเชื่อมต่อกับสถานีรถไฟกรุงเทพ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C367DA7B",
+   "answer": "รามคำแหง",
+   "prediction": "สถานีหลัก (Main Station)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B47EC3B3",
+   "answer": "ศูนย์ราชการนนทบุรี (Nonthaburi Civic Center)",
+   "prediction": "สถานีNonthaburi",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BF892F8F",
+   "answer": "จัดทำรายงานสรุป และคัดแยกเอกสารส่งให้หน่วยงานต่าง ๆ",
+   "prediction": "ใช้สิทธิ์การเข้าถึงข้อมูลต่างๆ ตั้งแต่ข้อมูลทั่วไป ข้อมูลเฉพาะ ข้อมูลที่เป็นส่วนบุคคล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C9D2AEAA",
+   "answer": "รถไฟฟ้าสายสีส้ม ช่วงศูนย์วัฒนธรรมแห่งประเทศไทย-มีนบุรี (สุวินทวงศ์)",
+   "prediction": "สายสีฟ้า",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5C437E83",
+   "answer": "สถานีแยกลำสาลี",
+   "prediction": "สถานีสุคัมภีร์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A2BE8AD9",
+   "answer": "กรมพัฒนาฝีมือแรงงาน และกรมการจัดหางาน",
+   "prediction": "กรมส่งเสริมอุตสาหกรรม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3A411DE2",
+   "answer": "ว่าจ้างที่ปรึกษา (ม.27)",
+   "prediction": "การศึกษาข้อมูลและวิเคราะห์ความเป็นไปได้ของโครงการ (Market Sounding)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B62B185A",
+   "answer": "เจ้าของโครงการ",
+   "prediction": "ผู้จัดการสัญญา ผู้จัดการสัญญา ผู้จัดการสัญญา",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "76189CEF",
+   "answer": "อนุมัติหลักการและวงเงินงบประมาณรายจ่าย (ม. 30)",
+   "prediction": "การส่งคำขอสมัครตามแบบที่ ๑๐๑",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6166443A",
+   "answer": "จัดทำร่างประกาศเชิญชวน TOR และสัญญาร่วมลงทุน + Market Sounding + จ้างที่ปรึกษา (ถ้ามี) (ตามข้อ 12)",
+   "prediction": "ขั้นตอนที่ 2",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "CA4ECE95",
+   "answer": "ผู้อยู่ในกำลังแรงงาน และผู้ไม่อยู่ในกำลังแรงงาน",
+   "prediction": "ผู้ชาย, ผู้หญิง, ผู้สูงอายุ, ผู้สูงอายุที่มีงานทำ, ผู้สูงอายุที่ไม่มีงานทำ, ผู้สูงอายุที่มีงานทำ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2AC9D6F7",
+   "answer": "รองปลัดกระทรวงหัวหน้ากลุ่มภารกิจ,  กรมการกงสุล, กรมพิธีการทูต, กรมสนธิสัญญาและกฎหมาย และกรมสารนิเทศ",
+   "prediction": "สำนักงานการส่งเสริมการ торгов工際นิคมต่างประเทศ, สำนักงานการส่งเสริมการ торгов工際นิคมต่างประเทศ, สำนักงานการส่งเสริมการ торгов工際นิคมต่างประเทศ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B6B5CEE3",
+   "answer": "ลาออกจากงาน",
+   "prediction": "การเปลี่ยนแปลงของอุตสาหกรรม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E238E306",
+   "answer": "ข้อกล่าวอ้าง",
+   "prediction": "หลักฐานต้องสนับสนุนสมมุติ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BF7D9F6E",
+   "answer": "สำนักงานปลัดกระทรวงมหาดไทย",
+   "prediction": "สำนักงานคณะกรรมการการศึกษาขั้นพื้นฐาน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "42807137",
+   "answer": "0 - 20,000 บาท",
+   "prediction": "0.440 ล้านบาท",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "72AF9E88",
+   "answer": "เคลื่อนตัวได้ช้า",
+   "prediction": "กิโล미터",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D90A93D0",
+   "answer": "7",
+   "prediction": "3",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DB78755E",
+   "answer": "กรุงเทพฯ สมุทรสาคร และสมุทรสงคราม",
+   "prediction": "นครราชสีมา, บุรีรัมย์, ราชmundorn",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "687B8FCE",
+   "answer": "สวนลุมพินี (Lumphini Park)",
+   "prediction": "Pratunam Lumpini",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6818D543",
+   "answer": "PP22",
+   "prediction": "PP24",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "B5ECF7CC",
+   "answer": "1. การวิเคราะห์สภาพแวดล้อมด้านภายนอก",
+   "prediction": "ขั้นตอนแรกคือ \"การศึกษาข้อมูลและวิเคราะห์สถานการณ์\"",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AD183542",
+   "answer": "YL12",
+   "prediction": "YL12",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "832F6AA2",
+   "answer": "สถานีบางปะกอก",
+   "prediction": "สถานีที่ 13",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "94AAD831",
+   "answer": "สนามหลวง (Sanam Luang)",
+   "prediction": " Bang Lamphu - Khao San Road",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C0DFC6FB",
+   "answer": "อู่บางเขน (ผ่านแยกลำลูกกา)",
+   "prediction": "สถานีขนส่งผู้โดยสารกรุงเทพฯ (バッジン)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3BD8D459",
+   "answer": "รถไฟฟ้าสายสีชมพู (Pink Line Monorail)",
+   "prediction": "สถานี Long Distance Train Station, Pink Line Monorail, Purple Line MRT, Blue Line MRT",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "834E7DFD",
+   "answer": "ตลาดไท (Talat Thai)",
+   "prediction": "Yaek Kor Por Aor Stn.",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BBE08D7C",
+   "answer": "สถานีมีนบุรี",
+   "prediction": "สถานีดอนเมือง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FBD01F10",
+   "answer": "นางรอง และอรัญประเทศ",
+   "prediction": "เชื่อมระหว่างจังหวัดสุราษฎร์กับจังหวัด屏边",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "859B0F86",
+   "answer": "สถานีราษฎร์พัฒนา",
+   "prediction": "สถานีมีนพัฒนาค",
+   "anls": 0.5625
+  },
+  {
+   "sample_id": "55C1504D",
+   "answer": "รถไฟทางไกล",
+   "prediction": "รถไฟฟ้า MRT สายสีเขียว-노란",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "85E7339D",
+   "answer": "ประชาธิปก (Prajadhipok)",
+   "prediction": " Prajadhipok",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "5DAA7226",
+   "answer": "พิธีเปิดการเดินรถ",
+   "prediction": "เส้นทางรถไฟฟ้าสายสีน้ำเงิน (MRT Blue Line) นี้เป็นข้อมูลการเดินหลังเสร็จสิ้นการก่อสร้าง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2A9EDEC8",
+   "answer": "สถานีวงเวียนใหญ่",
+   "prediction": "สถานีกบินทร์บุรี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2DA1CF2A",
+   "answer": "สถานีเพชรเกษม 48",
+   "prediction": "สถานี Wat Sing",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D4964A8C",
+   "answer": "สถานีสำโรง",
+   "prediction": "สถานีที่สิ้นสุดคือ สถานีรถไฟฟ้าท่าพระ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "82950561",
+   "answer": "สถานีช่องนนทรี",
+   "prediction": "Chong Nonsi",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AAB70DCA",
+   "answer": "สถานีศูนย์วัฒนธรรมแห่งประเทศไทย",
+   "prediction": "สถานีสุคัมภีร์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "67551085",
+   "answer": "สถานีมีนบุรี",
+   "prediction": "สถานีสุวิถี 9",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F65FCAB9",
+   "answer": "ถนนเสรีไทย",
+   "prediction": "ถนนเคหะรามคำแหง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E9108184",
+   "answer": "สถานีบางซื่อ",
+   "prediction": "สถานีชัลลงรัต เอ็กซ์press",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "35EB8244",
+   "answer": "RN06",
+   "prediction": "RN07",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "A36A4A16",
+   "answer": "รังสิต (Rangsit)",
+   "prediction": "สถานีลักซิ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0AFE5A33",
+   "answer": "สถานีศูนย์ราชการนนทบุรี",
+   "prediction": "สถานีรถไฟทัศน์สุนทร",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "15BCD380",
+   "answer": "สถานีบางซื่อ",
+   "prediction": "สถานี Bang Sue",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9DE57037",
+   "answer": "สถานีวัดพระราม ๙ และสถานีคลองบ้านม้า",
+   "prediction": "สถานีสุวิถีนิวอork, สถานีสุวิถีนิวอork 2, สถานีสุวิถีนิวอork 34",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6B070176",
+   "answer": "7 นาที",
+   "prediction": "7 นาที",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "E149A9BE",
+   "answer": "สถานีสนามหลวง",
+   "prediction": "สถานีท่าพระ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4F12AF7C",
+   "answer": "การตรวจสอบความเข้าใจเนื้อหาที่อ่าน (recite)",
+   "prediction": "การนิมนต์ให้ช่วยท再说一遍 (recite)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EC7BDC20",
+   "answer": "สถานีศูนย์วัฒนธรรมแห่งประเทศไทย และสถานีสุวินทวงศ์",
+   "prediction": "สถานีท่าพระ, สถานีรถไฟฟ้าสุcession",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "66D2C8E4",
+   "answer": "สถานีศรีราชา",
+   "prediction": "สถานี Laem Chabang",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9FEAA11A",
+   "answer": "สถานีบางซื่อ (Bang Sue Station)",
+   "prediction": "สถานี Bang Sue",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "0F87E80D",
+   "answer": "พญาไท",
+   "prediction": "สถานีที่สัญลักษณ์เป็นสีแดงคือสถานีท่าพระ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F037D339",
+   "answer": "สถานีศรีวรา",
+   "prediction": "สถานีท่าพระ",
+   "anls": 0.5454545454545454
+  },
+  {
+   "sample_id": "D3F735A4",
+   "answer": "สถานีมีนบุรี",
+   "prediction": "สถานีท่าพระ",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "D627CC10",
+   "answer": "ทุกประเภทที่ไม่ใช่ขวดพลาสติก กระป๋องอะลูมิเนียม และกระดาษ",
+   "prediction": "ขยะทั่วไปคือขยะที่ไม่ใช่ขยะรีไซเคิล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1D6CF923",
+   "answer": "ตารางบริมาตรไม้สนทะเล",
+   "prediction": "ตารางนี้คือ  tables of volume factors",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D83F9A81",
+   "answer": "การเจียร์แต่งรอยชำรุดฯ หลังการเชื่อมใช้เวลามาก",
+   "prediction": "เกิดความผิดพลาดในการทำงาน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "839DE0C1",
+   "answer": "ส่งกำลังสนับสนุนทางอากาศ และส่งเรือบรรทุกเครื่องบิน",
+   "prediction": "การจัดการและรักษาความปลอดภัยของเครื่องบิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "479916B0",
+   "answer": "ข้าวผัดต้มยำกุ้ง",
+   "prediction": "ซุปสุกี้",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "834885D7",
+   "answer": "191.99",
+   "prediction": "180.0",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C1E868D6",
+   "answer": "117 กม./ชม.",
+   "prediction": "0 กม./ชม.",
+   "anls": 0.7
+  },
+  {
+   "sample_id": "3F6EE52D",
+   "answer": "สถาบันวิทยาศาสตร์ทางทะเล มหาวิทยาลัยบูรพา (Institute of Marine Science, Burapha University)",
+   "prediction": "สถาบันวิทยาศาสตร์ทางทะเล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6F9B4E3E",
+   "answer": "สัดส่วนสิ่งมีชีวิตในตู้จัดแสดง (เทียบกับขนาดของตู้จัดแสดง)",
+   "prediction": "สัตว์น้ำที่อยู่ในทะเล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EC519C52",
+   "answer": "ขึ้น",
+   "prediction": "ทางขึ้นเท่านั้น",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "820CAF83",
+   "answer": "อัญมณีแห่งท้องทะเล",
+   "prediction": "海底探險",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "49739864",
+   "answer": "35",
+   "prediction": "35",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "C94583B2",
+   "answer": "2 ครั้ง",
+   "prediction": "3 ครั้ง",
+   "anls": 0.8333333333333334
+  },
+  {
+   "sample_id": "9A2E16DD",
+   "answer": "- ล้างมือก่อนรับประทานอาหารและหลังเข้าห้องส้วม\n- รับประทานอาหารปรุงสุกใหม่ สะอาด\n- ดื่มน้ำสะอาด",
+   "prediction": "ล้างมือให้สะอาดก่อนและหลังปัสสาวะ / 排便 / ดูแลความสะอาดของน้ำดื่ม / ไม่สัมผัสอาหารด้วยมือเปล่า / ใช้ผ้าเช็ดทิ้งให้",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DA17F3FB",
+   "answer": "500,000 บาท",
+   "prediction": "500,000",
+   "anls": 0.7
+  },
+  {
+   "sample_id": "51BFB358",
+   "answer": "5 เส้นทาง",
+   "prediction": "5 เส้นทาง",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "A591E6A4",
+   "answer": "938,047 คน",
+   "prediction": "938,047 คน",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "EC024336",
+   "answer": "169.7",
+   "prediction": "169.7",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "3167BBE5",
+   "answer": "การหมักหมมของขยะเศษอาหารทำให้เกิดก๊าซมีเทน ซึ่งกักเก็บความร้อนได้มากกว่าก๊าซคาร์บอนไดออกไซด์ (CO₂) ถึง 25-80 เท่า",
+   "prediction": "ทำให้เกิดก๊าซเรือนกระจก CO₂ เยี่ยง 25-80 เท่า",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "CC37525D",
+   "answer": "โครงการพัฒนาศักยภาพดอกไม้ไทย เพื่อยกระดับรายได้เกษตรกรอย่างยั่งยืน",
+   "prediction": "ร่วมกันรักษ์โลก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C58B2C87",
+   "answer": "3 ปี",
+   "prediction": "3 ปี",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "6B6021CD",
+   "answer": "2562",
+   "prediction": "2563",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "E4E27D38",
+   "answer": "4",
+   "prediction": "1",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "324A0C8A",
+   "answer": "6 แห่ง",
+   "prediction": "6",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3368D6A7",
+   "answer": "อุปสงค์",
+   "prediction": "การส่งออก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "016793CE",
+   "answer": "- ต้นโกโก้อาจสูญพันธุ์หรือมีน้อยลง\n- ราคาช็อกโกแลตสูงขึ้นจนหาซื้อไม่ได้",
+   "prediction": "ช็อกโกแลตละลาย, ช็อกโกแลตเป็นรอย, ช็อกโกแลตติดนิ้วมือ, ช็อกโกแลตติดเสื้อผ้า",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AA2D8134",
+   "answer": "การลดต้นทุนในโรงงานอุตสาหกรรมโดยใช้วาล์วให้มีประสิทธิภาพ",
+   "prediction": "การเลือกและติดตั้งวาล์ฟันที่เหมาะสม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "90CDBFDD",
+   "answer": "ตำแหน่งนักการทูต กระทรวงการต่างประเทศ",
+   "prediction": "ตำแหน่งครูผู้สอน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FA846DCC",
+   "answer": "เลือกฟอนต์อ่านง่ายใช้โทนสีให้เหมาะสม",
+   "prediction": "เลือกภาพถ่ายที่มีความหมายต่อเนื่องกับข้อมูล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "55D3CB8F",
+   "answer": "เที่ยวดอย, ล่องแก่ง, เข้าป่า และะมาทะเล",
+   "prediction": "แม่สาย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4939C2C2",
+   "answer": "868,546 คน",
+   "prediction": "543,453 คน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "596CA4FF",
+   "answer": "3",
+   "prediction": "3 เส้น",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "AE57CBE4",
+   "answer": "72,883",
+   "prediction": "72,883",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "FC2581EB",
+   "answer": "- บ้านแม่กำปอง จ.เชียงใหม่  \n- กิ่วแม่ปาน จ.เชียงใหม่  \n- ดอยฟ้างาม จ.ลำปาง  \n- ภูห้วยอีสัน จ.หนองคาย  \n- เนินมะปราง จ.พิษณุโลก  \n- ผาแต้ม จ.อุบลราชธานี  \n- สังขละบุรี จ.กาญจนบุรี  \n- อุทยานแห่งชาติเขาใหญ่ จ.นครราชสีมา",
+   "prediction": "1. ดอยอินท upa\n2. ดอยอินท upa\n3. ดอยอินท upa\n4. ดอยอินท upa\n5. ดอยอินท upa\n6. ดอยอินท up",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5BE7A182",
+   "answer": "34.0%",
+   "prediction": "34.0",
+   "anls": 0.8
+  },
+  {
+   "sample_id": "5122D257",
+   "answer": "80,000",
+   "prediction": "950,000",
+   "anls": 0.7142857142857143
+  },
+  {
+   "sample_id": "49EF7459",
+   "answer": "มลพิษทางน้ำและดิน, อันตรายต่อสัตว์และสิ่งแวดล้อม, เป็นแหล่งเชื้อโรคอันตรายต่อสุขภาพ",
+   "prediction": "- ทำให้สิ่งแวดล้อมเสียหาย  \n- ทำให้สัตว์น้ำได้รับโทษ  \n- ทำให้เกิดโรค",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7BE02A0D",
+   "answer": "รัสเซีย",
+   "prediction": "จีน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "B8D11032",
+   "answer": "Streaming",
+   "prediction": "InnovestX",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D408CE96",
+   "answer": "โทร. 02-111-1111 กด 108",
+   "prediction": "สายด่วน 02-111-111",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F0675CCC",
+   "answer": "สร้างผลตอบแทนทางการเงินควบคู่ไปกับการสร้างประโยชน์ให้สังคม",
+   "prediction": "การลงทุนเพื่อสร้างความเปลี่ยนแปลงให้เกิดขึ้นในสังคม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1B568A78",
+   "answer": "- ใช้ Keyword ที่เกี่ยวข้อง\n- สร้าง Negative Keywords กรองคำค้นหาที่ไม่เกี่ยวข้อง\n- ออกแบบ Ad Copy ที่น่าสนใจและตรงประเด็น\n- ทดสอบและปรับปรุง Ad Copy อย่างสม่ำเสมอ",
+   "prediction": "เลือกKeywordที่เหมาะสม  \nลดNegative Keywordsที่ไม่เกี่ยว  \nปรับปรุงAd Copyให้ดึงดูด  \nเพิ่มCTRของAd Copy",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "584CEF17",
+   "answer": "สาขาแคราย, สาขารัชดา และสาขารัชโยธิน",
+   "prediction": "1. สาขาวิชาสสสส  Level 3\n2. สาขาวิชาสสสส  Level 4\n3. สาขาวิชาสสสส  Level 5",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F80A1E0A",
+   "answer": "จีน",
+   "prediction": "จีน",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "BED71F02",
+   "answer": "40.50%",
+   "prediction": "40.5%",
+   "anls": 0.8333333333333334
+  },
+  {
+   "sample_id": "624C2481",
+   "answer": "Unlock AI with Azure: No Code & Low Code (พร้อมสอบ AI-900)",
+   "prediction": "Microsoft Azure AI Fundamentals (AI-900)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E9CA16FE",
+   "answer": "1. ฝึกฟังภาษาญี่ปุ่นทุกวัน\n2. พูดภาษาญี่ปุ่นให้เป็นธรรมชาติ \n3. อ่าน-เขียนภาษาญี่ปุ่นให้บ่อยๆ \n4. จำคำศัพท์-ไวยากรณ์ที่เจอบ่อย\n5. ชึมซับวัฒนธรรม และวิธีคิดแบบคนญี่ปุ่น",
+   "prediction": "1. ฟังเพลงญี่ปุ่น  \n2. ดูซีรีส์ญี่ปุ่น  \n3. ใช้แอปการศึกษา  \n4. เขียนบล็อกหรือ SNS  \n5. ใช้บริ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DCEFF335",
+   "answer": "วันที่ 20 ก.พ. - 30 มิ.ย. 2568",
+   "prediction": "2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "771ADEB1",
+   "answer": "PostgreSQL",
+   "prediction": "PostgreSQL",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "13115257",
+   "answer": "เปิดระดมทุนแบบกลุ่มผ่านแพลตฟอร์มออนไลน์",
+   "prediction": "ผู้มีความสนใจเข้ามาletteร่วมลงทุน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "99A11D33",
+   "answer": "- ตอบโจทย์คนใช้มือถือ  \n- เพิ่มคอนเทนต์ให้หลากหลาย  \n- ติดตามผลให้มากขึ้น  \n- AI ช่วยได้  \n- กลุ่มเป้าหมายใหม่ๆ",
+   "prediction": "1. สร้างสังคมออนไลน์ที่เชื่อมโยง  \n2. ใช้ข้อมูลดิจิทัลเป็นจุดแข็ง  \n3. สร้างความเชื่อมโยงที่เป็นมิตรกับสัง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2A622400",
+   "answer": "KABNK",
+   "prediction": "SCB",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "37A4D77C",
+   "answer": "รัฐบาลออกพันธบัตรการศึกษา",
+   "prediction": "รับเงินจากผู้ลงทุน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "65B6862A",
+   "answer": "ประมาณ 3.9 แสนล้านบาท",
+   "prediction": "36,017 ล้านบาท",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D410EEBD",
+   "answer": "การดีลกันเป็นครั้งคราวตามสถานการณ์",
+   "prediction": "การสื่อสารที่เป็นไปได้ทั้งหมดระหว่างบุคคล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6F924139",
+   "answer": "เกษตรกร, ไรเดอร์ และแม่ค้า",
+   "prediction": "ช่าง carpentry, ช่าง plumbing, ช่าง electrical, ช่าง HVAC",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F46E27F9",
+   "answer": "SMILE MIGRAINE",
+   "prediction": "สุขภาพจิต",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AC3F2D3A",
+   "answer": "3.50 หมื่นล้านเหรียญสหรัฐฯ",
+   "prediction": "35,065 ล้านบาท",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3BBF2C31",
+   "answer": "฿16,500.00",
+   "prediction": "16,500.00",
+   "anls": 0.9
+  },
+  {
+   "sample_id": "B1A79806",
+   "answer": "ตราสารหนี้รัฐบาลและเอกชนในตลาดเกิดใหม่ (EM) และ Inflation-linked Bonds (TIPS) ในสหรัฐฯ",
+   "prediction": "Inflation-linked Bonds (TIPS), EM",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "53824755",
+   "answer": "EAF",
+   "prediction": "EAF",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "8E1B247F",
+   "answer": "10 คำ",
+   "prediction": "10 คำ",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "030E6290",
+   "answer": "สื่อสารให้เขาเข้าใจเรา (Create Understanding)",
+   "prediction": "สร้างความเข้าใจ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1B658D88",
+   "answer": "ค่าเช่าโรงไฟฟ้าที่เราต้องจ่ายให้โรงไฟฟ้าเอกชน แม้ไม่ได้ใช้ไฟฟ้าเลยก็ตาม",
+   "prediction": "ค่าความพร้อมจ่ายคือ ค่าที่ผู้บริหารจัดการต้องจ่ายให้กับผู้จัดการหนี้เพื่อป้องกันความล้มละลาย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C1E025CA",
+   "answer": "1. รวบรวมเศษเหล็กจากถังก๊าซหุงต้ม\n2. รีไซเคิลเป็นเม็ดเหล็ก (Steel Shot) ด้วยเตาหลอมไฟฟ้า\n3. ใช้ขัดสีและซ่อมแซมถังก๊าซหุงต้มที่เสียหาย",
+   "prediction": "1. นำถังก๊าซหุงต้มมาที่ศูนย์รีไซเคิล\n2. ถังจะถูกทำลายเป็นลูกสูบเหล็ก\n3. ลูกสูบเหล็กจะถูกส",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E61FCABE",
+   "answer": "ยางพารา และปาล์มน้ำมัน",
+   "prediction": "ข้าวหมกไก่, ข้าวผัด, ข้าวต้ม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AF176E4E",
+   "answer": "3,200 บาท",
+   "prediction": "3,200 บาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "4B492233",
+   "answer": "4",
+   "prediction": "4",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "F3E24F24",
+   "answer": "ดูดจับน้ำมัน สิ่งสกปรก (Lipophilic)",
+   "prediction": "ดูดซึมน้ำ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "06BD2365",
+   "answer": "ตราสารหนี้ (Fixed Income) กลับมามีความน่าสนใจ",
+   "prediction": "การจัดการเงินทุนให้ได้ผลตอบแทนที่สูงขึ้น",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "293F9967",
+   "answer": "5",
+   "prediction": "5",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "A724F253",
+   "answer": "- ข้อมูลกระจัดกระจาย เชื่อม SCADA, MES, ERP, IoT ไม่ได้\n- เครื่องจักรต่างแบรนด์ ระบบไม่รองรับ ต้องเสียเวลาทำใหม่\n- Automation ติดขัด Productivity ลด ต้นทุนพุ่ง",
+   "prediction": "ข้อมูลไม่สอดคล้องกัน, ไม่สามารถเชื่อมต่อ SCADA, MES, ERP, IoT ได้, Automation ไม่เพียง Productivity และการจัดการที่ดี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "86F7CB9A",
+   "answer": "หมวกที่เราใส่ เป็นตัวกำหนดบทบาทหน้าที่",
+   "prediction": "หน้าที่และบทบาทในการทำงาน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "7661EC28",
+   "answer": "28,606 ล้านบาท",
+   "prediction": "28,606 ล้านบาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "4585C8D3",
+   "answer": "- อุตสาหกรรมการผลิตและชิ้นส่วน (Industrials)\n- กลุ่ม MedTech หรือ Biotech\n- การเงินในระดับ Regional Banks\n- กลุ่ม Software รายย่อย",
+   "prediction": "อุตสาหกรรมอุตสาหกรรม (Industrials), ธนาคารภูมิภาค (Regional Banks), เทคโนล็อกจี (MedTech และ Biotech), และ 소프ต웨어 (Software)",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E83823D9",
+   "answer": "เศรษฐกิจสหรัฐฯ ยังแข็งแรงพอที่จะไม่เข้าสู่ภาวะถดถอยหนัก ๆ",
+   "prediction": "ไม่เป็นอุปสรรคต่อการเติบโตของเศรษฐกิจ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "63C01409",
+   "answer": "- ช่วยกันคิด ช่วยกันบริหารเงิน\n- รับรู้ปัญหาและสถานะการเงินร่วมกัน",
+   "prediction": "ช่วยลดความขัดแย้งเกี่ยวกับการใช้เงิน  \nช่วยให้คู่รักมีเป้าหมายการออมเงิน一緒กัน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "76948569",
+   "answer": "kecminjoo@gmail.com",
+   "prediction": "kecm injoo@gmail.com",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "D7895CCB",
+   "answer": "ลดกฎระเบียบ",
+   "prediction": "\"มีแนวโน้มที่จะเพิ่มขึ้น\"",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EFF1420B",
+   "answer": "แจ้งบริษัทประกันภัย",
+   "prediction": "4. ขึ้นท訴",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "69DEE269",
+   "answer": "การตลาด",
+   "prediction": "1. ช่วยเพิ่มประสิทธิภาพการติดตามและวิเคราะห์ข้อมูล\n2. ช่วยวางแผนกลยุทธ์การตลาดอย่างมีประสิทธิภาพ\n3. ช่วยปรับปรุงกลยุ",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "614E980A",
+   "answer": "2,700 ลิตร",
+   "prediction": "2,700 ลิตร",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "6A1E35D5",
+   "answer": "ช่วงต้นน้ำ",
+   "prediction": "ช่วง Application Layer",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1FA99CCC",
+   "answer": "วางแผนเกษียณอายุ",
+   "prediction": "เก็บออมเงิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3F5A74FB",
+   "answer": "วันศุกร์ที่ 28 กุมภาพันธ์ 2568",
+   "prediction": "28 พฤศจิกายน 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4D653493",
+   "answer": "1. ระเบียบการส่งเอกสาร (จำเป็นต้องอ่าน)\n2. 2025 GKS-G Application Guidelines (ENG, KR)\n3. 2025 GKS-G Application Forms\n4. 2025 GKS-G University Information\n5. 2025 GKS-G Promotion Poster\n6. 2025 GKS-G คำถามที่พบบ่อย (FAQs)",
+   "prediction": "1. ข้อมูลทั่วไปเกี่ยวกับการส่ง application (สำหรับผู้สมัคร)\n2. 2025 GKS-G Application Guidelines (ENG, KR)\n3. 2025 GKS-G Application Forms\n4. 2",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "707A6071",
+   "answer": "กายภาพบำบัดที่บ้าน",
+   "prediction": "บริการที่นำเสนอคือ บริการที่ปรึกษาด้านการเงิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2718A651",
+   "answer": "นักสืบชู้สาว",
+   "prediction": "Graphic Designer",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "346C5D27",
+   "answer": "1. ศึกษาตลาด ตามเทรนด์ต่างๆ มองหาและเข้าใจความต้องการของลูกค้า\n2. สินค้ามีคุณภาพ เลือกสินค้าที่มีคุณภาพและตอบโจทย์ความต้องการของลูกค้าแต่ละกลุ่ม\n3. เลือกทำเลดี ทำเลที่มีคนพลุกพล่าน เช่น สถานีรถไฟ, โรงเรียนหรือโรงแรม จะช่วยให้ตู้ของคุณสร้างรายได้สูงขึ้น\n4. ตู้ใช้งานง่าย จ่ายสะดวก การเลือกตู้ที่ใช้งานง่าย มีระบบชำระเงินหลากหลาย เช่น เงินสด, QR Code หรือบัตรเครดิต เพื่อความสะดวกและรวดเร็วสำหรับลูกค้า\n5. ผู้ให้บริการที่ครบครัน เลือกผู้ให้บริการตู้ที่มีมั่นใจได้ ทั้งคุณภาพสินค้า ฟังก์ชันการใช้งานและบริการหลังการขาย",
+   "prediction": "1. **ระบบ payment**  \n   ระบบการชำระเงินที่ง่ายและรวดเร็ว\n\n2. **ตู้น้ำดื่ม**  \n   ตู้น้ำดื่มที่มีความจุ large capacity\n\n3. **ตู้ placement**  \n  ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F7706772",
+   "answer": "17 มีนาคมนี้ เป็นต้นไป",
+   "prediction": "6:30 - 16:30 น.",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "36008C5B",
+   "answer": "DeepSeek",
+   "prediction": "DeepSeek และ Voilà",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "DB55A449",
+   "answer": "346 ล้านบาท",
+   "prediction": "346 ล้านบาท",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "30EA48BF",
+   "answer": "รายได้ไม่คงที่, นอนไม่หลับ, ไม่กล้าใช้เงิน, ไม่มีวันหยุด, กับดักเมื่อเราเป็นนายคน, ภาระหน้าที่, ความเครียด และเรื่องของเวลา",
+   "prediction": "- รู้จักทุกอย่างที่เกิดขึ้นในร้าน\n- รู้จักลูกค้าทุกคน\n- รู้จักการเงินทุก笔\n- รู้จักการสั่งของ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5735B621",
+   "answer": "BEYOND SHAKERATO",
+   "prediction": "BEYOND ESPRESSO",
+   "anls": 0.5333333333333333
+  },
+  {
+   "sample_id": "07B39B61",
+   "answer": "- อายุ 18 - 35 ปี\n- วุฒิ ม.3 - ปวส.\n- สามารถทำงานเป็นกะได้\n- สุขภาพร่างกายแข็งแรง\n- มียานพาหนะ จะพิจารณาเป็นพิเศษ",
+   "prediction": "- อายุ 18 - 35 ปี\n- จบ middle school -  college\n- ไม่เป็นโรคทางจิตเวช\n- ไม่เป็นผู้พิการ\n- ไม่เป็น兵役\n- ไม่เป็น",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "71206D44",
+   "answer": "โรงแรมเดอะ เบอร์เคลีย์ ประตูน้ำ",
+   "prediction": "โรงแรมสุขสันต์พีชรีว์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "38A1945F",
+   "answer": "60/40 หรือ 50/50",
+   "prediction": "60/40 หรือ 50/50",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "A0AC918C",
+   "answer": "Cash on Delivery",
+   "prediction": "Cash on Delivery",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "A566F9EB",
+   "answer": "25",
+   "prediction": "25",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "73BB2B68",
+   "answer": "9 ข้อ",
+   "prediction": "9 ข้อ",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "1D0D8312",
+   "answer": "ระดับปริญญาโท-เอก",
+   "prediction": "ปริญญาบัณฑิต",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3F57A8C5",
+   "answer": "Alpha Skills Summit 2025 และ The Funtastic Universe",
+   "prediction": "Alpha Skills Summit 2025, The Fantastic Universe",
+   "anls": 0.9090909090909091
+  },
+  {
+   "sample_id": "6D6720EC",
+   "answer": "Marukyu Koyamaen (Wako)",
+   "prediction": "Horii Shichimeien",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A8A630B7",
+   "answer": "1,500",
+   "prediction": "18,000",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "8C32BD19",
+   "answer": "หลอนตามสั่ง",
+   "prediction": "The Ghost Radio",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "1DFED51F",
+   "answer": "บัญชีค่าใช้จ่ายประจำ, บัญชีค่าใช้จ่ายทั่วไป, บัญชีเงินเก็บ",
+   "prediction": "บัญชีออมเงิน, บัญชีออมเงินอัตโนมัติ, บัญชีเงินทุน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "80E27165",
+   "answer": "Claude",
+   "prediction": "Claude",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "2D381A2F",
+   "answer": "วันที่ 21 หรือ 22 ธันวาคม",
+   "prediction": "วันเสาร์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2D200F9A",
+   "answer": "5 รายการ",
+   "prediction": "5 รายการ",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "0AB39B63",
+   "answer": "เวียดนาม",
+   "prediction": "ไทย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "E49242B3",
+   "answer": "เงินเกษียณที่ควรมี = จำนวนเงินต่อปีที่ต้องการใช้ x 25",
+   "prediction": "เงินออมต่อ월 = เงินออมต่อปี x 25",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "CE3EF4EA",
+   "answer": "อัปเดตโซเชียลมีเดีย 2025 โพสต์เวลาไหนถึงจะปัง",
+   "prediction": "กิจกรรม Spring Festival 2025",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "9054C876",
+   "answer": "3%",
+   "prediction": "3%",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "BF4E9AC3",
+   "answer": "รหัสอำเภอหรือเทศบาลในจังหวัดนั้น",
+   "prediction": "บัตรประจำตัวประชาชน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "766A94A2",
+   "answer": "92,083",
+   "prediction": "92,083",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "1FE9ED78",
+   "answer": "Margherita (มาร์เกอริต้า)",
+   "prediction": "Margherita",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F423D1F5",
+   "answer": "แพทองธาร",
+   "prediction": "陈慧敏",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "16209A44",
+   "answer": "โปรตีน",
+   "prediction": "โรคซึมเศร้า",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "72A4F93B",
+   "answer": "ประเทศนิวซีแลนด์",
+   "prediction": "新西蘭",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BC064F5D",
+   "answer": "Gift set",
+   "prediction": "Gift set  skincare เกมินี",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "9C318DE0",
+   "answer": "น้ำเล็ก",
+   "prediction": "ธาตุน้ำ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EA32CCFB",
+   "answer": "+256%",
+   "prediction": "256%",
+   "anls": 0.8
+  },
+  {
+   "sample_id": "A0B3C51A",
+   "answer": "1 แก้ว",
+   "prediction": "1 แก้ว",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "321F1742",
+   "answer": "วิตามินซีบริสุทธิ์ และอนุพันธ์วิตามินซี",
+   "prediction": "วิตามินซี dạngเม็ดและวิตามินซี dạngน้ำ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "51378725",
+   "answer": "49",
+   "prediction": "159",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "CA1F9BF2",
+   "answer": "กลุ่มประเทศตลาดเกิดใหม่ขนาดใหญ่",
+   "prediction": "กลุ่มประเทศห้า nước ได้แก่ บราซิล รัสเซีย จีน indiā และ 南非",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "54BE031A",
+   "answer": "- A-Level คณิต 1\n- A-Level คณิต 2\n- A-Level ภาษาไทย\n- A-Level สังคม",
+   "prediction": "A-Level คณิต 1, A-Level คณิต 2, A-Level ฟิสิกส์, A-Level 化学",
+   "anls": 0.7037037037037037
+  },
+  {
+   "sample_id": "15A60B2A",
+   "answer": "1,253,628",
+   "prediction": "491,569 ราย",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "D22878C7",
+   "answer": "16 เม.ย. 68",
+   "prediction": "6 - 12 พฤศจิกายน 68",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "CE5DD5E1",
+   "answer": "ช่วงเช้า (05.30 - 10.00)",
+   "prediction": "ช่วงเช้า 05.30 - 10.00",
+   "anls": 0.9047619047619048
+  },
+  {
+   "sample_id": "E0E4358C",
+   "answer": "สิว ผิว ผม และรักแร้",
+   "prediction": "ครีม ยาจุด ยาทา ยาสีผิว",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BECAF329",
+   "answer": "จำนวน 2,179 คน",
+   "prediction": "1,000 คน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "51F543AE",
+   "answer": "1. ไม่ส่งให้ใคร และคุมขังพวกเขาต่อไปเรื่อยๆ\n2. ส่งไปให้ประเทศที่สาม (หากมีประเทศใดที่จะแน่วแน่ช่วยเหลือยอมรับอย่างจริงจัง)\n3. ส่งกลับไปประเทศต้นทาง คือ จีน",
+   "prediction": "1. เข้าร่วมกับการกบฏต่อต้านรัฐบาลจีน\n2. ยึดติดกับรัฐบาลจีน\n3. ยึดติดกับรัฐบาลจีนและต่อ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6A0E24D0",
+   "answer": "ท่านอนเหลว",
+   "prediction": "ท่าที่ 7",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "8E3406A7",
+   "answer": "การเจ็บป่วยเล็กน้อย (Simple diseases)",
+   "prediction": "โรคเล็กๆ (Simple diseases)",
+   "anls": 0.6
+  },
+  {
+   "sample_id": "B5F09F09",
+   "answer": "เทวาลัยพระพิฆเนศ",
+   "prediction": "วัดสุนทร",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FB53B1B3",
+   "answer": "36.41%",
+   "prediction": "34.58%",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "8C7EC3E7",
+   "answer": "โรงเรียนเบ็ญจะมะมหาราช",
+   "prediction": "โรงเรียนวัดน้ำดี",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "71C7EAFF",
+   "answer": "25 คน",
+   "prediction": "25 คน",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5FD465F7",
+   "answer": "บริษัท อินเตอร์เนชั่นแนล รีเสริช คอร์ปอเรชั่น จำกัด (มหาชน)",
+   "prediction": "บริษัท Cube Data Warehouse จำกัด",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "C2DDF823",
+   "answer": "นครนายก, นครศรีธรรมราช, นครสวรรค์, บุรีรัมย์, พระนครศรีอยุธยา, เลย, ศรีสะเกษ, สตูล, อ่างทอง และอุทัยธานี",
+   "prediction": "1. จังหวัดนราธิวาส\n2. จังหวัดปัตตanātha\n3. จังหวัดสุราษฎร์\n4. จังหวัด屏邊\n5. จังหวัดส�ส",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "15493EF0",
+   "answer": "ผักกาดขาว, ตำลึง, ผักบุ้ง, ต้นหอม, เห็ดฟาง และข้าวโพดอ่อน",
+   "prediction": "ผักชี, ผักชั้น, ผักชั้น, ผักชั้น, ผักชั้น, ผักชั้น, ผักชั้น, ผักชั้น, ผัก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "78B34022",
+   "answer": "โด่ง อรรถชัย อนันตเมฆ",
+   "prediction": "กู",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "F7B81769",
+   "answer": "บัตรประจำตัวผู้สอบ (วิชาละ 1 ใบ), บัตรประชาชน / Passport (ตัวจริงเท่านั้น), ดินสอ 2B (3 แท่ง), ยางลบ (1 ก้อน แกะเปลือกหุ้ม), นาฬิกาข้อมือชนิดเข็ม และลูกคิด (เฉพาะผู้พิการทางสายตา)",
+   "prediction": "- หนังสือ / 证件\n- บัตรประจำตัว / Passport (ถ้ามี)\n- ชุดสี 2B (3 ชิ้น)\n- น้ำดื่ม (1 ขวด ไม่เกิน 1 ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "4391D134",
+   "answer": "ลิซ่า ลลิษา",
+   "prediction": "LISA",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EA0DF6A8",
+   "answer": "นายสมชาย แสวงการ อดีตสมาชิกวุฒิสภา เมื่อวันที่ 1 มีนาคม 2568",
+   "prediction": "นายกรัฐมนตรี 1 มกราคม 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "A139479F",
+   "answer": "แพทองธาร ชินวัตร",
+   "prediction": "苏瓦希",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "2311202B",
+   "answer": "1333 หรือ 02-645-5555 กด *3",
+   "prediction": "02-645-5555",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6474E9BB",
+   "answer": "เผ่าภูมิ โรจนสกุล",
+   "prediction": "นายทักษิณ ชินavit",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3E968EDF",
+   "answer": "3 มีนาคม 2568",
+   "prediction": "3 มิถุนายน 2568",
+   "anls": 0.6153846153846154
+  },
+  {
+   "sample_id": "3A237DA5",
+   "answer": "นายเผ่าภูมิ โรจนสกุล",
+   "prediction": "นายสุชาติ จิวะจันทร์",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "FC6D4AE2",
+   "answer": "30 เมษายน 2568",
+   "prediction": "30 มิถุนายน 2568",
+   "anls": 0.6428571428571428
+  },
+  {
+   "sample_id": "9042F33E",
+   "answer": "มีน, มังกร และธนู",
+   "prediction": "涉及到的星座有：ราศีกancer, ราศี scorpio, ราศี sagittarius",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3DE6E225",
+   "answer": "1 มกราคม - 30 เมษายน 68",
+   "prediction": "1 มกราคม - 30 มิถุนายน 68",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "297246A1",
+   "answer": "จากเงื่อนไขตามภาพ Set 499 สามารถคละได้ชนิดงานละ 5 แบบ",
+   "prediction": "5 แบบ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "6DDB5E4B",
+   "answer": "นายภูมิธรรม เวชยชัย",
+   "prediction": "อดิศร นพดล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "DD31B730",
+   "answer": "10 เว็บ",
+   "prediction": "10 เว็บ",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "71B13043",
+   "answer": "เซ็นทรัล เชียงใหม่ และประตูช้างเผือก",
+   "prediction": "เชียงใหม่, เมืองเชียงใหม่, เมืองพนัสนิคม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "3E77A1A3",
+   "answer": "สีฟ้า",
+   "prediction": "สีฟ้า",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "B869EA9D",
+   "answer": "ผู้พูดคือจุลพันธ์ อมรวิวัฒน์ สังกัดพรรคเพื่อไทย",
+   "prediction": "ผู้พูดคือ 昆 วีรพันธุ์ สังกัดพรรคไทยบุก",
+   "anls": 0.5111111111111111
+  },
+  {
+   "sample_id": "03342A72",
+   "answer": "จากภาพนี้ การกระทำปล้นทรัพย์อธิบายไว้ว่า เป็นการกระทำที่ 3 คนขึ้นไปร่วมก่อเหตุ",
+   "prediction": "การปล้นทรัพย์มี 3 ขั้นตอน ได้แก่ 1. ปิดบ้าน 2. ลืมบ้าน 3.  sells ทรัพย์สิน",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AF86088F",
+   "answer": "ผู้ช่วยรัฐมนตรีประจำกระทรวงการต่างประเทศ",
+   "prediction": "เลขาธิการสหประชาชาติ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "15074472",
+   "answer": "ภายใน 11 พ.ค. 2568",
+   "prediction": "15 สิงหาคม 2568",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BE5E7FB9",
+   "answer": "Emporium, Emquartier และ Emsphere",
+   "prediction": "เซ็นทรัลพารา곤, เซ็นทรัล월์, เซ็นทรัลชิลด์, เซ็นทรัลエม巴萨ซี, ท่าอากาศยาน 21, อัซอก",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EB4BB511",
+   "answer": "การรับเข้าวัสดุ",
+   "prediction": "\"การจัดการงานคลังสินค้า\"",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EC4F47BC",
+   "answer": "33",
+   "prediction": "33",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "23EB229A",
+   "answer": "ถนนเชื่อมทวาย",
+   "prediction": "สร้างท่ามกลางรัฐบาล",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "BCC2BD6D",
+   "answer": "31.83%",
+   "prediction": "37.25%",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "E162403A",
+   "answer": "ค่าเฉลี่ยเงินเดือนตลอดอายุการทำงาน",
+   "prediction": "คิดจากอัตราค่าบริการเดิม",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "AD38BB55",
+   "answer": "4,800",
+   "prediction": "4,800",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "2A2C75FD",
+   "answer": "1 ที่นั่ง",
+   "prediction": "5 ที่นั่ง",
+   "anls": 0.875
+  },
+  {
+   "sample_id": "F111FE27",
+   "answer": "สถานีบางกรวย และสถานีสะพานพระราม 6",
+   "prediction": "สถานีที่ยังอยู่ในระหว่างการก่อสร้าง ได้แก่ สถานีรถไฟกรุงเทพ สถานีรถไฟกรุงเทพ สถานีรถไฟกรุงเทพ สถานีรถไฟกรุงเทพ สถานีรถไฟกรุงเทพ สถานีรถไฟกรุงเทพ ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "12B9CA2D",
+   "answer": "หัวหมาก",
+   "prediction": "สถานีรถไฟหัวลำโพง",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "EB4F428F",
+   "answer": "สถานีโทรคมนาคมแห่งชาติ",
+   "prediction": "สถานีราชปรารภ",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "290D2A7E",
+   "answer": "หนังสือทั่วไป (General Books)",
+   "prediction": "หนังสือทั่วไป (General Books)",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "D4190837",
+   "answer": "สถานีหมายเลข BL15",
+   "prediction": "สถานีหมายเลข 9",
+   "anls": 0.75
+  }
+ ]
+}

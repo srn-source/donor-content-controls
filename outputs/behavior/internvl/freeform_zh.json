@@ -1,0 +1,2409 @@
+{
+ "model": "OpenGVLab/InternVL3_5-8B-HF",
+ "condition": "freeform",
+ "language": "zh",
+ "n_samples": 400,
+ "mean_anls": 0.8450200501253132,
+ "per_sample": [
+  {
+   "sample_id": "56beb4343aeaaa14008c925b",
+   "answer": "308",
+   "prediction": "308分",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb4343aeaaa14008c925c",
+   "answer": "136 次",
+   "prediction": "136次",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb4343aeaaa14008c925d",
+   "answer": "118",
+   "prediction": "118",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb4343aeaaa14008c925e",
+   "answer": "四次",
+   "prediction": "四次",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb4343aeaaa14008c925f",
+   "answer": "卡万·肖特",
+   "prediction": "贾里德·艾伦",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56d6f3500d65d21400198290",
+   "answer": "24 次",
+   "prediction": "24次",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d6f3500d65d21400198291",
+   "answer": "卡万·肖特",
+   "prediction": "卢克·坎克利",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56d6f3500d65d21400198292",
+   "answer": "四次",
+   "prediction": "五",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56d6f3500d65d21400198293",
+   "answer": "四次",
+   "prediction": "四次",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d6f3500d65d21400198294",
+   "answer": "科特·科尔曼",
+   "prediction": "卡万·肖特",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56d9992fdc89441400fdb59c",
+   "answer": "24 次",
+   "prediction": "24",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "56d9992fdc89441400fdb59e",
+   "answer": "科尼·伊利",
+   "prediction": "科尼·伊利",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9992fdc89441400fdb59f",
+   "answer": "卢克·坎克利",
+   "prediction": "卡万·肖特",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56d9992fdc89441400fdb5a0",
+   "answer": "两次",
+   "prediction": "2",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56beb7953aeaaa14008c92ab",
+   "answer": "匹兹堡钢人队",
+   "prediction": "匹兹堡钢人队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb7953aeaaa14008c92ac",
+   "answer": "11",
+   "prediction": "11分",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb7953aeaaa14008c92ad",
+   "answer": "新英格兰爱国者队",
+   "prediction": "野马队",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56beb7953aeaaa14008c92ae",
+   "answer": "20–18",
+   "prediction": "20-18",
+   "anls": 0.8
+  },
+  {
+   "sample_id": "56beb7953aeaaa14008c92af",
+   "answer": "17 秒",
+   "prediction": "17 秒",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bf36b93aeaaa14008c9561",
+   "answer": "野马队",
+   "prediction": "野马队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bf36b93aeaaa14008c9562",
+   "answer": "23–16",
+   "prediction": "23-16",
+   "anls": 0.8
+  },
+  {
+   "sample_id": "56bf36b93aeaaa14008c9563",
+   "answer": "新英格兰爱国者队",
+   "prediction": "野马队",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56bf36b93aeaaa14008c9564",
+   "answer": "17",
+   "prediction": "17秒",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bf36b93aeaaa14008c9565",
+   "answer": "曼宁",
+   "prediction": "曼宁",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d7018a0d65d214001982c2",
+   "answer": "匹兹堡钢人队",
+   "prediction": "匹兹堡钢人队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d7018a0d65d214001982c3",
+   "answer": "11",
+   "prediction": "11分",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d7018a0d65d214001982c5",
+   "answer": "新英格兰爱国者队",
+   "prediction": "新英格兰爱国者队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d99f99dc89441400fdb628",
+   "answer": "匹兹堡钢人队",
+   "prediction": "匹兹堡钢人队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d99f99dc89441400fdb629",
+   "answer": "新英格兰爱国者队",
+   "prediction": "新英格兰爱国者队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d99f99dc89441400fdb62c",
+   "answer": "17",
+   "prediction": "17",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb86b3aeaaa14008c92bd",
+   "answer": "39",
+   "prediction": "39 岁",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb86b3aeaaa14008c92be",
+   "answer": "约翰·埃尔维",
+   "prediction": "约翰·埃尔维",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb86b3aeaaa14008c92bf",
+   "answer": "38",
+   "prediction": "38岁",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb86b3aeaaa14008c92c0",
+   "answer": "橄榄球运营执行副总裁兼总经理",
+   "prediction": "橄榄球运营执行副总裁兼总经理",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beb86b3aeaaa14008c92c1",
+   "answer": "野马队",
+   "prediction": "野马队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bf3fd53aeaaa14008c9591",
+   "answer": "野马队",
+   "prediction": "野马队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bf3fd53aeaaa14008c9592",
+   "answer": "约翰·埃尔维",
+   "prediction": "约翰·埃尔维",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bf3fd53aeaaa14008c9593",
+   "answer": "38",
+   "prediction": "38岁",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bf3fd53aeaaa14008c9594",
+   "answer": "培顿·曼宁",
+   "prediction": "培顿·曼宁",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bf3fd53aeaaa14008c9595",
+   "answer": "两支",
+   "prediction": "两支",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d704430d65d214001982de",
+   "answer": "两支",
+   "prediction": "两支",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d704430d65d214001982e0",
+   "answer": "培顿·曼宁",
+   "prediction": "培顿·曼宁",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d704430d65d214001982e1",
+   "answer": "约翰·埃尔维",
+   "prediction": "约翰·埃尔维",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d704430d65d214001982e2",
+   "answer": "第 33 届超级碗",
+   "prediction": "第 33 届",
+   "anls": 0.5714285714285714
+  },
+  {
+   "sample_id": "56d9a0eadc89441400fdb63e",
+   "answer": "培顿·曼宁",
+   "prediction": "培顿·曼宁",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9a0eadc89441400fdb63f",
+   "answer": "39",
+   "prediction": "39 岁",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9a0eadc89441400fdb640",
+   "answer": "约翰·埃尔维",
+   "prediction": "约翰·埃尔维",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bec6ac3aeaaa14008c93fd",
+   "answer": "六",
+   "prediction": "六次",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bec6ac3aeaaa14008c93fe",
+   "answer": "国歌",
+   "prediction": "国歌",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bec6ac3aeaaa14008c93ff",
+   "answer": "奥斯卡奖",
+   "prediction": "奥斯卡奖",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56bec6ac3aeaaa14008c9400",
+   "answer": "国歌",
+   "prediction": "美国手语（ASL）",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56bec6ac3aeaaa14008c9401",
+   "answer": "美国手语",
+   "prediction": "美国手语（ASL）",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d20650e7d4791d00902614",
+   "answer": "女神卡卡",
+   "prediction": "卡卡",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "56d20650e7d4791d00902615",
+   "answer": "玛丽·麦特琳",
+   "prediction": "玛丽·麦特琳",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d7253b0d65d214001983d4",
+   "answer": "女神卡卡",
+   "prediction": "卡卡",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "56d7253b0d65d214001983d5",
+   "answer": "玛丽·麦特琳",
+   "prediction": "玛丽·麦特琳",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9c455dc89441400fdb7c4",
+   "answer": "女神卡卡",
+   "prediction": "卡卡",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "56d9c455dc89441400fdb7c5",
+   "answer": "六",
+   "prediction": "六次",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9c455dc89441400fdb7c6",
+   "answer": "玛丽·麦特琳",
+   "prediction": "玛丽·麦特琳",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beca913aeaaa14008c946d",
+   "answer": "24",
+   "prediction": "24 码线",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beca913aeaaa14008c946e",
+   "answer": "牛顿",
+   "prediction": "卡罗莱纳",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56beca913aeaaa14008c946f",
+   "answer": "约什·诺曼",
+   "prediction": "约什·诺曼",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beca913aeaaa14008c9470",
+   "answer": "安德森",
+   "prediction": "安德森",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56beca913aeaaa14008c9471",
+   "answer": "本尼·福勒",
+   "prediction": "本尼·福勒",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d726b60d65d214001983ea",
+   "answer": "米勒",
+   "prediction": "米勒",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d726b60d65d214001983eb",
+   "answer": "沃德",
+   "prediction": "沃德",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d726b60d65d214001983ec",
+   "answer": "牛顿",
+   "prediction": "牛顿",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d726b60d65d214001983ed",
+   "answer": "约什·诺曼",
+   "prediction": "约什·诺曼",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d726b60d65d214001983ee",
+   "answer": "3 分 08 秒",
+   "prediction": "3 分 08 秒",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9cb47dc89441400fdb832",
+   "answer": "4 分 51 秒",
+   "prediction": "4 分 51 秒",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9cb47dc89441400fdb833",
+   "answer": "米勒",
+   "prediction": "沃德",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56d9cb47dc89441400fdb834",
+   "answer": "沃德",
+   "prediction": "沃德",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9cb47dc89441400fdb835",
+   "answer": "三次",
+   "prediction": "三次",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56d9cb47dc89441400fdb836",
+   "answer": "安德森",
+   "prediction": "安德森",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57339c16d058e614000b5ec5",
+   "answer": "Ogród Saski",
+   "prediction": "Ogród Saski",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57339c16d058e614000b5ec6",
+   "answer": "萨克森花园",
+   "prediction": "附近的萨克森花园",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57339c16d058e614000b5ec7",
+   "answer": "1870 年到 1939 年",
+   "prediction": "1870年到1939年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57339c16d058e614000b5ec8",
+   "answer": "摩摩斯 (Momus)",
+   "prediction": "摩摩斯",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "57339c16d058e614000b5ec9",
+   "answer": "沃伊切赫波古斯洛斯基剧院 (Wojciech Bogusławski Theatre)",
+   "prediction": "沃伊切赫·博赫斯洛斯基剧院",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5733a32bd058e614000b5f32",
+   "answer": "华沙波兰人队",
+   "prediction": "波兰人队",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "5733a32bd058e614000b5f33",
+   "answer": "1946 年",
+   "prediction": "1946 年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5733a32bd058e614000b5f34",
+   "answer": "两次",
+   "prediction": "4",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5733a32bd058e614000b5f35",
+   "answer": "Konwiktorska 大街",
+   "prediction": "Konwiktorska 大街",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5733a32bd058e614000b5f36",
+   "answer": "糟糕的财务状况",
+   "prediction": "由于糟糕的财务状况",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57338007d058e614000b5bda",
+   "answer": "多元文化",
+   "prediction": "多元文化的城市",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57338007d058e614000b5bdb",
+   "answer": "711,988",
+   "prediction": "711,988 名",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57338007d058e614000b5bdc",
+   "answer": "56.2%",
+   "prediction": "56.2%",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57338007d058e614000b5bdd",
+   "answer": "2.8%",
+   "prediction": "2.8%",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57338007d058e614000b5bde",
+   "answer": "1944 年",
+   "prediction": "1944年华沙起义后",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "573380e0d058e614000b5be9",
+   "answer": "市镇",
+   "prediction": "市镇 (gmina)",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "573380e0d058e614000b5bea",
+   "answer": "郡 (county) 或县 (powiat)",
+   "prediction": "郡 (county) 或县 (powiat)",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "573380e0d058e614000b5beb",
+   "answer": "克拉科夫",
+   "prediction": "克拉科夫",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5733834ed058e614000b5c26",
+   "answer": "1817 年",
+   "prediction": "1817年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5733834ed058e614000b5c27",
+   "answer": "第二次世界大战",
+   "prediction": "第二次世界大战",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5733834ed058e614000b5c28",
+   "answer": "1991 年 4 月",
+   "prediction": "1991年4月",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5733834ed058e614000b5c29",
+   "answer": "374",
+   "prediction": "374",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5733834ed058e614000b5c2a",
+   "answer": "波兰联合工人党",
+   "prediction": "波兰联合工人党(PZPR)",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dde1d966d3e219004dad8d",
+   "answer": "罗洛",
+   "prediction": "罗洛",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56de0daecffd8e1900b4b595",
+   "answer": "卓戈 (Drogo)",
+   "prediction": "欧特维尔领袖卓戈",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56de0daecffd8e1900b4b596",
+   "answer": "铁壁威廉 (William Iron Arm)",
+   "prediction": "铁壁威廉",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56de0f6a4396321400ee257f",
+   "answer": "塞尔柱人",
+   "prediction": "佩切涅格人、保加利亚人、塞尔柱人",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56de10b44396321400ee2593",
+   "answer": "Afranji",
+   "prediction": "Afranji",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56de10b44396321400ee2594",
+   "answer": "奥赛尔 (Oursel)",
+   "prediction": "奥赛尔",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56de10b44396321400ee2595",
+   "answer": "土耳其军队",
+   "prediction": "土耳其军队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56de49564396321400ee277a",
+   "answer": "非洲",
+   "prediction": "非洲",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfa0d84a1a83140091ebb7",
+   "answer": "1943 年",
+   "prediction": "1943年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfa0d84a1a83140091ebb8",
+   "answer": "SI 磁通量密度单位",
+   "prediction": "SI磁通量密度单位",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfa0d84a1a83140091ebb9",
+   "answer": "纽约酒店",
+   "prediction": "一系列纽约酒店里",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfa0d84a1a83140091ebba",
+   "answer": "疯狂科学家",
+   "prediction": "特斯拉以其成就和表现力而闻名，最终使他在流行文化中成为典型的“疯狂科学家”代表。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0bb9f7aa994140058e6cb",
+   "answer": "他的专利",
+   "prediction": "特斯拉的专利为他赚了相当多的钱，其中大部分被用于资助他自己的项目，取得了不同程度的成功。",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e0bb9f7aa994140058e6cc",
+   "answer": "1943 年",
+   "prediction": "1943年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0bb9f7aa994140058e6cd",
+   "answer": "SI 磁通量密度单位",
+   "prediction": "SI 磁通量密度单位",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0bb9f7aa994140058e6ce",
+   "answer": "20 世纪 90 年代",
+   "prediction": "20世纪90年代以来",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0bb9f7aa994140058e6cf",
+   "answer": "表现力",
+   "prediction": "表现力",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfb5777aa994140058e021",
+   "answer": "罗伯特·莱恩和本杰明·威尔",
+   "prediction": "罗伯特·莱恩和本杰明·威尔",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfb5777aa994140058e022",
+   "answer": "特斯拉电力照明与制造公司",
+   "prediction": "特斯拉电力照明与制造公司",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfb5777aa994140058e023",
+   "answer": "安装了 由特斯拉设计的",
+   "prediction": "安装了由特斯拉设计的电弧灯照明系统，并且设计了电动发电机换向器",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfb5777aa994140058e024",
+   "answer": "专利",
+   "prediction": "专利",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56dfb5777aa994140058e025",
+   "answer": "由特斯拉设计的 电弧灯照明系统",
+   "prediction": "电弧灯照明系统和电动发电机换向器",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e0d6cf231d4119001ac420",
+   "answer": "罗伯特·莱恩和本杰明·威尔",
+   "prediction": "特斯拉电力照明与制造公司",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e0d6cf231d4119001ac421",
+   "answer": "1886 年",
+   "prediction": "1886年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0d6cf231d4119001ac422",
+   "answer": "特斯拉电力照明与制造公司",
+   "prediction": "特斯拉电力照明与制造公司",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0d6cf231d4119001ac423",
+   "answer": "安装了 由特斯拉设计的 电弧灯照明系统",
+   "prediction": "安装了由特斯拉设计的电弧灯照明系统，并且设计了电动发电机换向器",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0d6cf231d4119001ac424",
+   "answer": "特斯拉",
+   "prediction": "特斯拉",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0fc3f7aa994140058e877",
+   "answer": "1900 年",
+   "prediction": "1900年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0fc3f7aa994140058e878",
+   "answer": "古列尔莫·马可尼",
+   "prediction": "古列尔莫·马可尼",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0fc3f7aa994140058e879",
+   "answer": "1901 年",
+   "prediction": "1901年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e0fc3f7aa994140058e87a",
+   "answer": "1943 年",
+   "prediction": "1903年",
+   "anls": 0.8
+  },
+  {
+   "sample_id": "56e0fc3f7aa994140058e87b",
+   "answer": "美国最高法院",
+   "prediction": "美国最高法院",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e10aa5cd28a01900c674b3",
+   "answer": "38 份",
+   "prediction": "38 份",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e10aa5cd28a01900c674b4",
+   "answer": "爱迪生",
+   "prediction": "爱迪生",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e10aa5cd28a01900c674b5",
+   "answer": "1937 年",
+   "prediction": "1937",
+   "anls": 0.8
+  },
+  {
+   "sample_id": "56e1254ae3433e1400422c66",
+   "answer": "《终结战争的机器》(A Machine to End War)",
+   "prediction": "终结战争的机器",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e1254ae3433e1400422c67",
+   "answer": "不确定",
+   "prediction": "仍然不确定",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1254ae3433e1400422c68",
+   "answer": "战争",
+   "prediction": "战争",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e16182e3433e1400422e28",
+   "answer": "计算复杂性理论",
+   "prediction": "计算复杂性理论",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e16182e3433e1400422e29",
+   "answer": "固有难度",
+   "prediction": "计算问题的固有难度",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e16182e3433e1400422e2a",
+   "answer": "计算问题",
+   "prediction": "计算问题",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e181d9e3433e1400422fa0",
+   "answer": "问题实例",
+   "prediction": "问题实例",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e181d9e3433e1400422fa1",
+   "answer": "二进制",
+   "prediction": "二进制字母表",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e181d9e3433e1400422fa2",
+   "answer": "位串",
+   "prediction": "位串",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e181d9e3433e1400422fa3",
+   "answer": "二进制记数法",
+   "prediction": "二进制记数法",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e181d9e3433e1400422fa4",
+   "answer": "邻接矩阵",
+   "prediction": "通过其邻接矩阵直接编码",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1a0dccd28a01900c67a2e",
+   "answer": "决策问题",
+   "prediction": "决策问题",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1a0dccd28a01900c67a2f",
+   "answer": "三元组",
+   "prediction": "函数问题",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e1b62ecd28a01900c67aa3",
+   "answer": "状态转换",
+   "prediction": "状态转换或步骤的总数",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1b62ecd28a01900c67aa4",
+   "answer": "难度",
+   "prediction": "问题的难度",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1b62ecd28a01900c67aa5",
+   "answer": "DTIME(f(n))",
+   "prediction": "DTIME(f(n))",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1b62ecd28a01900c67aa6",
+   "answer": "时间",
+   "prediction": "时间",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1ee4de3433e1400423210",
+   "answer": "都被怀疑是不相等的",
+   "prediction": "P ≠ NP",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e1ee4de3433e1400423211",
+   "answer": "P ⊆ NP ⊆ PP ⊆ PSPACE",
+   "prediction": "P ⊆ NP ⊆ PP ⊆ PSPACE",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1ee4de3433e1400423212",
+   "answer": "在 P 和 PSPACE 之间",
+   "prediction": "在 P 和 PSPACE 之间",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e1ee4de3433e1400423214",
+   "answer": "证明任何这些类不相等",
+   "prediction": "证明任何这些类不相等都将意味着复杂性理论的重大突破。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7586d37bdd419002c3eb3",
+   "answer": "最常见",
+   "prediction": "体罚是世界上很多地区最常见的课堂纪律之一。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7586d37bdd419002c3eb4",
+   "answer": "大部分西方国家",
+   "prediction": "大部分西方国家以及其他一些国家",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7586d37bdd419002c3eb5",
+   "answer": "美国",
+   "prediction": "美国",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7586d37bdd419002c3eb6",
+   "answer": "美国最高法院",
+   "prediction": "美国最高法院",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7586d37bdd419002c3eb7",
+   "answer": "生理疼痛",
+   "prediction": "造成生理疼痛",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7788200c9c71400d77180",
+   "answer": "工会",
+   "prediction": "ATL、NUT或NASUWT等工会",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7788200c9c71400d77181",
+   "answer": "下降",
+   "prediction": "下降",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7788200c9c71400d77182",
+   "answer": "在2005到2010年间",
+   "prediction": "2005到2010年间",
+   "anls": 0.9166666666666666
+  },
+  {
+   "sample_id": "56e7788200c9c71400d77183",
+   "answer": "工会",
+   "prediction": "工会",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7788200c9c71400d77184",
+   "answer": "担心",
+   "prediction": "威尔士教师的平均年龄下降，教师们比前几年更年轻。",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e7796637bdd419002c3ffd",
+   "answer": "每个州",
+   "prediction": "每个州",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7796637bdd419002c3ffe",
+   "answer": "十年",
+   "prediction": "十年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7796637bdd419002c3fff",
+   "answer": "学士学位",
+   "prediction": "学士学位",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7796637bdd419002c4000",
+   "answer": "特许学校",
+   "prediction": "特许学校",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e7796637bdd419002c4001",
+   "answer": "“不让一个孩子掉队(No Child Left Behind)”",
+   "prediction": "许多特许学校不要求他们的教师有资格证书，只要他们达到了“不让一个孩子掉队”的高标准。",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e77cee00c9c71400d771a8",
+   "answer": "古鲁(guru)",
+   "prediction": "古鲁",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e77cee00c9c71400d771a9",
+   "answer": "非常高",
+   "prediction": "高",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e77cee00c9c71400d771aa",
+   "answer": "他们的学生",
+   "prediction": "他们的学生的生活",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e77cee00c9c71400d771ab",
+   "answer": "西方",
+   "prediction": "在许多印度教传统中，尤其是在西方非常普遍的那些",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e77da237bdd419002c403b",
+   "answer": "喇嘛",
+   "prediction": "喇嘛",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e77da237bdd419002c403c",
+   "answer": "投胎",
+   "prediction": "投胎",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e77da237bdd419002c403d",
+   "answer": "活佛",
+   "prediction": "菩萨戒",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56e77da237bdd419002c403e",
+   "answer": "很多次",
+   "prediction": "很多次",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56e77da237bdd419002c403f",
+   "answer": "“佛瓦和悉达多(phowa and siddhi)”",
+   "prediction": "佛瓦和悉达多",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56f8094aa6d7ea1400e17391",
+   "answer": "1519",
+   "prediction": "1519年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8094aa6d7ea1400e17392",
+   "answer": "学生们",
+   "prediction": "学生们",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8094aa6d7ea1400e17393",
+   "answer": "早期",
+   "prediction": "早期",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8094aa6d7ea1400e17394",
+   "answer": "1520年",
+   "prediction": "1520年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8094aa6d7ea1400e17395",
+   "answer": "《论基督教的自由》",
+   "prediction": "《论基督教的自由》",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f84485aef2371900625f71",
+   "answer": "1521年夏天",
+   "prediction": "1521年夏天",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f84485aef2371900625f72",
+   "answer": "谴责",
+   "prediction": "一种礼物",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56f84485aef2371900625f73",
+   "answer": "礼物",
+   "prediction": "礼物",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f84485aef2371900625f74",
+   "answer": "私人忏悔和赦免",
+   "prediction": "私人忏悔和赦免",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f84485aef2371900625f75",
+   "answer": "违背他们的誓言",
+   "prediction": "他们可以无罪地违背他们的誓言，因为誓言是一种赢得救赎的非法的、徒劳的企图。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f86e91aef2371900626067",
+   "answer": "德语出版物",
+   "prediction": "对德语出版物的需求",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f86e91aef2371900626068",
+   "answer": "《圣经》",
+   "prediction": "《圣经》译本",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f86e91aef2371900626069",
+   "answer": "德国语言和文学的发展做出了重大贡献",
+   "prediction": "德国语言和文学",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "56f86e91aef237190062606a",
+   "answer": "卢卡斯·克拉纳奇",
+   "prediction": "卢卡斯·克拉纳奇",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f86e91aef237190062606b",
+   "answer": "威廉·廷代尔",
+   "prediction": "威廉·廷代尔",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8720eaef237190062608f",
+   "answer": "生活中的一些特殊事件",
+   "prediction": "他生活中的一些特殊事件和正在展开的宗教改革",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8720eaef2371900626090",
+   "answer": "路德宗教观",
+   "prediction": "他们是第一批因路德宗教观而被罗马天主教会处死的人。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8720eaef2371900626091",
+   "answer": "Ein neues Lied wir heben an",
+   "prediction": "“Ein neues Lied wir heben an”",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8720eaef2371900626092",
+   "answer": "约翰·C·梅信格",
+   "prediction": "约翰·C·梅信格",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8720eaef2371900626093",
+   "answer": "Flung to the Heedless Winds",
+   "prediction": "这首赞美诗在英语中由约翰·C·梅信格以“Flung to the Heedless Winds”作为标题和第一句的翻译而广为人知。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8ca289b226e1400dd1007",
+   "answer": "最后声明",
+   "prediction": "最后声明",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8ca289b226e1400dd1008",
+   "answer": "拉丁语",
+   "prediction": "拉丁语",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "56f8ca289b226e1400dd1009",
+   "answer": "“我们是乞丐”",
+   "prediction": "99%",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5705f7c875f01819005e77dc",
+   "answer": "第三",
+   "prediction": "第三",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5705f7c875f01819005e77dd",
+   "answer": "大片未开发的地区",
+   "prediction": "大片",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5705f7c875f01819005e77de",
+   "answer": "郊区",
+   "prediction": "对汽车和高速公路的使用而闻名",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5705f7c875f01819005e77df",
+   "answer": "高速公路",
+   "prediction": "高速公路",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5705f7c875f01819005e77e0",
+   "answer": "国际大都市",
+   "prediction": "洛杉矶、橙县、圣地亚哥和圣贝纳迪诺河",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5706074552bb8914006897d4",
+   "answer": "大都市区统计区",
+   "prediction": "联合统计区，八个大都市区统计区，一个国际大都市区，和多个大都市分区",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706074552bb8914006897d5",
+   "answer": "两个",
+   "prediction": "两个",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706074552bb8914006897d6",
+   "answer": "500万",
+   "prediction": "500万",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706074552bb8914006897d7",
+   "answer": "南部边界",
+   "prediction": "南部边界地区",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706074552bb8914006897d8",
+   "answer": "17,786,419",
+   "prediction": "17,786,419",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570610b275f01819005e792a",
+   "answer": "洛杉矶国际机场",
+   "prediction": "洛杉矶国际机场",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570610b275f01819005e792b",
+   "answer": "客流量",
+   "prediction": "客流量",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570610b275f01819005e792c",
+   "answer": "第三",
+   "prediction": "第三",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570610b275f01819005e792d",
+   "answer": "圣迭戈国际机场",
+   "prediction": "圣迭戈国际机场",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570610b275f01819005e792e",
+   "answer": "范内斯机场",
+   "prediction": "范内斯机场",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706143575f01819005e7950",
+   "answer": "NFL",
+   "prediction": "NFL",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706143575f01819005e7951",
+   "answer": "NBA",
+   "prediction": "NBA",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706143575f01819005e7952",
+   "answer": "MLB",
+   "prediction": "MLB",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706143575f01819005e7953",
+   "answer": "洛杉矶国王队",
+   "prediction": "洛杉矶国王队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706143575f01819005e7954",
+   "answer": "洛杉矶银河队",
+   "prediction": "洛杉矶银河队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706149552bb891400689880",
+   "answer": "芝华士",
+   "prediction": "美国芝华士队",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706149552bb891400689881",
+   "answer": "两支",
+   "prediction": "两支",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706149552bb891400689882",
+   "answer": "2014",
+   "prediction": "2014",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706149552bb891400689883",
+   "answer": "StubHub Center",
+   "prediction": "StubHub Center",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5706149552bb891400689884",
+   "answer": "2018",
+   "prediction": "2018年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570966e0200fba1400367f4f",
+   "answer": "DVB-兼容 MPEG-2",
+   "prediction": "DVB-兼容 MPEG-2",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570966e0200fba1400367f50",
+   "answer": "Dolby Digital",
+   "prediction": "Dolby Digital",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570966e0200fba1400367f51",
+   "answer": "MPEG-4",
+   "prediction": "MPEG-4",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570966e0200fba1400367f52",
+   "answer": "OpenTV",
+   "prediction": "OpenTV",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570966e0200fba1400367f53",
+   "answer": "DVB-S2",
+   "prediction": "DVB-S2",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570967c4ed30961900e840ba",
+   "answer": "1998",
+   "prediction": "1998年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570967c4ed30961900e840bb",
+   "answer": "Astra 2A",
+   "prediction": "位于28.5°E轨道位置的Astra 2A卫星",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570967c4ed30961900e840bc",
+   "answer": "Eutelsat的 Eurobird 1",
+   "prediction": "Astra 2A",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "570967c4ed30961900e840bd",
+   "answer": "数百",
+   "prediction": "数百个",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570967c4ed30961900e840be",
+   "answer": "28.5°E",
+   "prediction": "28.5°E",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57096b66200fba1400367fa7",
+   "answer": "2007年2月8日",
+   "prediction": "2007年2月8日",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57096b66200fba1400367fa8",
+   "answer": "3月",
+   "prediction": "2007年2月7日",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "57096b66200fba1400367fa9",
+   "answer": "数字地面",
+   "prediction": "数字地面平台",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57096b66200fba1400367faa",
+   "answer": "Virgin Media",
+   "prediction": "Virgin Media",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57096b66200fba1400367fab",
+   "answer": "英超联赛",
+   "prediction": "英超联赛",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097c8fed30961900e841f2",
+   "answer": "福利现金卡",
+   "prediction": "“福利现金卡”",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097c8fed30961900e841f3",
+   "answer": "必需品",
+   "prediction": "必需品",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097c8fed30961900e841f4",
+   "answer": "往往会造成损害",
+   "prediction": "“往往会造成损害”",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097c8fed30961900e841f5",
+   "answer": "Sky TV 账单",
+   "prediction": "申请人的“Sky TV账单",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097c8fed30961900e841f6",
+   "answer": "家里有一个男人",
+   "prediction": "家里有一个男人",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097d63ed30961900e841fc",
+   "answer": "3000",
+   "prediction": "3000万英镑",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097d63ed30961900e841fd",
+   "answer": "没有迹象",
+   "prediction": "目前还没有迹象表明新协议是否包括额外的视频点播和此前BSkyB提供的高清内容。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097d63ed30961900e841fe",
+   "answer": "Virgin Media",
+   "prediction": "Virgin Media",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097d63ed30961900e841ff",
+   "answer": "BSkyB",
+   "prediction": "BSkyB",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57097d63ed30961900e84200",
+   "answer": "基本频道",
+   "prediction": "基本频道传输",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d28bdb3d812140066d4a3",
+   "answer": "澳大利亚工党",
+   "prediction": "澳大利亚工党",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d28bdb3d812140066d4a4",
+   "answer": "自由党",
+   "prediction": "自由党",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d28bdb3d812140066d4a5",
+   "answer": "国家党",
+   "prediction": "澳大利亚国家党",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d28bdb3d812140066d4a6",
+   "answer": "绿党",
+   "prediction": "自由党",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "570d28bdb3d812140066d4a7",
+   "answer": "工党",
+   "prediction": "工党",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d2f5bfed7b91900d45ccf",
+   "answer": "1975",
+   "prediction": "1975年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d2f5bfed7b91900d45cd0",
+   "answer": "1855年殖民宪法",
+   "prediction": "1855年殖民宪法",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d2f5bfed7b91900d45cd1",
+   "answer": "维多利亚州议会",
+   "prediction": "维多利亚州议会",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d2f5bfed7b91900d45cd2",
+   "answer": "“根深蒂固”的条款",
+   "prediction": "某些“根深蒂固”的条款",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d2f5bfed7b91900d45cd3",
+   "answer": "《1855年维多利亚州宪法法案》",
+   "prediction": "1855年殖民宪法",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "570d3468b3d812140066d543",
+   "answer": "汽车品牌",
+   "prediction": "汽车",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "570d3468b3d812140066d544",
+   "answer": "2017年",
+   "prediction": "2014年2月",
+   "anls": 0.5714285714285714
+  },
+  {
+   "sample_id": "570d3468b3d812140066d545",
+   "answer": "2013年5月",
+   "prediction": "2013年5月",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d3468b3d812140066d546",
+   "answer": "2016年10月",
+   "prediction": "2016年10月",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d3468b3d812140066d547",
+   "answer": "福特",
+   "prediction": "福特",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d47b8b3d812140066d62d",
+   "answer": "1600毫米（5英寸3英尺）宽轨",
+   "prediction": "1600毫米（5英尺3英寸）",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "570d47b8b3d812140066d62e",
+   "answer": "1435毫米（4英尺8英寸）的标准轨距",
+   "prediction": "1435毫米（4英尺8英寸）的标准轨距",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d47b8b3d812140066d62f",
+   "answer": "760毫米（2英尺6英寸）的窄轨上运行",
+   "prediction": "760毫米（2英尺6英寸）",
+   "anls": 0.6842105263157895
+  },
+  {
+   "sample_id": "570d47b8b3d812140066d630",
+   "answer": "山区",
+   "prediction": "山区",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d47b8b3d812140066d631",
+   "answer": "5",
+   "prediction": "5",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d4a6bfed7b91900d45e13",
+   "answer": "1788",
+   "prediction": "1788年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d4a6bfed7b91900d45e14",
+   "answer": "新南威尔士",
+   "prediction": "新南威尔士",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d4a6bfed7b91900d45e15",
+   "answer": "新荷兰",
+   "prediction": "新荷兰",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "570d4a6bfed7b91900d45e16",
+   "answer": "悉尼",
+   "prediction": "悉尼",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57107d73b654c5140001f91d",
+   "answer": "《枫丹白露法令》",
+   "prediction": "枫丹白露法令",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "57107d73b654c5140001f91e",
+   "answer": "1685年",
+   "prediction": "1685年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57107d73b654c5140001f91f",
+   "answer": "路易十四",
+   "prediction": "路易十四",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57107d73b654c5140001f920",
+   "answer": "50万",
+   "prediction": "约50万名",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5710eca0a58dae1900cd6b3a",
+   "answer": "弗吉尼亚",
+   "prediction": "下诺福克郡",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5710eca0a58dae1900cd6b3b",
+   "answer": "下诺福克郡",
+   "prediction": "詹姆斯河瀑布上方20英里处",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5710eca0a58dae1900cd6b3c",
+   "answer": "马纳金镇",
+   "prediction": "马纳金镇",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5710eca0a58dae1900cd6b3d",
+   "answer": "390",
+   "prediction": "最初的390名移居者中有许多人已经去世。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5710eca0a58dae1900cd6b3e",
+   "answer": "1705年5月12日",
+   "prediction": "1705年5月12日",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111380a58dae1900cd6bd6",
+   "answer": "雅克·勒费弗",
+   "prediction": "雅克·勒费弗",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111380a58dae1900cd6bd7",
+   "answer": "巴黎大学",
+   "prediction": "巴黎大学",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111380a58dae1900cd6bd8",
+   "answer": "1530年",
+   "prediction": "1530年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111380a58dae1900cd6bd9",
+   "answer": "威廉·法瑞尔",
+   "prediction": "威廉·法瑞尔",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111380a58dae1900cd6bda",
+   "answer": "让·加尔文",
+   "prediction": "加尔文",
+   "anls": 0.6
+  },
+  {
+   "sample_id": "57111713a58dae1900cd6c00",
+   "answer": "新教教派有附属关系",
+   "prediction": "胡格诺派适应快速并在直接所属的法国社区之外结婚，导致同化。",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "57111713a58dae1900cd6c01",
+   "answer": "在直接所属的法国社区",
+   "prediction": "胡格诺派适应快速并在直接所属的法国社区之外结婚，导致同化。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111713a58dae1900cd6c02",
+   "answer": "E.I.杜邦",
+   "prediction": "E.I.杜邦",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111713a58dae1900cd6c03",
+   "answer": "直至十九世纪",
+   "prediction": "直到十九世纪",
+   "anls": 0.8333333333333334
+  },
+  {
+   "sample_id": "57111713a58dae1900cd6c04",
+   "answer": "伊雷內火药厂",
+   "prediction": "伊雷内火药厂",
+   "anls": 0.8333333333333334
+  },
+  {
+   "sample_id": "57111b95a58dae1900cd6c50",
+   "answer": "腓特烈二世",
+   "prediction": "勃兰登堡选帝侯腓特烈二世",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111b95a58dae1900cd6c51",
+   "answer": "狄奥多·冯塔纳",
+   "prediction": "狄奥多·冯塔纳",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111b95a58dae1900cd6c52",
+   "answer": "阿道夫·加兰德",
+   "prediction": "阿道夫·加兰德",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111b95a58dae1900cd6c53",
+   "answer": "洛塔尔·德梅齐埃",
+   "prediction": "洛塔尔·德梅齐埃",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57111b95a58dae1900cd6c54",
+   "answer": "内政部长",
+   "prediction": "内政部长",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571144d1a58dae1900cd6d6e",
+   "answer": "燃烧可燃材料",
+   "prediction": "燃烧可燃材料",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571144d1a58dae1900cd6d6f",
+   "answer": "燃烧室",
+   "prediction": "燃烧室",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571144d1a58dae1900cd6d70",
+   "answer": "太阳能",
+   "prediction": "太阳能",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571144d1a58dae1900cd6d71",
+   "answer": "电",
+   "prediction": "电加热元件",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57114667a58dae1900cd6d80",
+   "answer": "蒸汽机指示器",
+   "prediction": "蒸汽机指示器",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57114667a58dae1900cd6d81",
+   "answer": "1851年",
+   "prediction": "1851",
+   "anls": 0.8
+  },
+  {
+   "sample_id": "57114667a58dae1900cd6d82",
+   "answer": "查尔斯·波特",
+   "prediction": "查尔斯·波特",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57114667a58dae1900cd6d83",
+   "answer": "查尔斯·理查德",
+   "prediction": "查尔斯·理查德",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57114667a58dae1900cd6d84",
+   "answer": "伦敦世博会",
+   "prediction": "伦敦世博会上",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57114e8d50c2381900b54a5b",
+   "answer": "工作流体",
+   "prediction": "工作流体",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57114e8d50c2381900b54a5c",
+   "answer": "565°C",
+   "prediction": "565°C",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57114e8d50c2381900b54a5d",
+   "answer": "不锈钢",
+   "prediction": "不锈钢的蠕变极限",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57114e8d50c2381900b54a5f",
+   "answer": "63％",
+   "prediction": "约63%",
+   "anls": 0.5
+  },
+  {
+   "sample_id": "57114e8d50c2381900b54a5e",
+   "answer": "30°C",
+   "prediction": "30°C",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115bf350c2381900b54a93",
+   "answer": "Energiprojekt AB",
+   "prediction": "瑞典公司Energiprojekt AB",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115bf350c2381900b54a94",
+   "answer": "瑞典",
+   "prediction": "瑞典",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115bf350c2381900b54a95",
+   "answer": "5",
+   "prediction": "5缸",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115bf350c2381900b54a96",
+   "answer": "8.8",
+   "prediction": "8.8磅",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115bf350c2381900b54a97",
+   "answer": "27-30％",
+   "prediction": "27-30%",
+   "anls": 0.8333333333333334
+  },
+  {
+   "sample_id": "57115ff82419e314009555c3",
+   "answer": "旋转盘",
+   "prediction": "旋转盘",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115ff82419e314009555c4",
+   "answer": "驱动轴",
+   "prediction": "驱动轴",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115ff82419e314009555c5",
+   "answer": "静止盘",
+   "prediction": "静止盘",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115ff82419e314009555c6",
+   "answer": "涡轮机壳体",
+   "prediction": "涡轮机壳体",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57115ff82419e314009555c7",
+   "answer": "3600转/分钟",
+   "prediction": "3600转/分钟",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571c8539dd7acb1400e4c0e2",
+   "answer": "1773",
+   "prediction": "1773年或更早",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571c8539dd7acb1400e4c0e3",
+   "answer": "1774",
+   "prediction": "1774年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571c8539dd7acb1400e4c0e4",
+   "answer": "他的发现首先发表",
+   "prediction": "因为他的发现首先发表",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571c8539dd7acb1400e4c0e5",
+   "answer": "安托万·拉瓦锡",
+   "prediction": "安托万·拉瓦锡",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571c8539dd7acb1400e4c0e6",
+   "answer": "燃烧和腐蚀燃素理论",
+   "prediction": "燃烧和腐蚀燃素理论",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571c9348dd7acb1400e4c114",
+   "answer": "詹姆斯·杜瓦",
+   "prediction": "詹姆斯·杜瓦",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571c9348dd7acb1400e4c115",
+   "answer": "1891年",
+   "prediction": "1891",
+   "anls": 0.8
+  },
+  {
+   "sample_id": "571c9348dd7acb1400e4c116",
+   "answer": "1895年",
+   "prediction": "1895年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571c9348dd7acb1400e4c118",
+   "answer": "氧乙炔焊接",
+   "prediction": "氧乙炔焊接",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cb27fdd7acb1400e4c132",
+   "answer": "古气候学家",
+   "prediction": "古气候学家",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cb27fdd7acb1400e4c133",
+   "answer": "气候",
+   "prediction": "数百年前的气候",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cb27fdd7acb1400e4c134",
+   "answer": "12%",
+   "prediction": "12%",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cb27fdd7acb1400e4c135",
+   "answer": "氧-18",
+   "prediction": "氧-18",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cb27fdd7acb1400e4c136",
+   "answer": "较低温度",
+   "prediction": "全球气温较低的时期",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "571cbe35dd7acb1400e4c13c",
+   "answer": "687和760nm",
+   "prediction": "687和760nm",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cbe35dd7acb1400e4c13d",
+   "answer": "碳循环",
+   "prediction": "氧气呈现两个在波长687和760nm处达到峰值的分光光度吸收带",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "571cbe35dd7acb1400e4c13e",
+   "answer": "卫星",
+   "prediction": "卫星",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cbe35dd7acb1400e4c13f",
+   "answer": "全球",
+   "prediction": "全球",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cbe35dd7acb1400e4c140",
+   "answer": "遥",
+   "prediction": "卫星",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "571cd3b55efbb31900334e03",
+   "answer": "氧气室",
+   "prediction": "高压氧药物",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "571cd3b55efbb31900334e04",
+   "answer": "一氧化碳",
+   "prediction": "一氧化碳",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cd3b55efbb31900334e05",
+   "answer": "厌氧菌",
+   "prediction": "厌氧菌",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "571cd3b55efbb31900334e06",
+   "answer": "减压症",
+   "prediction": "减压症",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725bad5271a42140099d0bd",
+   "answer": "1973年10月6日",
+   "prediction": "1973年10月6日",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725bad5271a42140099d0be",
+   "answer": "伊朗",
+   "prediction": "伊朗",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725bad5271a42140099d0bf",
+   "answer": "十",
+   "prediction": "十倍以上。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725bad5271a42140099d0c0",
+   "answer": "伊朗",
+   "prediction": "伊朗",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725bad5271a42140099d0c1",
+   "answer": "阿以冲突爆发的新的敌对行动",
+   "prediction": "因为油价上涨。",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5726241189a1e219009ac2de",
+   "answer": "禁运",
+   "prediction": "禁运",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5726241189a1e219009ac2df",
+   "answer": "汽车",
+   "prediction": "汽车",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5726241189a1e219009ac2e0",
+   "answer": "宏观经济",
+   "prediction": "宏观经济问题",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5726241189a1e219009ac2e1",
+   "answer": "北极",
+   "prediction": "北极",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5726241189a1e219009ac2e2",
+   "answer": "五到十年",
+   "prediction": "五到十年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57264d9edd62a815002e80fe",
+   "answer": "威廉·西蒙",
+   "prediction": "威廉·西蒙",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57264d9edd62a815002e80ff",
+   "answer": "1973年",
+   "prediction": "1973年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57264d9edd62a815002e8100",
+   "answer": "为协调禁运",
+   "prediction": "为了协调禁运而设立的短期组织。",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "57264d9edd62a815002e8101",
+   "answer": "20％",
+   "prediction": "20%",
+   "anls": 0.6666666666666667
+  },
+  {
+   "sample_id": "572650325951b619008f6fa9",
+   "answer": "能源危机",
+   "prediction": "能源危机",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "572650325951b619008f6faa",
+   "answer": "市场和技术现实",
+   "prediction": "市场和技术现实",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "572650325951b619008f6fab",
+   "answer": "国会和总统",
+   "prediction": "国会和总统",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "572659535951b619008f703f",
+   "answer": "1981年",
+   "prediction": "1981年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "572659535951b619008f7040",
+   "answer": "丰田Corona Mark II",
+   "prediction": "丰田Corona Mark II",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "572659535951b619008f7041",
+   "answer": "空调",
+   "prediction": "大型汽车",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "572659535951b619008f7042",
+   "answer": "雷克萨斯",
+   "prediction": "雷克萨斯",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725c604271a42140099d185",
+   "answer": "尼古拉斯·戈洛文",
+   "prediction": "尼古拉斯·戈洛文",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725c604271a42140099d186",
+   "answer": "1961年7月",
+   "prediction": "1961年7月",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725c604271a42140099d187",
+   "answer": "载人太空船中心",
+   "prediction": "载人太空船中心",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725c604271a42140099d188",
+   "answer": "约瑟夫·夏",
+   "prediction": "约瑟夫·E·夏",
+   "anls": 0.7142857142857143
+  },
+  {
+   "sample_id": "5725c604271a42140099d189",
+   "answer": "马歇尔太空飞行中心",
+   "prediction": "马歇尔太空飞行中心",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725d79e89a1e219009abf90",
+   "answer": "无人驾驶的",
+   "prediction": "0",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5725d79e89a1e219009abf91",
+   "answer": "新的阿波罗太空服",
+   "prediction": "阿波罗太空服",
+   "anls": 0.75
+  },
+  {
+   "sample_id": "5725d79e89a1e219009abf92",
+   "answer": "镜片头盔",
+   "prediction": "镜片头盔",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725d79e89a1e219009abf93",
+   "answer": "水冷内衣",
+   "prediction": "水冷内衣",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725d79e89a1e219009abf94",
+   "answer": "月球模块飞行员",
+   "prediction": "月球模块飞行员",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725db4aec44d21400f3d6bd",
+   "answer": "高空室",
+   "prediction": "高空室",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725db4aec44d21400f3d6be",
+   "answer": "格里森、怀特和查菲",
+   "prediction": "格里森、怀特和查菲",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725db4aec44d21400f3d6bf",
+   "answer": "发射倒计时",
+   "prediction": "模拟LC-34的发射倒计时，航天器从发射台供电转换为内部电源。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725db4aec44d21400f3d6c0",
+   "answer": "北美",
+   "prediction": "北美",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725dc1638643c19005ace01",
+   "answer": "太空服有一种奇怪的气味",
+   "prediction": "太空服有一种奇怪的气味，导致舱口密封延迟。",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725dc1638643c19005ace02",
+   "answer": "1967年1月27日",
+   "prediction": "1967年1月27日 上午",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725dc1638643c19005ace03",
+   "answer": "电气火灾",
+   "prediction": "通信问题又让宇航员感到挫败，迫使模拟倒计时暂停",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5725dc1638643c19005ace04",
+   "answer": "窒息",
+   "prediction": "太空服有奇怪气味导致舱口密封延迟，通信问题导致模拟倒计时暂停，机舱内发生电气火灾并在100%氧气的高气压环境下快速蔓延，火势导致气压迅速升高，机舱爆裂，火灾还喷发到发射台，阻碍了救援",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5725dc1638643c19005ace05",
+   "answer": "100%氧气",
+   "prediction": "100%氧气的高气压环境",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725f39638643c19005acef7",
+   "answer": "纳夫兹格",
+   "prediction": "纳夫兹格",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725f39638643c19005acef8",
+   "answer": "不破坏历史合法性",
+   "prediction": "不破坏历史合法性",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725f39638643c19005acef9",
+   "answer": "屏幕录像",
+   "prediction": "屏幕录像",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725f39638643c19005acefa",
+   "answer": "Lowry Digital",
+   "prediction": "Lowry Digital",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725f39638643c19005acefb",
+   "answer": "黑白",
+   "prediction": "仍旧保持黑白",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725cc38ec44d21400f3d5bb",
+   "answer": "从 《煤钢共同体条约》",
+   "prediction": "《煤钢共同体条约》",
+   "anls": 0.9
+  },
+  {
+   "sample_id": "5725cc38ec44d21400f3d5bc",
+   "answer": "《罗马条约》和 1992 年的《马斯特里赫特条约》（现为：TFEU），建立了更加完善和正式的机构",
+   "prediction": "《罗马条约》和《马斯特里赫特条约》",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "5725cc38ec44d21400f3d5bd",
+   "answer": "1985",
+   "prediction": "1985年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725cc38ec44d21400f3d5be",
+   "answer": "没有",
+   "prediction": "没有",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "5725cc38ec44d21400f3d5bf",
+   "answer": "格陵兰岛",
+   "prediction": "格陵兰岛",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57268e2bf1498d1400e8e3b0",
+   "answer": "《煤钢共同体条约》开始，然后是《原子能共同体条约》",
+   "prediction": "为了完成单一内部市场的建立",
+   "anls": 0.0
+  },
+  {
+   "sample_id": "57268e2bf1498d1400e8e3b1",
+   "answer": "1992",
+   "prediction": "1992年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57268e2bf1498d1400e8e3b2",
+   "answer": "1986",
+   "prediction": "1986年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57268e2bf1498d1400e8e3b3",
+   "answer": "1972",
+   "prediction": "1972年",
+   "anls": 1.0
+  },
+  {
+   "sample_id": "57268e2bf1498d1400e8e3b4",
+   "answer": "1985",
+   "prediction": "1985年",
+   "anls": 1.0
+  }
+ ]
+}
