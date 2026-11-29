@@ -3,6 +3,11 @@
 Code, item lists and per-item outputs for **"Changing the Script Is Not Recovering the
 Answer: Donor-Content Controls for Multilingual OCR-VQA"** (CV4DC 2026 workshop at ACCV 2026).
 
+Surapon Nonesung¹, Pakin Siwathammarat², Natapong Nitarach¹, Warit Sirichotedumrong¹,
+Pittawat Taveekitworachai¹, Kunat Pipatanakul¹
+
+¹ Typhoon Team, SCB DataX · ² Vidyasirimedhi Institute of Science and Technology (VISTEC)
+
 Multilingual VLMs answer OCR-VQA questions much worse in Thai and Hindi than in English.
 One possible reason is *language commitment*: the model holds the answer but fails to
 express it in the target language. Patching an English hidden state into the Thai run
@@ -141,9 +146,10 @@ is released under CC BY-SA 4.0.
 ## Citation
 
 ```bibtex
-@inproceedings{donor-content-controls-2026,
+@inproceedings{nonesung2026donorcontent,
   title     = {Changing the Script Is Not Recovering the Answer: Donor-Content Controls for Multilingual {OCR-VQA}},
-  author    = {TODO},
+  author    = {Nonesung, Surapon and Siwathammarat, Pakin and Nitarach, Natapong and
+               Sirichotedumrong, Warit and Taveekitworachai, Pittawat and Pipatanakul, Kunat},
   booktitle = {CV4DC Workshop at the Asian Conference on Computer Vision (ACCV)},
   year      = {2026}
 }
