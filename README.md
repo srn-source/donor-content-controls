@@ -3,6 +3,8 @@
 Code, item lists and per-item outputs for **"Changing the Script Is Not Recovering the
 Answer: Donor-Content Controls for Multilingual OCR-VQA"** (CV4DC 2026 workshop at ACCV 2026).
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.39588-b31b1b.svg)](https://arxiv.org/abs/2611.39588)
+
 Surapon Nonesung¹, Pakin Siwathammarat², Natapong Nitarach¹, Warit Sirichotedumrong¹,
 Pittawat Taveekitworachai¹, Kunat Pipatanakul¹
 
@@ -146,11 +148,12 @@ is released under CC BY-SA 4.0.
 ## Citation
 
 ```bibtex
-@inproceedings{nonesung2026donorcontent,
+@article{nonesung2026donorcontent,
   title     = {Changing the Script Is Not Recovering the Answer: Donor-Content Controls for Multilingual {OCR-VQA}},
   author    = {Nonesung, Surapon and Siwathammarat, Pakin and Nitarach, Natapong and
                Sirichotedumrong, Warit and Taveekitworachai, Pittawat and Pipatanakul, Kunat},
-  booktitle = {CV4DC Workshop at the Asian Conference on Computer Vision (ACCV)},
+  journal   = {arXiv preprint arXiv:2611.39588},
+  note      = {CV4DC Workshop at the Asian Conference on Computer Vision (ACCV)},
   year      = {2026}
 }
 ```
