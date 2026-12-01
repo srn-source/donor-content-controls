@@ -148,12 +148,13 @@ is released under CC BY-SA 4.0.
 ## Citation
 
 ```bibtex
-@article{nonesung2026donorcontent,
-  title     = {Changing the Script Is Not Recovering the Answer: Donor-Content Controls for Multilingual {OCR-VQA}},
-  author    = {Nonesung, Surapon and Siwathammarat, Pakin and Nitarach, Natapong and
-               Sirichotedumrong, Warit and Taveekitworachai, Pittawat and Pipatanakul, Kunat},
-  journal   = {arXiv preprint arXiv:2611.39588},
-  note      = {CV4DC Workshop at the Asian Conference on Computer Vision (ACCV)},
-  year      = {2026}
+@misc{nonesung2026changingscriptrecoveringanswer,
+      title={Changing the Script Is Not Recovering the Answer: Donor-Content Controls for Multilingual OCR-VQA},
+      author={Surapon Nonesung and Pakin Siwathammarat and Natapong Nitarach and Warit Sirichotedumrong and Pittawat Taveekitworachai and Kunat Pipatanakul},
+      year={2026},
+      eprint={2611.39588},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2611.39588},
 }
 ```
